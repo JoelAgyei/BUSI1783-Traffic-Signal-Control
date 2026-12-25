@@ -4,9 +4,25 @@
 
 [Completed notebook](notebooks/BUSI1783_Traffic_Signal_Control.ipynb) · [Input inventory](docs/input-manifest.csv) · [Selected results](outputs/comparative_experiments/experiment_v2/) · [Hypothesis decisions](outputs/comparative_experiments/experiment_v2/statistical_analysis/consolidated_hypotheses/02_hypothesis_presentation_table.csv)
 
-## Research question
+## Research questions
 
-Does tabular Q-learning reduce congestion compared with fixed-time signals, and do the benefits extend to both directions of travel? The study models Bristol Road in Birmingham and Princess Road in Manchester using Eclipse SUMO. Python connects the controllers to SUMO through TraCI.
+This study investigates the effectiveness of tabular Q-learning
+for traffic signal control in two simulated UK urban corridors:
+Bristol Road in Birmingham and Princess Road in Manchester.
+
+The study addresses two research questions:
+
+**RQ1:** How does tabular Q-learning affect accumulated system
+time per scheduled vehicle, insertion, completion and
+completed-journey performance relative to fixed-time control
+in each simulated corridor?
+
+**RQ2:** How do system-time savings vary with main-road and
+side-road demand, and how are completion gains and losses
+distributed across directions and routes?
+
+The study uses Eclipse SUMO for microscopic traffic simulation
+and Python with TraCI to implement and evaluate the controllers.
 
 ## Findings
 
