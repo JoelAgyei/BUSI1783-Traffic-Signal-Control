@@ -1,0 +1,1 @@
+city,route_id,route_name,route_category,edge_position,incoming_edge,outgoing_edge,incoming_road,outgoing_road,controller_id,programme_id,programme_type,offset_s,signal_index,from_lane,to_lane,movement,cycle_s,priority_green_s,yielding_green_s,total_green_s,amber_s,red_s,other_state_s,green_ratio_pct,priority_green_ratio_pct

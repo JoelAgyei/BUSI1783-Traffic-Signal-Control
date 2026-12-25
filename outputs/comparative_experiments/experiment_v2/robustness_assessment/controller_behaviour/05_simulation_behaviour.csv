@@ -1,0 +1,361 @@
+candidate_id,city,side_road,run_id,pair_id,seed,main_demand,side_demand,replication,decisions,distinct_actions,distinct_states,eligible_transitions,action_switches,state_changes,responsive_switches,fallback_decisions,initial_action,final_action,switching_rate_pct,constant_action_run,constant_state_run
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_01_qlearning,birmingham_High_Higher_rep_01,30009,High,Higher,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_02_qlearning,birmingham_High_Higher_rep_02,30027,High,Higher,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_03_qlearning,birmingham_High_Higher_rep_03,30045,High,Higher,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_04_qlearning,birmingham_High_Higher_rep_04,30063,High,Higher,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_05_qlearning,birmingham_High_Higher_rep_05,30081,High,Higher,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_06_qlearning,birmingham_High_Higher_rep_06,30099,High,Higher,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_07_qlearning,birmingham_High_Higher_rep_07,30117,High,Higher,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_08_qlearning,birmingham_High_Higher_rep_08,30135,High,Higher,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_09_qlearning,birmingham_High_Higher_rep_09,30153,High,Higher,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Higher_rep_10_qlearning,birmingham_High_Higher_rep_10,30171,High,Higher,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_01_qlearning,birmingham_High_Lower_rep_01,30008,High,Lower,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_02_qlearning,birmingham_High_Lower_rep_02,30026,High,Lower,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_03_qlearning,birmingham_High_Lower_rep_03,30044,High,Lower,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_04_qlearning,birmingham_High_Lower_rep_04,30062,High,Lower,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_05_qlearning,birmingham_High_Lower_rep_05,30080,High,Lower,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_06_qlearning,birmingham_High_Lower_rep_06,30098,High,Lower,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_07_qlearning,birmingham_High_Lower_rep_07,30116,High,Lower,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_08_qlearning,birmingham_High_Lower_rep_08,30134,High,Lower,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_09_qlearning,birmingham_High_Lower_rep_09,30152,High,Lower,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_Lower_rep_10_qlearning,birmingham_High_Lower_rep_10,30170,High,Lower,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_01_qlearning,birmingham_High_None_rep_01,30007,High,None,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_02_qlearning,birmingham_High_None_rep_02,30025,High,None,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_03_qlearning,birmingham_High_None_rep_03,30043,High,None,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_04_qlearning,birmingham_High_None_rep_04,30061,High,None,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_05_qlearning,birmingham_High_None_rep_05,30079,High,None,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_06_qlearning,birmingham_High_None_rep_06,30097,High,None,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_07_qlearning,birmingham_High_None_rep_07,30115,High,None,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_08_qlearning,birmingham_High_None_rep_08,30133,High,None,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_09_qlearning,birmingham_High_None_rep_09,30151,High,None,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_High_None_rep_10_qlearning,birmingham_High_None_rep_10,30169,High,None,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_01_qlearning,birmingham_Low_Higher_rep_01,30003,Low,Higher,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_02_qlearning,birmingham_Low_Higher_rep_02,30021,Low,Higher,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_03_qlearning,birmingham_Low_Higher_rep_03,30039,Low,Higher,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_04_qlearning,birmingham_Low_Higher_rep_04,30057,Low,Higher,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_05_qlearning,birmingham_Low_Higher_rep_05,30075,Low,Higher,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_06_qlearning,birmingham_Low_Higher_rep_06,30093,Low,Higher,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_07_qlearning,birmingham_Low_Higher_rep_07,30111,Low,Higher,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_08_qlearning,birmingham_Low_Higher_rep_08,30129,Low,Higher,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_09_qlearning,birmingham_Low_Higher_rep_09,30147,Low,Higher,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Higher_rep_10_qlearning,birmingham_Low_Higher_rep_10,30165,Low,Higher,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_01_qlearning,birmingham_Low_Lower_rep_01,30002,Low,Lower,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_02_qlearning,birmingham_Low_Lower_rep_02,30020,Low,Lower,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_03_qlearning,birmingham_Low_Lower_rep_03,30038,Low,Lower,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_04_qlearning,birmingham_Low_Lower_rep_04,30056,Low,Lower,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_05_qlearning,birmingham_Low_Lower_rep_05,30074,Low,Lower,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_06_qlearning,birmingham_Low_Lower_rep_06,30092,Low,Lower,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_07_qlearning,birmingham_Low_Lower_rep_07,30110,Low,Lower,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_08_qlearning,birmingham_Low_Lower_rep_08,30128,Low,Lower,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_09_qlearning,birmingham_Low_Lower_rep_09,30146,Low,Lower,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_Lower_rep_10_qlearning,birmingham_Low_Lower_rep_10,30164,Low,Lower,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_01_qlearning,birmingham_Low_None_rep_01,30001,Low,None,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_02_qlearning,birmingham_Low_None_rep_02,30019,Low,None,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_03_qlearning,birmingham_Low_None_rep_03,30037,Low,None,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_04_qlearning,birmingham_Low_None_rep_04,30055,Low,None,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_05_qlearning,birmingham_Low_None_rep_05,30073,Low,None,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_06_qlearning,birmingham_Low_None_rep_06,30091,Low,None,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_07_qlearning,birmingham_Low_None_rep_07,30109,Low,None,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_08_qlearning,birmingham_Low_None_rep_08,30127,Low,None,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_09_qlearning,birmingham_Low_None_rep_09,30145,Low,None,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Low_None_rep_10_qlearning,birmingham_Low_None_rep_10,30163,Low,None,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_01_qlearning,birmingham_Moderate_Higher_rep_01,30006,Moderate,Higher,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_02_qlearning,birmingham_Moderate_Higher_rep_02,30024,Moderate,Higher,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_03_qlearning,birmingham_Moderate_Higher_rep_03,30042,Moderate,Higher,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_04_qlearning,birmingham_Moderate_Higher_rep_04,30060,Moderate,Higher,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_05_qlearning,birmingham_Moderate_Higher_rep_05,30078,Moderate,Higher,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_06_qlearning,birmingham_Moderate_Higher_rep_06,30096,Moderate,Higher,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_07_qlearning,birmingham_Moderate_Higher_rep_07,30114,Moderate,Higher,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_08_qlearning,birmingham_Moderate_Higher_rep_08,30132,Moderate,Higher,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_09_qlearning,birmingham_Moderate_Higher_rep_09,30150,Moderate,Higher,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Higher_rep_10_qlearning,birmingham_Moderate_Higher_rep_10,30168,Moderate,Higher,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_01_qlearning,birmingham_Moderate_Lower_rep_01,30005,Moderate,Lower,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_02_qlearning,birmingham_Moderate_Lower_rep_02,30023,Moderate,Lower,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_03_qlearning,birmingham_Moderate_Lower_rep_03,30041,Moderate,Lower,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_04_qlearning,birmingham_Moderate_Lower_rep_04,30059,Moderate,Lower,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_05_qlearning,birmingham_Moderate_Lower_rep_05,30077,Moderate,Lower,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_06_qlearning,birmingham_Moderate_Lower_rep_06,30095,Moderate,Lower,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_07_qlearning,birmingham_Moderate_Lower_rep_07,30113,Moderate,Lower,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_08_qlearning,birmingham_Moderate_Lower_rep_08,30131,Moderate,Lower,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_09_qlearning,birmingham_Moderate_Lower_rep_09,30149,Moderate,Lower,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_Lower_rep_10_qlearning,birmingham_Moderate_Lower_rep_10,30167,Moderate,Lower,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_01_qlearning,birmingham_Moderate_None_rep_01,30004,Moderate,None,1,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_02_qlearning,birmingham_Moderate_None_rep_02,30022,Moderate,None,2,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_03_qlearning,birmingham_Moderate_None_rep_03,30040,Moderate,None,3,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_04_qlearning,birmingham_Moderate_None_rep_04,30058,Moderate,None,4,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_05_qlearning,birmingham_Moderate_None_rep_05,30076,Moderate,None,5,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_06_qlearning,birmingham_Moderate_None_rep_06,30094,Moderate,None,6,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_07_qlearning,birmingham_Moderate_None_rep_07,30112,Moderate,None,7,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_08_qlearning,birmingham_Moderate_None_rep_08,30130,Moderate,None,8,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_09_qlearning,birmingham_Moderate_None_rep_09,30148,Moderate,None,9,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_01,Birmingham,Priory Road,birmingham_Moderate_None_rep_10_qlearning,birmingham_Moderate_None_rep_10,30166,Moderate,None,10,59,1,1,58,0,0,0,0,1,1,0,True,True
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_01_qlearning,manchester_High_Higher_rep_01,30018,High,Higher,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_02_qlearning,manchester_High_Higher_rep_02,30036,High,Higher,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_03_qlearning,manchester_High_Higher_rep_03,30054,High,Higher,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_04_qlearning,manchester_High_Higher_rep_04,30072,High,Higher,4,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_05_qlearning,manchester_High_Higher_rep_05,30090,High,Higher,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_06_qlearning,manchester_High_Higher_rep_06,30108,High,Higher,6,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_07_qlearning,manchester_High_Higher_rep_07,30126,High,Higher,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_08_qlearning,manchester_High_Higher_rep_08,30144,High,Higher,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_09_qlearning,manchester_High_Higher_rep_09,30162,High,Higher,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Higher_rep_10_qlearning,manchester_High_Higher_rep_10,30180,High,Higher,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_01_qlearning,manchester_High_Lower_rep_01,30017,High,Lower,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_02_qlearning,manchester_High_Lower_rep_02,30035,High,Lower,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_03_qlearning,manchester_High_Lower_rep_03,30053,High,Lower,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_04_qlearning,manchester_High_Lower_rep_04,30071,High,Lower,4,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_05_qlearning,manchester_High_Lower_rep_05,30089,High,Lower,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_06_qlearning,manchester_High_Lower_rep_06,30107,High,Lower,6,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_07_qlearning,manchester_High_Lower_rep_07,30125,High,Lower,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_08_qlearning,manchester_High_Lower_rep_08,30143,High,Lower,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_09_qlearning,manchester_High_Lower_rep_09,30161,High,Lower,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_Lower_rep_10_qlearning,manchester_High_Lower_rep_10,30179,High,Lower,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_01_qlearning,manchester_High_None_rep_01,30016,High,None,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_02_qlearning,manchester_High_None_rep_02,30034,High,None,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_03_qlearning,manchester_High_None_rep_03,30052,High,None,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_04_qlearning,manchester_High_None_rep_04,30070,High,None,4,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_05_qlearning,manchester_High_None_rep_05,30088,High,None,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_06_qlearning,manchester_High_None_rep_06,30106,High,None,6,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_07_qlearning,manchester_High_None_rep_07,30124,High,None,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_08_qlearning,manchester_High_None_rep_08,30142,High,None,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_09_qlearning,manchester_High_None_rep_09,30160,High,None,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_High_None_rep_10_qlearning,manchester_High_None_rep_10,30178,High,None,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_01_qlearning,manchester_Low_Higher_rep_01,30012,Low,Higher,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_02_qlearning,manchester_Low_Higher_rep_02,30030,Low,Higher,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_03_qlearning,manchester_Low_Higher_rep_03,30048,Low,Higher,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_04_qlearning,manchester_Low_Higher_rep_04,30066,Low,Higher,4,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_05_qlearning,manchester_Low_Higher_rep_05,30084,Low,Higher,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_06_qlearning,manchester_Low_Higher_rep_06,30102,Low,Higher,6,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_07_qlearning,manchester_Low_Higher_rep_07,30120,Low,Higher,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_08_qlearning,manchester_Low_Higher_rep_08,30138,Low,Higher,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_09_qlearning,manchester_Low_Higher_rep_09,30156,Low,Higher,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Higher_rep_10_qlearning,manchester_Low_Higher_rep_10,30174,Low,Higher,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_01_qlearning,manchester_Low_Lower_rep_01,30011,Low,Lower,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_02_qlearning,manchester_Low_Lower_rep_02,30029,Low,Lower,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_03_qlearning,manchester_Low_Lower_rep_03,30047,Low,Lower,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_04_qlearning,manchester_Low_Lower_rep_04,30065,Low,Lower,4,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_05_qlearning,manchester_Low_Lower_rep_05,30083,Low,Lower,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_06_qlearning,manchester_Low_Lower_rep_06,30101,Low,Lower,6,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_07_qlearning,manchester_Low_Lower_rep_07,30119,Low,Lower,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_08_qlearning,manchester_Low_Lower_rep_08,30137,Low,Lower,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_09_qlearning,manchester_Low_Lower_rep_09,30155,Low,Lower,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_Lower_rep_10_qlearning,manchester_Low_Lower_rep_10,30173,Low,Lower,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_01_qlearning,manchester_Low_None_rep_01,30010,Low,None,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_02_qlearning,manchester_Low_None_rep_02,30028,Low,None,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_03_qlearning,manchester_Low_None_rep_03,30046,Low,None,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_04_qlearning,manchester_Low_None_rep_04,30064,Low,None,4,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_05_qlearning,manchester_Low_None_rep_05,30082,Low,None,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_06_qlearning,manchester_Low_None_rep_06,30100,Low,None,6,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_07_qlearning,manchester_Low_None_rep_07,30118,Low,None,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_08_qlearning,manchester_Low_None_rep_08,30136,Low,None,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_09_qlearning,manchester_Low_None_rep_09,30154,Low,None,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Low_None_rep_10_qlearning,manchester_Low_None_rep_10,30172,Low,None,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_01_qlearning,manchester_Moderate_Higher_rep_01,30015,Moderate,Higher,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_02_qlearning,manchester_Moderate_Higher_rep_02,30033,Moderate,Higher,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_03_qlearning,manchester_Moderate_Higher_rep_03,30051,Moderate,Higher,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_04_qlearning,manchester_Moderate_Higher_rep_04,30069,Moderate,Higher,4,59,3,3,58,3,3,3,0,0,1,5.17241379310345,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_05_qlearning,manchester_Moderate_Higher_rep_05,30087,Moderate,Higher,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_06_qlearning,manchester_Moderate_Higher_rep_06,30105,Moderate,Higher,6,59,3,3,58,3,3,3,0,0,1,5.17241379310345,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_07_qlearning,manchester_Moderate_Higher_rep_07,30123,Moderate,Higher,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_08_qlearning,manchester_Moderate_Higher_rep_08,30141,Moderate,Higher,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_09_qlearning,manchester_Moderate_Higher_rep_09,30159,Moderate,Higher,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Higher_rep_10_qlearning,manchester_Moderate_Higher_rep_10,30177,Moderate,Higher,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_01_qlearning,manchester_Moderate_Lower_rep_01,30014,Moderate,Lower,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_02_qlearning,manchester_Moderate_Lower_rep_02,30032,Moderate,Lower,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_03_qlearning,manchester_Moderate_Lower_rep_03,30050,Moderate,Lower,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_04_qlearning,manchester_Moderate_Lower_rep_04,30068,Moderate,Lower,4,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_05_qlearning,manchester_Moderate_Lower_rep_05,30086,Moderate,Lower,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_06_qlearning,manchester_Moderate_Lower_rep_06,30104,Moderate,Lower,6,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_07_qlearning,manchester_Moderate_Lower_rep_07,30122,Moderate,Lower,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_08_qlearning,manchester_Moderate_Lower_rep_08,30140,Moderate,Lower,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_09_qlearning,manchester_Moderate_Lower_rep_09,30158,Moderate,Lower,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_Lower_rep_10_qlearning,manchester_Moderate_Lower_rep_10,30176,Moderate,Lower,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_01_qlearning,manchester_Moderate_None_rep_01,30013,Moderate,None,1,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_02_qlearning,manchester_Moderate_None_rep_02,30031,Moderate,None,2,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_03_qlearning,manchester_Moderate_None_rep_03,30049,Moderate,None,3,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_04_qlearning,manchester_Moderate_None_rep_04,30067,Moderate,None,4,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_05_qlearning,manchester_Moderate_None_rep_05,30085,Moderate,None,5,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_06_qlearning,manchester_Moderate_None_rep_06,30103,Moderate,None,6,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_07_qlearning,manchester_Moderate_None_rep_07,30121,Moderate,None,7,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_08_qlearning,manchester_Moderate_None_rep_08,30139,Moderate,None,8,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_09_qlearning,manchester_Moderate_None_rep_09,30157,Moderate,None,9,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_02,Manchester,Barlow Moor Road,manchester_Moderate_None_rep_10_qlearning,manchester_Moderate_None_rep_10,30175,Moderate,None,10,59,2,2,58,1,1,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_01_qlearning,manchester_High_Higher_rep_01,30018,High,Higher,1,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_02_qlearning,manchester_High_Higher_rep_02,30036,High,Higher,2,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_03_qlearning,manchester_High_Higher_rep_03,30054,High,Higher,3,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_04_qlearning,manchester_High_Higher_rep_04,30072,High,Higher,4,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_05_qlearning,manchester_High_Higher_rep_05,30090,High,Higher,5,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_06_qlearning,manchester_High_Higher_rep_06,30108,High,Higher,6,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_07_qlearning,manchester_High_Higher_rep_07,30126,High,Higher,7,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_08_qlearning,manchester_High_Higher_rep_08,30144,High,Higher,8,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_09_qlearning,manchester_High_Higher_rep_09,30162,High,Higher,9,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Higher_rep_10_qlearning,manchester_High_Higher_rep_10,30180,High,Higher,10,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_01_qlearning,manchester_High_Lower_rep_01,30017,High,Lower,1,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_02_qlearning,manchester_High_Lower_rep_02,30035,High,Lower,2,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_03_qlearning,manchester_High_Lower_rep_03,30053,High,Lower,3,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_04_qlearning,manchester_High_Lower_rep_04,30071,High,Lower,4,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_05_qlearning,manchester_High_Lower_rep_05,30089,High,Lower,5,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_06_qlearning,manchester_High_Lower_rep_06,30107,High,Lower,6,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_07_qlearning,manchester_High_Lower_rep_07,30125,High,Lower,7,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_08_qlearning,manchester_High_Lower_rep_08,30143,High,Lower,8,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_09_qlearning,manchester_High_Lower_rep_09,30161,High,Lower,9,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_Lower_rep_10_qlearning,manchester_High_Lower_rep_10,30179,High,Lower,10,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_01_qlearning,manchester_High_None_rep_01,30016,High,None,1,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_02_qlearning,manchester_High_None_rep_02,30034,High,None,2,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_03_qlearning,manchester_High_None_rep_03,30052,High,None,3,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_04_qlearning,manchester_High_None_rep_04,30070,High,None,4,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_05_qlearning,manchester_High_None_rep_05,30088,High,None,5,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_06_qlearning,manchester_High_None_rep_06,30106,High,None,6,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_07_qlearning,manchester_High_None_rep_07,30124,High,None,7,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_08_qlearning,manchester_High_None_rep_08,30142,High,None,8,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_09_qlearning,manchester_High_None_rep_09,30160,High,None,9,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_High_None_rep_10_qlearning,manchester_High_None_rep_10,30178,High,None,10,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_01_qlearning,manchester_Low_Higher_rep_01,30012,Low,Higher,1,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_02_qlearning,manchester_Low_Higher_rep_02,30030,Low,Higher,2,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_03_qlearning,manchester_Low_Higher_rep_03,30048,Low,Higher,3,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_04_qlearning,manchester_Low_Higher_rep_04,30066,Low,Higher,4,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_05_qlearning,manchester_Low_Higher_rep_05,30084,Low,Higher,5,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_06_qlearning,manchester_Low_Higher_rep_06,30102,Low,Higher,6,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_07_qlearning,manchester_Low_Higher_rep_07,30120,Low,Higher,7,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_08_qlearning,manchester_Low_Higher_rep_08,30138,Low,Higher,8,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_09_qlearning,manchester_Low_Higher_rep_09,30156,Low,Higher,9,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Higher_rep_10_qlearning,manchester_Low_Higher_rep_10,30174,Low,Higher,10,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_01_qlearning,manchester_Low_Lower_rep_01,30011,Low,Lower,1,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_02_qlearning,manchester_Low_Lower_rep_02,30029,Low,Lower,2,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_03_qlearning,manchester_Low_Lower_rep_03,30047,Low,Lower,3,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_04_qlearning,manchester_Low_Lower_rep_04,30065,Low,Lower,4,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_05_qlearning,manchester_Low_Lower_rep_05,30083,Low,Lower,5,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_06_qlearning,manchester_Low_Lower_rep_06,30101,Low,Lower,6,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_07_qlearning,manchester_Low_Lower_rep_07,30119,Low,Lower,7,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_08_qlearning,manchester_Low_Lower_rep_08,30137,Low,Lower,8,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_09_qlearning,manchester_Low_Lower_rep_09,30155,Low,Lower,9,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_Lower_rep_10_qlearning,manchester_Low_Lower_rep_10,30173,Low,Lower,10,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_01_qlearning,manchester_Low_None_rep_01,30010,Low,None,1,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_02_qlearning,manchester_Low_None_rep_02,30028,Low,None,2,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_03_qlearning,manchester_Low_None_rep_03,30046,Low,None,3,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_04_qlearning,manchester_Low_None_rep_04,30064,Low,None,4,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_05_qlearning,manchester_Low_None_rep_05,30082,Low,None,5,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_06_qlearning,manchester_Low_None_rep_06,30100,Low,None,6,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_07_qlearning,manchester_Low_None_rep_07,30118,Low,None,7,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_08_qlearning,manchester_Low_None_rep_08,30136,Low,None,8,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_09_qlearning,manchester_Low_None_rep_09,30154,Low,None,9,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Low_None_rep_10_qlearning,manchester_Low_None_rep_10,30172,Low,None,10,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_01_qlearning,manchester_Moderate_Higher_rep_01,30015,Moderate,Higher,1,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_02_qlearning,manchester_Moderate_Higher_rep_02,30033,Moderate,Higher,2,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_03_qlearning,manchester_Moderate_Higher_rep_03,30051,Moderate,Higher,3,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_04_qlearning,manchester_Moderate_Higher_rep_04,30069,Moderate,Higher,4,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_05_qlearning,manchester_Moderate_Higher_rep_05,30087,Moderate,Higher,5,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_06_qlearning,manchester_Moderate_Higher_rep_06,30105,Moderate,Higher,6,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_07_qlearning,manchester_Moderate_Higher_rep_07,30123,Moderate,Higher,7,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_08_qlearning,manchester_Moderate_Higher_rep_08,30141,Moderate,Higher,8,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_09_qlearning,manchester_Moderate_Higher_rep_09,30159,Moderate,Higher,9,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Higher_rep_10_qlearning,manchester_Moderate_Higher_rep_10,30177,Moderate,Higher,10,59,2,3,58,1,2,1,0,0,2,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_01_qlearning,manchester_Moderate_Lower_rep_01,30014,Moderate,Lower,1,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_02_qlearning,manchester_Moderate_Lower_rep_02,30032,Moderate,Lower,2,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_03_qlearning,manchester_Moderate_Lower_rep_03,30050,Moderate,Lower,3,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_04_qlearning,manchester_Moderate_Lower_rep_04,30068,Moderate,Lower,4,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_05_qlearning,manchester_Moderate_Lower_rep_05,30086,Moderate,Lower,5,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_06_qlearning,manchester_Moderate_Lower_rep_06,30104,Moderate,Lower,6,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_07_qlearning,manchester_Moderate_Lower_rep_07,30122,Moderate,Lower,7,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_08_qlearning,manchester_Moderate_Lower_rep_08,30140,Moderate,Lower,8,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_09_qlearning,manchester_Moderate_Lower_rep_09,30158,Moderate,Lower,9,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_Lower_rep_10_qlearning,manchester_Moderate_Lower_rep_10,30176,Moderate,Lower,10,59,3,3,58,2,2,2,0,0,2,3.44827586206897,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_01_qlearning,manchester_Moderate_None_rep_01,30013,Moderate,None,1,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_02_qlearning,manchester_Moderate_None_rep_02,30031,Moderate,None,2,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_03_qlearning,manchester_Moderate_None_rep_03,30049,Moderate,None,3,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_04_qlearning,manchester_Moderate_None_rep_04,30067,Moderate,None,4,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_05_qlearning,manchester_Moderate_None_rep_05,30085,Moderate,None,5,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_06_qlearning,manchester_Moderate_None_rep_06,30103,Moderate,None,6,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_07_qlearning,manchester_Moderate_None_rep_07,30121,Moderate,None,7,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_08_qlearning,manchester_Moderate_None_rep_08,30139,Moderate,None,8,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_09_qlearning,manchester_Moderate_None_rep_09,30157,Moderate,None,9,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_03,Manchester,Nell Lane,manchester_Moderate_None_rep_10_qlearning,manchester_Moderate_None_rep_10,30175,Moderate,None,10,59,2,3,58,1,2,1,0,0,1,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_01_qlearning,manchester_High_Higher_rep_01,30018,High,Higher,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_02_qlearning,manchester_High_Higher_rep_02,30036,High,Higher,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_03_qlearning,manchester_High_Higher_rep_03,30054,High,Higher,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_04_qlearning,manchester_High_Higher_rep_04,30072,High,Higher,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_05_qlearning,manchester_High_Higher_rep_05,30090,High,Higher,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_06_qlearning,manchester_High_Higher_rep_06,30108,High,Higher,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_07_qlearning,manchester_High_Higher_rep_07,30126,High,Higher,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_08_qlearning,manchester_High_Higher_rep_08,30144,High,Higher,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_09_qlearning,manchester_High_Higher_rep_09,30162,High,Higher,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Higher_rep_10_qlearning,manchester_High_Higher_rep_10,30180,High,Higher,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_01_qlearning,manchester_High_Lower_rep_01,30017,High,Lower,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_02_qlearning,manchester_High_Lower_rep_02,30035,High,Lower,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_03_qlearning,manchester_High_Lower_rep_03,30053,High,Lower,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_04_qlearning,manchester_High_Lower_rep_04,30071,High,Lower,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_05_qlearning,manchester_High_Lower_rep_05,30089,High,Lower,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_06_qlearning,manchester_High_Lower_rep_06,30107,High,Lower,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_07_qlearning,manchester_High_Lower_rep_07,30125,High,Lower,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_08_qlearning,manchester_High_Lower_rep_08,30143,High,Lower,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_09_qlearning,manchester_High_Lower_rep_09,30161,High,Lower,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_Lower_rep_10_qlearning,manchester_High_Lower_rep_10,30179,High,Lower,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_01_qlearning,manchester_High_None_rep_01,30016,High,None,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_02_qlearning,manchester_High_None_rep_02,30034,High,None,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_03_qlearning,manchester_High_None_rep_03,30052,High,None,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_04_qlearning,manchester_High_None_rep_04,30070,High,None,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_05_qlearning,manchester_High_None_rep_05,30088,High,None,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_06_qlearning,manchester_High_None_rep_06,30106,High,None,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_07_qlearning,manchester_High_None_rep_07,30124,High,None,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_08_qlearning,manchester_High_None_rep_08,30142,High,None,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_09_qlearning,manchester_High_None_rep_09,30160,High,None,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_High_None_rep_10_qlearning,manchester_High_None_rep_10,30178,High,None,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_01_qlearning,manchester_Low_Higher_rep_01,30012,Low,Higher,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_02_qlearning,manchester_Low_Higher_rep_02,30030,Low,Higher,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_03_qlearning,manchester_Low_Higher_rep_03,30048,Low,Higher,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_04_qlearning,manchester_Low_Higher_rep_04,30066,Low,Higher,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_05_qlearning,manchester_Low_Higher_rep_05,30084,Low,Higher,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_06_qlearning,manchester_Low_Higher_rep_06,30102,Low,Higher,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_07_qlearning,manchester_Low_Higher_rep_07,30120,Low,Higher,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_08_qlearning,manchester_Low_Higher_rep_08,30138,Low,Higher,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_09_qlearning,manchester_Low_Higher_rep_09,30156,Low,Higher,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Higher_rep_10_qlearning,manchester_Low_Higher_rep_10,30174,Low,Higher,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_01_qlearning,manchester_Low_Lower_rep_01,30011,Low,Lower,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_02_qlearning,manchester_Low_Lower_rep_02,30029,Low,Lower,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_03_qlearning,manchester_Low_Lower_rep_03,30047,Low,Lower,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_04_qlearning,manchester_Low_Lower_rep_04,30065,Low,Lower,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_05_qlearning,manchester_Low_Lower_rep_05,30083,Low,Lower,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_06_qlearning,manchester_Low_Lower_rep_06,30101,Low,Lower,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_07_qlearning,manchester_Low_Lower_rep_07,30119,Low,Lower,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_08_qlearning,manchester_Low_Lower_rep_08,30137,Low,Lower,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_09_qlearning,manchester_Low_Lower_rep_09,30155,Low,Lower,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_Lower_rep_10_qlearning,manchester_Low_Lower_rep_10,30173,Low,Lower,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_01_qlearning,manchester_Low_None_rep_01,30010,Low,None,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_02_qlearning,manchester_Low_None_rep_02,30028,Low,None,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_03_qlearning,manchester_Low_None_rep_03,30046,Low,None,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_04_qlearning,manchester_Low_None_rep_04,30064,Low,None,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_05_qlearning,manchester_Low_None_rep_05,30082,Low,None,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_06_qlearning,manchester_Low_None_rep_06,30100,Low,None,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_07_qlearning,manchester_Low_None_rep_07,30118,Low,None,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_08_qlearning,manchester_Low_None_rep_08,30136,Low,None,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_09_qlearning,manchester_Low_None_rep_09,30154,Low,None,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Low_None_rep_10_qlearning,manchester_Low_None_rep_10,30172,Low,None,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_01_qlearning,manchester_Moderate_Higher_rep_01,30015,Moderate,Higher,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_02_qlearning,manchester_Moderate_Higher_rep_02,30033,Moderate,Higher,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_03_qlearning,manchester_Moderate_Higher_rep_03,30051,Moderate,Higher,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_04_qlearning,manchester_Moderate_Higher_rep_04,30069,Moderate,Higher,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_05_qlearning,manchester_Moderate_Higher_rep_05,30087,Moderate,Higher,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_06_qlearning,manchester_Moderate_Higher_rep_06,30105,Moderate,Higher,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_07_qlearning,manchester_Moderate_Higher_rep_07,30123,Moderate,Higher,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_08_qlearning,manchester_Moderate_Higher_rep_08,30141,Moderate,Higher,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_09_qlearning,manchester_Moderate_Higher_rep_09,30159,Moderate,Higher,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Higher_rep_10_qlearning,manchester_Moderate_Higher_rep_10,30177,Moderate,Higher,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_01_qlearning,manchester_Moderate_Lower_rep_01,30014,Moderate,Lower,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_02_qlearning,manchester_Moderate_Lower_rep_02,30032,Moderate,Lower,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_03_qlearning,manchester_Moderate_Lower_rep_03,30050,Moderate,Lower,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_04_qlearning,manchester_Moderate_Lower_rep_04,30068,Moderate,Lower,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_05_qlearning,manchester_Moderate_Lower_rep_05,30086,Moderate,Lower,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_06_qlearning,manchester_Moderate_Lower_rep_06,30104,Moderate,Lower,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_07_qlearning,manchester_Moderate_Lower_rep_07,30122,Moderate,Lower,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_08_qlearning,manchester_Moderate_Lower_rep_08,30140,Moderate,Lower,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_09_qlearning,manchester_Moderate_Lower_rep_09,30158,Moderate,Lower,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_Lower_rep_10_qlearning,manchester_Moderate_Lower_rep_10,30176,Moderate,Lower,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_01_qlearning,manchester_Moderate_None_rep_01,30013,Moderate,None,1,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_02_qlearning,manchester_Moderate_None_rep_02,30031,Moderate,None,2,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_03_qlearning,manchester_Moderate_None_rep_03,30049,Moderate,None,3,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_04_qlearning,manchester_Moderate_None_rep_04,30067,Moderate,None,4,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_05_qlearning,manchester_Moderate_None_rep_05,30085,Moderate,None,5,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_06_qlearning,manchester_Moderate_None_rep_06,30103,Moderate,None,6,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_07_qlearning,manchester_Moderate_None_rep_07,30121,Moderate,None,7,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_08_qlearning,manchester_Moderate_None_rep_08,30139,Moderate,None,8,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_09_qlearning,manchester_Moderate_None_rep_09,30157,Moderate,None,9,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False
+AI_04,Manchester,The Boulevard,manchester_Moderate_None_rep_10_qlearning,manchester_Moderate_None_rep_10,30175,Moderate,None,10,59,2,2,58,1,1,1,0,2,0,1.72413793103448,False,False

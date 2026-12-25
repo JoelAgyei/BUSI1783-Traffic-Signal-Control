@@ -1,0 +1,59 @@
+city,main_road,side_road,controller_id,controller_node,street_names,spatial_distance_m,previous_evidence,extended_evidence,downstream_edges,network_distance_m,target_node,lane_path
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,4289037112,Bristol Road,21.4,Controlled approach match,One-edge approach,1.0,10.45,614043667,485892319#2_0
+Birmingham,Bristol Road,Pebble Mill Road,4289037115,4289037115,Bristol Road,22.74,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Pebble Mill Road,6531551564,6531551564,Bristol Road,25.68,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Pebble Mill Road,6135353165,6135353165,Pebble Mill Road,15.5,Proximity only,Extended approach,2.0,3.61,614043667,4699075#1_0 -> 4699075#2_0
+Birmingham,Bristol Road,Priory Road,2632458328,2632458328,Priory Road,10.09,Controlled approach match,One-edge approach,1.0,0.2,221503,76467962#3_0
+Birmingham,Bristol Road,Priory Road,901541010,901541010,Priory Road,11.35,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Priory Road,1654512305,1654512305,Priory Road,16.37,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Priory Road,1455941071,1455941071,Bristol Road,9.27,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Priory Road,1654512298,1654512298,Bristol Road,12.58,Controlled approach match,One-edge approach,1.0,4.58,221505,1058867017#1_0
+Birmingham,Bristol Road,Priory Road,1654512324,1654512324,Bristol Road,20.37,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Priory Road,2714183903,2714183903,Priory Road,4.63,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Priory Road,2714183910,2714183910,Priory Road,11.89,Proximity only,Extended approach,3.0,3.97,221506,4704814#1_0 -> 4704814#2_0 -> 4704814#3_0
+Birmingham,Bristol Road,Priory Road,520328158,520328158,Bristol Road,71.34,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Priory Road,520328167,520328167,Bristol Road,65.03,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Priory Road,6531623396,6531623396,Bristol Road,16.42,Controlled approach match,One-edge approach,1.0,5.09,221504,429730925#1_0
+Birmingham,Bristol Road,Wellington Road,6531709012,6531709012,Bristol Road,13.77,Proximity only,Unresolved,,,,
+Birmingham,Bristol Road,Wellington Road,6531709013,6531709013,Bristol Road,16.2,Proximity only,Extended approach,3.0,0.6,4713565859,429730927#1_0 -> 429730927#2_0 -> 429730927#3_0
+Manchester,Princess Road,Barlow Moor Road,28889306,28889306,Barlow Moor Road,96.88,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,3104061765,3104061765,Princess Road,51.79,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,3104061770,3104061770,Princess Road,10.18,Controlled approach match,One-edge approach,1.0,2.25,25444998,526771299#8_0
+Manchester,Princess Road,Barlow Moor Road,6679520009,6679520009,Princess Road,26.9,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,6679520012,6679520012,Princess Road,27.25,Controlled approach match,One-edge approach,1.0,29.79,234952,526771299#3_0
+Manchester,Princess Road,Barlow Moor Road,9210788613,9210788613,Princess Road,11.64,Controlled approach match,One-edge approach,1.0,1.31,25445006,145483363#1_0
+Manchester,Princess Road,Barlow Moor Road,9210788614,9210788614,Princess Road,13.27,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,9275097117,9275097117,Princess Road,7.23,Controlled approach match,One-edge approach,1.0,6.02,31006418,1073253525#1_0
+Manchester,Princess Road,Barlow Moor Road,12526763986,12526763986,Barlow Moor Road,71.23,Proximity only,Extended approach,3.0,62.23,3104061766,4394359#2_0 -> -305741553_0 -> 305741552_0
+Manchester,Princess Road,Barlow Moor Road,1588976164,1588976164,Barlow Moor Road,20.89,Proximity only,Extended approach,2.0,12.33,25444998,1005276796#1_0 -> 1292483367#0_0
+Manchester,Princess Road,Barlow Moor Road,25445065,25445065,Barlow Moor Road,80.31,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,25445069,25445069,Barlow Moor Road,58.68,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,3104061766,3104061766,Barlow Moor Road; Princess Road,0.0,Direct node match,Direct node match,0.0,0.0,3104061766,
+Manchester,Princess Road,Barlow Moor Road,3104061769,3104061769,Barlow Moor Road,17.99,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,3104061772,3104061772,Barlow Moor Road,21.04,Controlled approach match,One-edge approach,1.0,13.38,25444984,526771300#1_0
+Manchester,Princess Road,Barlow Moor Road,3104061773,3104061773,Princess Road,14.09,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,3104061775,3104061775,Barlow Moor Road,21.96,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,6466533942,6466533942,Princess Road,72.97,Proximity only,Extended approach,3.0,41.33,25445002,1073257996#1_0 -> 1073254163#0_0 -> 1073254163#1_0
+Manchester,Princess Road,Barlow Moor Road,9210788604,9210788604,Barlow Moor Road,11.42,Controlled approach match,One-edge approach,1.0,1.17,25444983,1005276793#1_0
+Manchester,Princess Road,Barlow Moor Road,9210788605,9210788605,Barlow Moor Road,11.45,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,9210796656,9210796656,Princess Road,4.12,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,9210796657,9210796657,Barlow Moor Road,18.36,Proximity only,Extended approach,2.0,48.55,3104061766,4394360#1_1 -> 305741552_1
+Manchester,Princess Road,Barlow Moor Road,9210796678,9210796678,Barlow Moor Road,15.19,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,9210796679,9210796679,Barlow Moor Road,12.8,Controlled approach match,One-edge approach,1.0,1.38,25444999,4474061#3_0
+Manchester,Princess Road,Barlow Moor Road,9210822255,9210822255,Princess Road,10.18,Controlled approach match,One-edge approach,1.0,0.2,25444984,1073257997#2_0
+Manchester,Princess Road,Barlow Moor Road,1588976067,1588976067,Barlow Moor Road,18.03,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,31006419,31006419,Barlow Moor Road,21.3,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,9210644730,9210644730,Barlow Moor Road,16.8,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Barlow Moor Road,9210788612,9210788612,Barlow Moor Road,18.01,Controlled approach match,One-edge approach,1.0,2.55,25445006,4394362#2_0
+Manchester,Princess Road,Barlow Moor Road,9210796680,9210796680,Barlow Moor Road,16.0,Controlled approach match,One-edge approach,1.0,9.36,31006418,4824377#2_0
+Manchester,Princess Road,Barlow Moor Road,9210822256,9210822256,Barlow Moor Road,19.97,Proximity only,Unresolved,,,,
+Manchester,Princess Road,Nell Lane,6252257397,6252257397,Nell Lane,19.33,Proximity only,Extended approach,2.0,1.52,25445101,4336384#5_0 -> 4336384#6_0
+Manchester,Princess Road,Nell Lane,9275043190,9275043190,Princess Road,35.16,Controlled approach match,One-edge approach,1.0,28.33,25445101,145483372#1_0
+Manchester,Princess Road,Nell Lane,25445106,25445106,Nell Lane,34.22,Proximity only,Extended approach,2.0,17.95,234954,152549227#3_0 -> 152549227#4_0
+Manchester,Princess Road,Nell Lane,6252257399,6252257399,Princess Road,12.86,Controlled approach match,One-edge approach,1.0,17.38,234954,701379158#10_0
+Manchester,Princess Road,The Boulevard,9275230127,9275230127,Princess Road,15.08,Proximity only,Unresolved,,,,
+Manchester,Princess Road,The Boulevard,9275230128,9275230128,Princess Road,4.44,Controlled approach match,One-edge approach,1.0,4.13,27312568,701379158#8_0
+Manchester,Princess Road,The Boulevard,9275230129,9275230129,Princess Road,11.78,Controlled approach match,One-edge approach,1.0,1.58,25445113,949052573#3_0
+Manchester,Princess Road,The Boulevard,9275230130,9275230130,Princess Road,12.6,Controlled approach match,One-edge approach,1.0,7.66,360988951,701379158#5_0
+Manchester,Princess Road,The Boulevard,9275230125,9275230125,The Boulevard,17.32,Proximity only,Extended approach,2.0,6.82,27312568,32152132#1_0 -> 32152132#2_0
+Manchester,Princess Road,The Boulevard,9275230126,9275230126,The Boulevard,15.8,Proximity only,Extended approach,2.0,3.26,25445114,4447727#1_0 -> 4447727#2_0

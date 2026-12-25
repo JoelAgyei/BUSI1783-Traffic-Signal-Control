@@ -1,0 +1,5 @@
+candidate_id,city,side_road,controller_id,cycle_s,phase_count,main_lanes,side_lanes,main_phase,side_phase,original_main_s,original_side_s,adjustment_candidate
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,90.0,8,4,1,0,5,36.0,36.0,True
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,90.0,11,3,1,8,6,15.0,15.0,True
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,90.0,10,2,1,4,2,15.0,15.0,True
+AI_04,Manchester,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,90.0,7,4,2,3,5,27.0,27.0,True

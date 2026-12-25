@@ -1,0 +1,5 @@
+city,direction,count_point_id,nearest_edge,nearest_lane,edge_position,total_route_edges,edge_role,distance_m
+Birmingham,N,6392,759165572#5,759165572#5_1,8,39,Internal route segment,15.45
+Birmingham,S,26395,448158587#1,448158587#1_0,8,33,Internal route segment,1.37
+Manchester,N,37809,526771299#3,526771299#3_2,2,18,Internal route segment,11.72
+Manchester,S,17675,4243889#9,4243889#9_1,6,33,Internal route segment,3.48

@@ -1,0 +1,14 @@
+reference_id,city,side_road,incoming_road,connections,minimum_green_s,maximum_green_s,minimum_priority_s,maximum_priority_s,maximum_yielding_s
+TLS_01,Birmingham,Pebble Mill Road,Bristol Road,11,12.0,12.0,0.0,12.0,12.0
+TLS_02,Birmingham,Priory Road,Bristol Road,10,36.0,45.0,0.0,36.0,45.0
+TLS_02,Birmingham,Priory Road,Priory Road,12,36.0,81.0,0.0,81.0,36.0
+TLS_03,Birmingham,Wellington Road,Bristol Road,4,12.0,12.0,12.0,12.0,0.0
+TLS_04,Manchester,Barlow Moor Road,Barlow Moor Road,11,14.0,15.0,14.0,15.0,0.0
+TLS_04,Manchester,Barlow Moor Road,Princess Road,5,15.0,15.0,15.0,15.0,0.0
+TLS_05,Manchester,Barlow Moor Road,Barlow Moor Road,13,36.0,82.0,0.0,82.0,40.0
+TLS_06,Manchester,Barlow Moor Road,Barlow Moor Road,2,41.0,41.0,41.0,41.0,0.0
+TLS_06,Manchester,Barlow Moor Road,Princess Road,7,41.0,41.0,41.0,41.0,0.0
+TLS_07,Manchester,Nell Lane,Nell Lane,8,15.0,15.0,15.0,15.0,0.0
+TLS_07,Manchester,Nell Lane,Princess Road,2,15.0,15.0,15.0,15.0,0.0
+TLS_08,Manchester,The Boulevard,Princess Road,8,26.0,57.0,0.0,57.0,27.0
+TLS_08,Manchester,The Boulevard,The Boulevard,10,26.0,86.0,0.0,86.0,57.0

@@ -1,0 +1,5 @@
+city,direction,vehicle_id,edge_count,arrived,departure_s,arrival_s,travel_time_s,route_length_m,waiting_time_s,time_loss_s,simulation_warning_lines
+Birmingham,N,test_N,39,True,0.0,289.0,289.0,2154.52,91.0,118.94,0
+Birmingham,S,test_S,33,True,0.0,175.0,175.0,2146.34,9.0,25.56,0
+Manchester,N,test_N,18,True,0.0,247.0,247.0,2328.94,41.0,63.18,0
+Manchester,S,test_S,33,True,0.0,235.0,235.0,2314.49,54.0,73.94,0

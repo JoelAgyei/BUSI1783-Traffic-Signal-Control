@@ -1,0 +1,12 @@
+assessment,count
+Total observations,192
+Invalid or missing dates,0
+Invalid observation hours,0
+Missing or unexpected directions,0
+Duplicate observation rows,0
+Date and year inconsistencies,0
+Observations outside study period,0
+Missing vehicle count values,0
+Negative vehicle count values,0
+Non-integer vehicle count values,0
+Motor vehicle total inconsistencies,0

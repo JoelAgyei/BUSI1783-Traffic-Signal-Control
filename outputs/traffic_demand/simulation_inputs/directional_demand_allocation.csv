@@ -1,0 +1,13 @@
+city,direction,count_point_id,scenario,percentile,target_volume,vehicles_per_hour,absolute_difference,reference_date,reference_hour,reference_interval,two_wheeled_motor_vehicles,cars_and_taxis,buses_and_coaches,lgvs,all_hgvs,demand_basis,boundary_status
+Birmingham,N,6392,Low,25,861.25,863,1.75,2022-07-01,11,11:00–12:00,4,687,7,124,41,Observed directional reference,Assumed inflow from internal count point
+Birmingham,S,26395,Low,25,775.5,792,16.5,2022-05-06,7,07:00–08:00,3,623,10,118,38,Observed directional reference,Assumed inflow from internal count point
+Birmingham,N,6392,Moderate,50,888.0,890,2.0,2022-07-01,14,14:00–15:00,11,727,11,111,30,Observed directional reference,Assumed inflow from internal count point
+Birmingham,S,26395,Moderate,50,915.0,925,10.0,2022-05-06,8,08:00–09:00,6,760,10,107,42,Observed directional reference,Assumed inflow from internal count point
+Birmingham,N,6392,High,90,956.4,957,0.6,2022-07-01,7,07:00–08:00,9,788,9,126,25,Observed directional reference,Assumed inflow from internal count point
+Birmingham,S,26395,High,90,1128.5,1135,6.5,2022-05-06,16,16:00–17:00,23,1001,12,90,9,Observed directional reference,Assumed inflow from internal count point
+Manchester,N,37809,Low,25,2209.75,2215,5.25,2023-04-20,14,14:00–15:00,7,1884,34,262,28,Observed directional reference,Assumed inflow from internal count point
+Manchester,S,17675,Low,25,1440.5,1441,0.5,2021-07-16,11,11:00–12:00,2,1123,13,262,41,Observed directional reference,Assumed inflow from internal count point
+Manchester,N,37809,Moderate,50,2483.5,2465,18.5,2022-03-25,9,09:00–10:00,6,2082,19,322,36,Observed directional reference,Assumed inflow from internal count point
+Manchester,S,17675,Moderate,50,1666.0,1662,4.0,2021-07-16,18,18:00–19:00,7,1528,16,100,11,Observed directional reference,Assumed inflow from internal count point
+Manchester,N,37809,High,90,2938.4,2915,23.4,2024-10-18,8,08:00–09:00,9,2473,21,361,51,Observed directional reference,Assumed inflow from internal count point
+Manchester,S,17675,High,90,2041.2,2046,4.8,2023-09-13,18,18:00–19:00,9,1913,17,103,4,Observed directional reference,Assumed inflow from internal count point

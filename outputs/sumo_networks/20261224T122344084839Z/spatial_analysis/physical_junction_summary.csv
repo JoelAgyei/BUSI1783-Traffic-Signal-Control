@@ -1,0 +1,7 @@
+city,main_road,side_road,shared_network_nodes,associated_controllers,eligible_controllers,eligible_controller_ids,status
+Birmingham,Bristol Road,Pebble Mill Road,3,0,0,,Nearby controller review required
+Birmingham,Bristol Road,Priory Road,4,0,0,,Nearby controller review required
+Birmingham,Bristol Road,Wellington Road,2,0,0,,Nearby controller review required
+Manchester,Princess Road,Barlow Moor Road,9,1,1,3104061766,Direct candidate identified
+Manchester,Princess Road,Nell Lane,3,0,0,,Nearby controller review required
+Manchester,Princess Road,The Boulevard,4,0,0,,Nearby controller review required

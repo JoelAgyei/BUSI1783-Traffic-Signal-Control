@@ -1,0 +1,9 @@
+reference_id,city,side_road,passenger_connections,distinct_signal_indices,incoming_roads,incoming_lanes,minimum_green_s,maximum_green_s,priority_connections,yielding_connections,no_green_connections
+TLS_01,Birmingham,Pebble Mill Road,11,11,1,8,12.0,12.0,10,1,0
+TLS_02,Birmingham,Priory Road,22,22,2,11,36.0,81.0,13,11,0
+TLS_03,Birmingham,Wellington Road,4,4,1,4,12.0,12.0,4,0,0
+TLS_04,Manchester,Barlow Moor Road,16,16,2,11,14.0,15.0,16,0,0
+TLS_05,Manchester,Barlow Moor Road,13,13,1,10,36.0,82.0,12,3,0
+TLS_06,Manchester,Barlow Moor Road,9,9,2,7,41.0,41.0,9,0,0
+TLS_07,Manchester,Nell Lane,10,10,2,6,15.0,15.0,10,0,0
+TLS_08,Manchester,The Boulevard,18,18,2,8,26.0,86.0,14,6,0

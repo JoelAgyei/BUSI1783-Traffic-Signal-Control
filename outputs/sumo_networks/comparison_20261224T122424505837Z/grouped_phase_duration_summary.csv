@@ -1,0 +1,29 @@
+city,side_road,reference_id,phase_classification,duration_s
+Birmingham,Pebble Mill Road,TLS_01,All red,1.0
+Birmingham,Pebble Mill Road,TLS_01,Amber transition,18.0
+Birmingham,Pebble Mill Road,TLS_01,Main road green,36.0
+Birmingham,Pebble Mill Road,TLS_01,No identified passenger green,35.0
+Birmingham,Priory Road,TLS_02,All red,3.0
+Birmingham,Priory Road,TLS_02,Amber transition,9.0
+Birmingham,Priory Road,TLS_02,Both named roads green,42.0
+Birmingham,Priory Road,TLS_02,Side road green,36.0
+Birmingham,Wellington Road,TLS_03,Amber transition,18.0
+Birmingham,Wellington Road,TLS_03,Main road green,24.0
+Birmingham,Wellington Road,TLS_03,No identified passenger green,48.0
+Manchester,Barlow Moor Road,TLS_04,All red,1.0
+Manchester,Barlow Moor Road,TLS_04,Amber transition,15.0
+Manchester,Barlow Moor Road,TLS_04,Main road green,15.0
+Manchester,Barlow Moor Road,TLS_04,Side road green,59.0
+Manchester,Barlow Moor Road,TLS_05,All red,2.0
+Manchester,Barlow Moor Road,TLS_05,Amber transition,9.0
+Manchester,Barlow Moor Road,TLS_05,Side road green,79.0
+Manchester,Barlow Moor Road,TLS_06,All red,2.0
+Manchester,Barlow Moor Road,TLS_06,Amber transition,6.0
+Manchester,Barlow Moor Road,TLS_06,Both named roads green,41.0
+Manchester,Barlow Moor Road,TLS_06,Main road green,41.0
+Manchester,Nell Lane,TLS_07,Amber transition,15.0
+Manchester,Nell Lane,TLS_07,Main road green,15.0
+Manchester,Nell Lane,TLS_07,Side road green,60.0
+Manchester,The Boulevard,TLS_08,All red,1.0
+Manchester,The Boulevard,TLS_08,Amber transition,9.0
+Manchester,The Boulevard,TLS_08,Both named roads green,80.0

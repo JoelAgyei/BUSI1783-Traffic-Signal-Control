@@ -1,0 +1,5 @@
+city,completed_journey_metric,matched_pairs,shorter_pairs,also_lower_completion,also_no_system_time_saving
+Birmingham,Mean travel time,90,54,11,19
+Birmingham,Mean waiting time,90,54,11,19
+Manchester,Mean travel time,90,89,0,0
+Manchester,Mean waiting time,90,89,0,0

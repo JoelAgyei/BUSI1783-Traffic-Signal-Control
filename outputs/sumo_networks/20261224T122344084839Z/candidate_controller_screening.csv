@@ -1,0 +1,134 @@
+city,controller_id,has_program,controlled_connections,street_names,matched_streets,direct_warning_count,programme_available,has_controlled_connections,preliminary_candidate
+Manchester,5931577476,True,14,Nell Lane,Nell Lane,0,True,True,True
+Manchester,5931577478,True,14,Nell Lane,Nell Lane,0,True,True,True
+Manchester,25445136,True,6,Princess Road,Princess Road,0,True,True,True
+Manchester,25445137,True,6,Princess Road,Princess Road,0,True,True,True
+Manchester,6252257397,True,6,Nell Lane,Nell Lane,0,True,True,True
+Manchester,10708219224,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,10708219225,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,1674506581,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,1674506592,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,25885787,True,3,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,28889306,True,3,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,3104061765,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,3104061770,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,5456595606,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,6679520009,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,6679520012,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,7529642103,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,9210788613,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,9210788614,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,9275043190,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,9275097117,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,9275227073,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,9275251568,True,3,Princess Road,Princess Road,0,True,True,True
+Manchester,9288532861,True,3,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,12526763986,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,1588976164,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,1680937836,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,25445065,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,25445069,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,25445106,True,2,Nell Lane,Nell Lane,0,True,True,True
+Manchester,255673364,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,3104061766,True,2,Barlow Moor Road; Princess Road,Barlow Moor Road; Princess Road,0,True,True,True
+Manchester,3104061769,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,3104061772,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,3104061773,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,3104061775,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,4814023480,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,6031777411,True,2,Nell Lane,Nell Lane,0,True,True,True
+Manchester,6044373013,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,6252257399,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,6412435524,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,6412435527,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,6412435550,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,6412435553,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,6466533942,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9210788604,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210788605,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210796656,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9210796657,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210796678,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210796679,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210822255,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9211098751,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9273108088,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9273108094,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9275227074,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9275230127,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9275230128,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9275230129,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9275230130,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9275230135,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9275230139,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9275251567,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9278897727,True,2,Nell Lane,Nell Lane,0,True,True,True
+Manchester,9278897729,True,2,Nell Lane,Nell Lane,0,True,True,True
+Manchester,9288520527,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9288520528,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9288520529,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9288520530,True,2,Princess Road,Princess Road,0,True,True,True
+Manchester,9288532821,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9288532828,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9288532829,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9288532834,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9467095467,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9467095468,True,2,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,1588976067,True,1,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,255672579,True,1,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,31006419,True,1,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210644730,True,1,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210788612,True,1,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210796680,True,1,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9210822256,True,1,Barlow Moor Road,Barlow Moor Road,0,True,True,True
+Manchester,9275230125,True,1,The Boulevard,The Boulevard,0,True,True,True
+Manchester,9275230126,True,1,The Boulevard,The Boulevard,0,True,True,True
+Manchester,4656539551,False,5,Barlow Moor Road; Metrolink,Barlow Moor Road,0,False,True,False
+Manchester,4656539553,False,5,Barlow Moor Road; Metrolink,Barlow Moor Road,0,False,True,False
+Manchester,5931579089,False,3,Metrolink; Nell Lane,Nell Lane,0,False,True,False
+Manchester,6044372880,False,3,Metrolink; Nell Lane,Nell Lane,0,False,True,False
+Birmingham,2632458328,True,11,Priory Road,Priory Road,0,True,True,True
+Birmingham,1654431876,True,8,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,1654453894,True,8,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,4289037112,True,6,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,4289037115,True,6,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,6531623402,True,6,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,901541010,True,5,Priory Road,Priory Road,0,True,True,True
+Birmingham,4235496161,True,4,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,1654512305,True,3,Priory Road,Priory Road,0,True,True,True
+Birmingham,205168,True,3,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,269957921,True,3,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,269957922,True,3,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,3220349377,True,3,Priory Road,Priory Road,0,True,True,True
+Birmingham,3909968540,True,3,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,3909968541,True,3,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,3909968543,True,3,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,3909968544,True,3,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,870928537,True,3,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,9642778806,True,3,Priory Road,Priory Road,0,True,True,True
+Birmingham,12851914441,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,1455941071,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,1654512298,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,1654512324,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,205170,True,2,Belgrave Middleway,Belgrave Middleway,0,True,True,True
+Birmingham,2396677850,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,2396677854,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,2714183903,True,2,Priory Road,Priory Road,0,True,True,True
+Birmingham,2714183910,True,2,Priory Road,Priory Road,0,True,True,True
+Birmingham,3901373410,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,3909999501,True,2,Longmore Street,Longmore Street,0,True,True,True
+Birmingham,4475332417,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,470620993,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,520328158,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,520328167,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,6531551564,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,6531623396,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,6531623403,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,6531709012,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,6531709013,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,8286963678,True,2,Bristol Road,Bristol Road,0,True,True,True
+Birmingham,3909968545,True,1,Longmore Street,Longmore Street,0,True,True,True
+Birmingham,3909968551,True,1,Longmore Street,Longmore Street,0,True,True,True
+Birmingham,3910023002,True,1,Longmore Street,Longmore Street,0,True,True,True
+Birmingham,6135353165,True,1,Pebble Mill Road,Pebble Mill Road,0,True,True,True
+Birmingham,9642778805,True,1,Priory Road,Priory Road,0,True,True,True

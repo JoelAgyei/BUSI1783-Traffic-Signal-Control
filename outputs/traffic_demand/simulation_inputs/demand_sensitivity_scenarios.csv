@@ -1,0 +1,19 @@
+city,main_demand_scenario,side_demand_scenario,northbound,southbound,main_road_demand,side_road_approaches,shared_controller_approaches,vehicles_per_side_approach,total_side_road_demand,total_network_demand,side_demand_basis
+Birmingham,Low,None,863,792,1655,3,1,0,0,1655,Assumed sensitivity condition
+Birmingham,Low,Lower,863,792,1655,3,1,60,180,1835,Assumed sensitivity condition
+Birmingham,Low,Higher,863,792,1655,3,1,120,360,2015,Assumed sensitivity condition
+Birmingham,Moderate,None,890,925,1815,3,1,0,0,1815,Assumed sensitivity condition
+Birmingham,Moderate,Lower,890,925,1815,3,1,60,180,1995,Assumed sensitivity condition
+Birmingham,Moderate,Higher,890,925,1815,3,1,120,360,2175,Assumed sensitivity condition
+Birmingham,High,None,957,1135,2092,3,1,0,0,2092,Assumed sensitivity condition
+Birmingham,High,Lower,957,1135,2092,3,1,60,180,2272,Assumed sensitivity condition
+Birmingham,High,Higher,957,1135,2092,3,1,120,360,2452,Assumed sensitivity condition
+Manchester,Low,None,2215,1441,3656,3,3,0,0,3656,Assumed sensitivity condition
+Manchester,Low,Lower,2215,1441,3656,3,3,60,180,3836,Assumed sensitivity condition
+Manchester,Low,Higher,2215,1441,3656,3,3,120,360,4016,Assumed sensitivity condition
+Manchester,Moderate,None,2465,1662,4127,3,3,0,0,4127,Assumed sensitivity condition
+Manchester,Moderate,Lower,2465,1662,4127,3,3,60,180,4307,Assumed sensitivity condition
+Manchester,Moderate,Higher,2465,1662,4127,3,3,120,360,4487,Assumed sensitivity condition
+Manchester,High,None,2915,2046,4961,3,3,0,0,4961,Assumed sensitivity condition
+Manchester,High,Lower,2915,2046,4961,3,3,60,180,5141,Assumed sensitivity condition
+Manchester,High,Higher,2915,2046,4961,3,3,120,360,5321,Assumed sensitivity condition

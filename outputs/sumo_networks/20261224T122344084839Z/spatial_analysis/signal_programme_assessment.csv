@@ -1,0 +1,32 @@
+city,main_road,side_road,controller_id,programme_id,programme_type,programme_available,phase_count,nominal_cycle_s,controlled_connections,distinct_signal_indices,green_phase_count,yellow_phase_count,all_red_phase_count,distinct_green_patterns,valid_signal_indices,assessment
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,0,static,True,4,90.0,6,6,3,2,0,2,True,Multiple green patterns
+Birmingham,Bristol Road,Pebble Mill Road,6135353165,0,static,True,3,90.0,1,1,1,1,1,1,True,Single green pattern
+Birmingham,Bristol Road,Priory Road,2632458328,0,static,True,4,90.0,11,11,2,2,0,2,True,Multiple green patterns
+Birmingham,Bristol Road,Priory Road,1654512298,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Birmingham,Bristol Road,Priory Road,2714183910,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Birmingham,Bristol Road,Priory Road,6531623396,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Birmingham,Bristol Road,Wellington Road,6531709013,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,3104061770,0,static,True,3,90.0,3,3,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,6679520012,0,static,True,3,90.0,3,3,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,9210788613,0,static,True,3,90.0,3,3,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,9275097117,0,static,True,3,90.0,3,3,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,12526763986,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,1588976164,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,3104061766,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,3104061772,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,6466533942,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,9210788604,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,9210796657,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,9210796679,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,9210822255,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,9210788612,0,static,True,3,90.0,1,1,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Barlow Moor Road,9210796680,0,static,True,3,90.0,1,1,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Nell Lane,6252257397,0,static,True,3,90.0,6,6,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Nell Lane,9275043190,0,static,True,3,90.0,3,3,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Nell Lane,25445106,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,Nell Lane,6252257399,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,The Boulevard,9275230128,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,The Boulevard,9275230129,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,The Boulevard,9275230130,0,static,True,3,90.0,2,2,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,The Boulevard,9275230125,0,static,True,3,90.0,1,1,1,1,1,1,True,Single green pattern
+Manchester,Princess Road,The Boulevard,9275230126,0,static,True,3,90.0,1,1,1,1,1,1,True,Single green pattern

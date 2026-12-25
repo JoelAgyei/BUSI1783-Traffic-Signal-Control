@@ -1,0 +1,9 @@
+candidate_id,city,side_road,period,baseline,main_priority,side_priority,total_decisions,baseline_pct,main_priority_pct,side_priority_pct
+AI_01,Birmingham,Priory Road,Clearance,0,1800,0,1800,0,100,0
+AI_01,Birmingham,Priory Road,Demand,0,3510,0,3510,0,100,0
+AI_02,Manchester,Barlow Moor Road,Clearance,0,1800,0,1800,0,100,0
+AI_02,Manchester,Barlow Moor Road,Demand,90,3400,20,3510,2.56410256410256,96.8660968660969,0.56980056980057
+AI_03,Manchester,Nell Lane,Clearance,0,600,1200,1800,0,33.3333333333333,66.6666666666667
+AI_03,Manchester,Nell Lane,Demand,180,1140,2190,3510,5.12820512820513,32.4786324786325,62.3931623931624
+AI_04,Manchester,The Boulevard,Clearance,1800,0,0,1800,100,0,0
+AI_04,Manchester,The Boulevard,Demand,3330,0,180,3510,94.8717948717949,0,5.12820512820513

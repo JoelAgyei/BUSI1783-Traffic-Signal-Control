@@ -1,0 +1,139 @@
+city,log_line,category,warning_message
+Birmingham,21,Road type interpretation,Warning: Discarding unknown compound 'cycleway.track' in type 'cycleway.track|highway.secondary' (first occurrence for edge '4704584').
+Birmingham,22,Road type interpretation,Warning: Discarding unknown compound 'bus' in type 'bus|highway.tertiary|psv' (first occurrence for edge '7631638').
+Birmingham,23,Road type interpretation,Warning: Discarding unknown compound 'psv' in type 'bus|highway.tertiary|psv' (first occurrence for edge '7631638').
+Birmingham,24,Road type interpretation,Warning: Discarding unknown compound 'cycleway.lane' in type 'cycleway.lane|highway.tertiary' (first occurrence for edge '7631712').
+Birmingham,25,Road type interpretation,Warning: Discarding unknown compound 'psv' in type 'highway.tertiary|psv' (first occurrence for edge '24847463').
+Birmingham,26,Discarded or ignored attributes,Warning: Discarding unusable type 'waterway.river' (first occurrence for edge '24998705').
+Birmingham,27,Discarded or ignored attributes,Warning: Discarding unusable type 'waterway.canal' (first occurrence for edge '27816289').
+Birmingham,28,Discarded or ignored attributes,Warning: Discarding unusable type 'waterway.stream' (first occurrence for edge '33033385').
+Birmingham,29,Discarded or ignored attributes,Warning: Discarding unusable type 'railway.platform' (first occurrence for edge '92149499').
+Birmingham,30,Discarded or ignored attributes,Warning: Discarding unusable type 'railway.abandoned' (first occurrence for edge '329230261').
+Birmingham,31,Other — manual review,Warning: No way found for reference '30772417' in relation '73552'
+Birmingham,32,Other — manual review,Warning: No way found for reference '33686691' in relation '73552'
+Birmingham,33,Movement restrictions,Warning: Ignoring restriction relation '73552' with unknown from-way.
+Birmingham,34,Movement restrictions,Warning: Ignoring restriction relation '73552' with unknown to-way.
+Birmingham,35,Other — manual review,Warning: No way found for reference '135646443' in relation '74674'
+Birmingham,36,Movement restrictions,Warning: Ignoring restriction relation '74674' with unknown from-way.
+Birmingham,37,Discarded or ignored attributes,Warning: PT line in relation 74680 with no stops ignored. Probably OSM file is incomplete.
+Birmingham,38,Discarded or ignored attributes,Warning: PT line in relation 90807 with no stops ignored. Probably OSM file is incomplete.
+Birmingham,39,Discarded or ignored attributes,Warning: PT line in relation 144603 with no stops ignored. Probably OSM file is incomplete.
+Birmingham,40,Discarded or ignored attributes,Warning: PT line in relation 167785 with no stops ignored. Probably OSM file is incomplete.
+Birmingham,41,Discarded or ignored attributes,Warning: PT line in relation 176896 with no stops ignored. Probably OSM file is incomplete.
+Birmingham,42,Other — manual review,"Warning: PT line 'NXWM Bus Route 63' in relation 1086554 has a gap of 6 stops, only keeping first part."
+Birmingham,43,Other — manual review,Warning: No way found for reference '4017640' in relation '2245391'
+Birmingham,44,Movement restrictions,Warning: Ignoring restriction relation '2245391' with unknown to-way.
+Birmingham,45,Other — manual review,Warning: No way found for reference '267591920' in relation '3126636'
+Birmingham,46,Movement restrictions,Warning: Ignoring restriction relation '3126636' with unknown from-way.
+Birmingham,47,Movement restrictions,Warning: Ignoring restriction relation '3126636' with unknown to-way.
+Birmingham,48,Movement restrictions,Warning: Ignoring restriction relation '6712499' with unknown from-way.
+Birmingham,49,Movement restrictions,Warning: Ignoring restriction relation '6712499' with unknown to-way.
+Birmingham,50,Movement restrictions,Warning: direction of restriction relation could not be determined
+Birmingham,51,Movement restrictions,Warning: Ignoring restriction relation '8138785'.
+Birmingham,52,Movement restrictions,Warning: direction of restriction relation could not be determined
+Birmingham,53,Movement restrictions,Warning: Ignoring restriction relation '8138787'.
+Birmingham,54,Movement restrictions,Warning: direction of restriction relation could not be determined
+Birmingham,55,Movement restrictions,Warning: Ignoring restriction relation '8138790'.
+Birmingham,56,Movement restrictions,Warning: direction of restriction relation could not be determined
+Birmingham,57,Movement restrictions,Warning: Ignoring restriction relation '9563066'.
+Birmingham,58,Movement restrictions,Warning: direction of restriction relation could not be determined
+Birmingham,59,Movement restrictions,Warning: Ignoring restriction relation '9563069'.
+Birmingham,60,Movement restrictions,Warning: Ignoring restriction relation '12266750' with unknown from-way.
+Birmingham,61,Movement restrictions,Warning: Ignoring restriction relation '12266750' with unknown to-way.
+Birmingham,62,Discarded or ignored attributes,"Warning: Could not assign stop '367675358' to pt line '1086554' (closest edge '-448158587#0', distance 401.13). Ignoring!"
+Birmingham,63,Discarded or ignored attributes,"Warning: Could not assign stop '367675343' to pt line '1086554' (closest edge '-448158587#0', distance 429.30). Ignoring!"
+Birmingham,64,Other — manual review,Warning: Removed invalid stop '367675358' from line '1086554'.
+Birmingham,65,Other — manual review,Warning: Removed invalid stop '367675343' from line '1086554'.
+Birmingham,66,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '11822300712'.
+Birmingham,67,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '11822300721'.
+Birmingham,68,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '307002454'.
+Birmingham,69,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '307003880'.
+Birmingham,70,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '418901491'.
+Birmingham,71,Network geometry,Warning: Found sharp turn with radius 1.26 at the start of edge '-1240920483'.
+Birmingham,72,Network geometry,Warning: Found sharp turn with radius 8.82 at the start of edge '-25039019#3'.
+Birmingham,73,Network geometry,Warning: Found sharp turn with radius 8.23 at the start of edge '-66923844#0'.
+Birmingham,74,Network geometry,Warning: Found sharp turn with radius 4.64 at the end of edge '-81160995#3'.
+Birmingham,75,Network geometry,Warning: Found sharp turn with radius 1.26 at the end of edge '1240920483'.
+Birmingham,76,Junction configuration,Warning: Shape for junction '207261' has distance 20.54 to its given position.
+Birmingham,77,Traffic signal configuration,Warning: The traffic light '2632458272' does not control any links; it will not be build.
+Birmingham,78,Traffic signal configuration,Warning: Could not build program '0' for traffic light '2632458272'
+Birmingham,79,Lane configuration,Warning: Minor green from edge '206806600' to edge '4704583#3' exceeds 19.44m/s. Maybe a left-turn lane is missing.
+Birmingham,80,Network connectivity,"Warning: Speed of straight connection '391543624#0_0->391543624#1_0' reduced by 5.81 due to turning radius of 11.86 (length=4.86, angle=40.18)."
+Birmingham,81,Network connectivity,"Warning: Speed of straight connection '-391543624#1_0->-391543624#0_0' reduced by 6.48 due to turning radius of 9.98 (length=4.03, angle=40.18)."
+Birmingham,82,Network connectivity,"Warning: Speed of straight connection '202264516_0->688171010_1' reduced by 8.69 due to turning radius of 15.12 (length=14.24, angle=71.98)."
+Birmingham,83,Network connectivity,"Warning: Speed of straight connection '23753623_0->-1240920483_0' reduced by 9.77 due to turning radius of 3.08 (length=3.06, angle=91.91)."
+Birmingham,84,Network connectivity,"Warning: Speed of straight connection '450326964_0->23774754#0_0' reduced by 6.80 due to turning radius of 23.03 (length=7.35, angle=33.95)."
+Birmingham,85,Lane configuration,Warning: Minor green from edge '206806600' to edge '4704583#3' exceeds 19.44m/s. Maybe a left-turn lane is missing.
+Birmingham,86,Junction configuration,Warning: 7 total messages of type: Ambiguity in turnarounds computation at junction '%'.
+Birmingham,87,Road type interpretation,Warning: 8 total messages of type: Discarding unknown compound '%' in type '%' (first occurrence for edge '%').
+Birmingham,88,Discarded or ignored attributes,Warning: 6 total messages of type: Discarding unusable type '%' (first occurrence for edge '%').
+Birmingham,89,Network geometry,Warning: 7 total messages of type: Found sharp turn with radius % at the % of edge '%'.
+Birmingham,90,Movement restrictions,Warning: 15 total messages of type: Ignoring restriction relation '%' with unknown from-way.
+Birmingham,91,Movement restrictions,Warning: 15 total messages of type: Ignoring restriction relation '%' with unknown to-way.
+Birmingham,92,Movement restrictions,Warning: 10 total messages of type: Ignoring restriction relation '%'.
+Birmingham,93,Other — manual review,Warning: 32 total messages of type: No way found for reference '%' in relation '%'
+Birmingham,94,Discarded or ignored attributes,Warning: 26 total messages of type: PT line in relation % with no stops ignored. Probably OSM file is incomplete.
+Birmingham,95,Network connectivity,"Warning: 10 total messages of type: Speed of % connection '%' reduced by % due to turning radius of % (length=%, angle=%)."
+Birmingham,96,Movement restrictions,Warning: 10 total messages of type: direction of restriction relation could not be determined%
+Manchester,21,Track configuration,Warning: Ignoring track count 2 for edge '95391870'.
+Manchester,22,Road type interpretation,Warning: Discarding unknown compound 'cycleway.lane' in type 'cycleway.lane|highway.trunk' (first occurrence for edge '4415024').
+Manchester,23,Road type interpretation,Warning: Discarding unknown compound 'cycleway.lane' in type 'cycleway.lane|highway.residential' (first occurrence for edge '4637911').
+Manchester,24,Road type interpretation,Warning: Discarding unknown compound 'cycleway.track' in type 'cycleway.track|highway.tertiary' (first occurrence for edge '4767104').
+Manchester,25,Road type interpretation,Warning: Discarding unknown compound 'bus' in type 'bus|highway.service' (first occurrence for edge '8363415').
+Manchester,26,Discarded or ignored attributes,Warning: Discarding unusable type 'waterway.stream' (first occurrence for edge '28004288').
+Manchester,27,Road type interpretation,Warning: Discarding unknown compound 'cycleway.opposite_lane' in type 'cycleway.opposite_lane|highway.residential' (first occurrence for edge '32149484').
+Manchester,28,Discarded or ignored attributes,Warning: Discarding unusable type 'waterway.river' (first occurrence for edge '41849976').
+Manchester,29,Discarded or ignored attributes,Warning: Discarding unusable type 'railway.razed' (first occurrence for edge '113517289').
+Manchester,30,Discarded or ignored attributes,Warning: Discarding unusable type 'railway.platform' (first occurrence for edge '119132520').
+Manchester,31,Discarded or ignored attributes,Warning: Discarding unusable type 'waterway.drain' (first occurrence for edge '953016318').
+Manchester,32,Other — manual review,Warning: No way found for reference '566676255' in relation '8081112'
+Manchester,33,Other — manual review,Warning: No way found for reference '4849153' in relation '8081112'
+Manchester,34,Movement restrictions,Warning: Ignoring restriction relation '8081112' with unknown from-way.
+Manchester,35,Movement restrictions,Warning: Ignoring restriction relation '8081112' with unknown to-way.
+Manchester,36,Other — manual review,Warning: No way found for reference '4849153' in relation '8081113'
+Manchester,37,Other — manual review,Warning: No way found for reference '4849153' in relation '8081113'
+Manchester,38,Movement restrictions,Warning: Ignoring restriction relation '8081113' with unknown from-way.
+Manchester,39,Movement restrictions,Warning: Ignoring restriction relation '8081113' with unknown to-way.
+Manchester,40,Other — manual review,Warning: No way found for reference '4641192' in relation '11591374'
+Manchester,41,Movement restrictions,Warning: Ignoring restriction relation '11591374' with unknown from-way.
+Manchester,42,Movement restrictions,Warning: Ignoring restriction relation '11591374' with unknown to-way.
+Manchester,43,Movement restrictions,Warning: direction of restriction relation could not be determined
+Manchester,44,Movement restrictions,Warning: Ignoring restriction relation '13086934'.
+Manchester,45,Movement restrictions,Warning: direction of restriction relation could not be determined
+Manchester,46,Movement restrictions,Warning: Ignoring restriction relation '13086935'.
+Manchester,47,Discarded or ignored attributes,Warning: PT line in relation 13845025 with no stops ignored. Probably OSM file is incomplete.
+Manchester,48,Discarded or ignored attributes,Warning: PT line in relation 14281904 with no stops ignored. Probably OSM file is incomplete.
+Manchester,49,Other — manual review,"Warning: PT line 'TfGM Route 84 → Chorlton' in relation 14291969 has a gap of 5 stops, only keeping first part."
+Manchester,50,Other — manual review,"Warning: PT line 'TfGM Route 84 → Withington' in relation 14291970 has a gap of 5 stops, only keeping first part."
+Manchester,51,Other — manual review,"Warning: PT line 'TfGM Route 85A → Manchester' in relation 14296655 has a gap of 6 stops, only keeping first part."
+Manchester,52,Other — manual review,"Warning: PT line 'TfGM Route 85A → Chorlton' in relation 14296691 has a gap of 4 stops, only keeping first part."
+Manchester,53,Movement restrictions,Warning: Ignoring restriction relation '17194060' with unknown from-way.
+Manchester,54,Movement restrictions,Warning: Ignoring restriction relation '17194060' with unknown to-way.
+Manchester,55,Movement restrictions,Warning: Ignoring restriction relation '17194061' with unknown to-way.
+Manchester,56,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '11886893743'.
+Manchester,57,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '13893831672'.
+Manchester,58,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '13893831677'.
+Manchester,59,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '1912539748'.
+Manchester,60,Junction configuration,Warning: Ambiguity in turnarounds computation at junction '6507511868'.
+Manchester,61,Network geometry,Warning: Found sharp turn with radius 8.64 at the start of edge '-152549338#0'.
+Manchester,62,Network geometry,Warning: Found sharp turn with radius 6.35 at the start of edge '-4524760#4'.
+Manchester,63,Network geometry,Warning: Found sharp turn with radius 8.44 at the end of edge '-4849072#0'.
+Manchester,64,Network geometry,Warning: Found sharp turn with radius 3.39 at the end of edge '1073257994#0'.
+Manchester,65,Network geometry,Warning: Found sharp turn with radius 8.64 at the end of edge '152549338#0'.
+Manchester,66,Junction configuration,Warning: Converting invalid rail_crossing to priority junction '1105881916'.
+Manchester,67,Other — manual review,Warning: The rail crossing '1105881932' does not have any roads.
+Manchester,68,Other — manual review,Warning: The rail crossing '1339404326' does not have any roads.
+Manchester,69,Other — manual review,Warning: The rail crossing '1339404346' does not have any roads.
+Manchester,70,Other — manual review,Warning: The rail crossing '4656539555' does not have any roads.
+Manchester,71,Other — manual review,Warning: The rail crossing '5931579088' does not have any roads.
+Manchester,72,Traffic signal configuration,Warning: The traffic light '5456595609' does not control any links; it will not be build.
+Manchester,73,Traffic signal configuration,Warning: Could not build program '0' for traffic light '5456595609'
+Manchester,74,Network connectivity,Warning: Connection '-58615579#5_0->836333809_0' is only 0.03m short.
+Manchester,75,Lane configuration,Warning: Intersecting left turns at junction '11186703791' from lane '1207291282#0_0' and lane '-1207291282#1_0' (increase junction radius to avoid this).
+Manchester,76,Network connectivity,"Warning: Speed of straight connection '953289228#0_0->953289228#1_0' reduced by 5.90 due to turning radius of 11.62 (length=4.47, angle=38.66)."
+Manchester,77,Network connectivity,"Warning: Speed of straight connection '-953289228#1_0->-953289228#0_0' reduced by 8.42 due to turning radius of 5.43 (length=2.59, angle=47.05)."
+Manchester,78,Network connectivity,"Warning: Speed of straight connection '-953289228#0_0->-953289228#2_0' reduced by 5.54 due to turning radius of 12.69 (length=3.18, angle=30.32)."
+Manchester,79,Road type interpretation,Warning: 10 total messages of type: Discarding unknown compound '%' in type '%' (first occurrence for edge '%').
+Manchester,80,Network geometry,Warning: 10 total messages of type: Found sharp turn with radius % at the % of edge '%'.
+Manchester,81,Other — manual review,Warning: 9 total messages of type: No way found for reference '%' in relation '%'
+Manchester,82,Other — manual review,Warning: 16 total messages of type: The rail crossing '%' does not have any roads.

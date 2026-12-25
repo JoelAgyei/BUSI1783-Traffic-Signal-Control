@@ -1,0 +1,4 @@
+action_id,action,main_change_s,side_change_s
+0,Maintain baseline,0,0
+1,Prioritise main road,3,-3
+2,Prioritise side road,-3,3

@@ -1,0 +1,9 @@
+candidate_id,period,cycles,cycle_end_states,cycle_average_states,agreement_pct,main_understatement_pct,side_understatement_pct
+AI_01,Clearance,20,2,1,95.0,0.0,0.0
+AI_01,Demand,40,2,1,90.0,0.0,0.0
+AI_02,Clearance,20,1,2,0.0,100.0,0.0
+AI_02,Demand,40,1,3,2.5,97.5,0.0
+AI_03,Clearance,20,1,1,100.0,0.0,0.0
+AI_03,Demand,40,3,3,95.0,0.0,0.0
+AI_04,Clearance,20,1,1,0.0,0.0,0.0
+AI_04,Demand,40,3,2,2.5,0.0,0.0

@@ -1,0 +1,5 @@
+candidate_id,city,side_road,mean_end_main_queue,mean_cycle_main_queue,mean_end_side_queue,mean_cycle_side_queue,maximum_main_queue,maximum_side_queue
+AI_01,Birmingham,Priory Road,8.316666666666666,3.8333333333333335,0.03333333333333333,0.2033333333333333,12.0,4.0
+AI_02,Manchester,Barlow Moor Road,1.1,22.79388888888889,0.21666666666666667,0.3131481481481481,36.0,2.0
+AI_03,Manchester,Nell Lane,38.25,29.952222222222225,5.75,5.687962962962962,45.0,6.0
+AI_04,Manchester,The Boulevard,35.7,23.488333333333333,0.6,0.20425925925925925,42.0,4.0

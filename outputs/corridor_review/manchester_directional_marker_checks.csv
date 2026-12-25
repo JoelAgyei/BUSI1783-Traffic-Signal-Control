@@ -1,0 +1,4 @@
+city,candidate_junction,representative_signal_node,node_present,tagged_traffic_signal,on_A5103_graph,status,in_directional_graph
+Manchester,Princess Road / Barlow Moor Road,3104061770,True,True,True,Provisional; controller grouping and permitted movements unverified,True
+Manchester,Princess Road / Nell Lane,9275043190,True,True,True,Provisional; controller grouping and permitted movements unverified,True
+Manchester,Princess Road / The Boulevard,9275230127,True,True,True,Provisional; controller grouping and permitted movements unverified,True

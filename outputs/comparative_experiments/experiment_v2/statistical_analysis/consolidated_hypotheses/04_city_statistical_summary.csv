@@ -1,0 +1,3 @@
+city,assessments,eligible_tests,significant_improvements,significant_deteriorations,failed_to_reject,not_tested,rejected
+Birmingham,13,10,2,1,7,3,3
+Manchester,13,11,8,3,0,2,11

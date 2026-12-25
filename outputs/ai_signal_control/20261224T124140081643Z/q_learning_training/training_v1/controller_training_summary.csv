@@ -1,0 +1,5 @@
+city,candidate_id,episodes,learning_updates,mean_reward,mean_absolute_td_error,states_visited,state_action_pairs
+Birmingham,AI_01,45,2655,-3.9293994559531282,1.5914562328483135,1,3
+Manchester,AI_02,45,2655,-22.79827160493827,10.898676896476402,3,9
+Manchester,AI_03,45,2655,-33.067595731324545,16.723516405031788,5,15
+Manchester,AI_04,45,2655,-23.595229127432518,10.166387940756017,2,6

@@ -1,0 +1,12 @@
+metric,value
+road,A5103
+ways_examined,33
+graph_nodes,235
+representative_signal_nodes,3
+evaluated_pairs,4
+pairs_with_path,2
+restriction_relations,5
+flagged_ways,5
+missing_referenced_nodes,0
+osm_sha256,693f81f6393cae7dc95428c74431e2e290e8e7de2376fd68a627e77a3c5f8af3
+register_sha256,a3991df54575db65a54cac7aa227ca73cfef7bd409e1e90137c862698ed9f906

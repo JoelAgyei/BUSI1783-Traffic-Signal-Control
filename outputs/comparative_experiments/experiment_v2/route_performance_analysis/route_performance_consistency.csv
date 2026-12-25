@@ -1,0 +1,11 @@
+city,route_id,route_name,route_type,matched_pairs,improved,deteriorated,unchanged,improvement_frequency_pct,deterioration_frequency_pct,overall_completion_outcome
+Birmingham,N,Bristol Road Northbound,Main road,90,41,45,4,45.55555555555556,50.0,Deteriorated
+Birmingham,S,Bristol Road Southbound,Main road,90,55,30,5,61.111111111111114,33.333333333333336,Improved
+Birmingham,side1,Pebble Mill Road,Side road,60,0,0,60,0.0,0.0,Unchanged
+Birmingham,side2,Priory Road,Side road,60,0,0,60,0.0,0.0,Unchanged
+Birmingham,side3,Wellington Road,Side road,60,0,0,60,0.0,0.0,Unchanged
+Manchester,N,Princess Road Northbound,Main road,90,90,0,0,100.0,0.0,Improved
+Manchester,S,Princess Road Southbound,Main road,90,30,60,0,33.333333333333336,66.66666666666667,Deteriorated
+Manchester,side1,Barlow Moor Road,Side road,60,0,0,60,0.0,0.0,Unchanged
+Manchester,side2,Nell Lane,Side road,60,10,43,7,16.666666666666668,71.66666666666667,Deteriorated
+Manchester,side3,The Boulevard,Side road,60,0,0,60,0.0,0.0,Unchanged

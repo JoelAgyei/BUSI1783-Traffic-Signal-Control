@@ -1,0 +1,4 @@
+city,main_road,controller_id,reference_id,incoming_roads,named_incoming_roads,main_road_edge_pairs,previously_selected
+Birmingham,Bristol Road,joinedS_2030350098_2030365454_2400564577_2400564583_#13more,Not shortlisted,Bristol Road; Bristol Street,2,1,False
+Manchester,Princess Road,joinedS_1674506583_1674506589_1674506592_cluster_1674506581_25445296_25445297_25445300_#9more,Not shortlisted,Princess Road; Wilbraham Road,2,3,False
+Manchester,Princess Road,joinedS_9275230136_cluster_13161327409_13161327410_25445240_25445242_#11more_cluster_6412435542_9275230134_cluster_6412435550_9275230141_9275230142,Not shortlisted,Mauldeth Road West; Princess Road,2,4,False

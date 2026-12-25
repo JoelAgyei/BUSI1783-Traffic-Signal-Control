@@ -1,0 +1,6 @@
+package,available,location
+traci,True,/opt/local/share/sumo/tools/traci/__init__.py
+sumolib,True,/opt/local/share/sumo/tools/sumolib/__init__.py
+numpy,True,/Users/macbookpro/anaconda3/lib/python3.11/site-packages/numpy/__init__.py
+pandas,True,/Users/macbookpro/anaconda3/lib/python3.11/site-packages/pandas/__init__.py
+matplotlib,True,/Users/macbookpro/anaconda3/lib/python3.11/site-packages/matplotlib/__init__.py

@@ -1,0 +1,4 @@
+assessment_level,assessments,eligible_tests,significant_improvements,significant_deteriorations,failed_to_reject,not_tested,rejected
+Directional,2,2,0,2,0,0,2
+Network,14,14,8,0,6,0,8
+Route,10,5,2,2,1,5,4

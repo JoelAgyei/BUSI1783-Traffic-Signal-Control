@@ -1,0 +1,9 @@
+city,configuration,main_road,side_road,controller_id,programme_id,phase_count,distinct_green_patterns,passenger_connections,both_roads_represented,alternating_green,incoming_roads,reference_id
+Birmingham,Grouped,Bristol Road,Pebble Mill Road,joinedS_6531551565_cluster_1654521304_221532_2632458307_6135353165_#2more_cluster_4289037111_4289037112_6258895614_6531551564_cluster_4289037115_4289037116,0,13,3,11,False,False,Bristol Road,TLS_01
+Birmingham,Grouped,Bristol Road,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,0,8,3,22,True,False,Bristol Road; Priory Road,TLS_02
+Birmingham,Grouped,Bristol Road,Wellington Road,joinedS_6531709013_6531709019_cluster_10036558362_6531709016,0,12,2,4,False,False,Bristol Road,TLS_03
+Manchester,Grouped,Princess Road,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,0,11,5,16,True,True,Barlow Moor Road; Princess Road,TLS_04
+Manchester,Grouped,Princess Road,Barlow Moor Road,joinedS_28889306_cluster_12526763986_25445065_25445067_25445069_#3more,0,8,3,13,False,False,Barlow Moor Road,TLS_05
+Manchester,Grouped,Princess Road,Barlow Moor Road,joinedS_cluster_25444995_3104061765_cluster_3104061766_9210796656,0,6,2,9,True,False,Barlow Moor Road; Princess Road,TLS_06
+Manchester,Grouped,Princess Road,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,0,10,5,10,True,True,Nell Lane; Princess Road,TLS_07
+Manchester,Grouped,Princess Road,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,0,7,3,18,True,False,Princess Road; The Boulevard,TLS_08

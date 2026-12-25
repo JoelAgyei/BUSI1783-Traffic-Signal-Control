@@ -1,0 +1,11 @@
+city,route_id,route_name,route_type,matched_pairs,scheduled_vehicles
+Birmingham,N,Bristol Road Northbound,Main road,90,81300
+Birmingham,S,Bristol Road Southbound,Main road,90,85560
+Birmingham,side1,Pebble Mill Road,Side road,60,5400
+Birmingham,side2,Priory Road,Side road,60,5400
+Birmingham,side3,Wellington Road,Side road,60,5400
+Manchester,N,Princess Road Northbound,Main road,90,227850
+Manchester,S,Princess Road Southbound,Main road,90,154470
+Manchester,side1,Barlow Moor Road,Side road,60,5400
+Manchester,side2,Nell Lane,Side road,60,5400
+Manchester,side3,The Boulevard,Side road,60,5400

@@ -1,0 +1,8 @@
+vehicle_class,routes_examined,routes_passed,blocked_edge_pairs
+bus,4,4,0
+coach,4,4,0
+delivery,4,4,0
+motorcycle,4,4,0
+passenger,4,4,0
+trailer,4,4,0
+truck,4,4,0

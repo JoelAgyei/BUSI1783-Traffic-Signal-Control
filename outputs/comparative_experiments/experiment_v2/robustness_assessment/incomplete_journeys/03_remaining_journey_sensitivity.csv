@@ -1,0 +1,9 @@
+city,scenario,unfinished_time_s,uninserted_time_s,mean_saving_s,change_from_original_s,pairs_favouring_ql,direction_retained
+Birmingham,Original simulation horizon,0,0,2.402525933274291,0.0,47,True
+Manchester,Original simulation horizon,0,0,137.28157431292783,0.0,89,True
+Birmingham,15 minutes each,900,900,3.1007795649615497,0.6982536316872587,48,True
+Manchester,15 minutes each,900,900,186.2846110360673,49.00303672313947,89,True
+Birmingham,30 minutes each,1800,1800,3.79903319664881,1.3965072633745188,48,True
+Manchester,30 minutes each,1800,1800,235.28764775920692,98.00607344627909,89,True
+Birmingham,15 minutes unfinished / 30 minutes uninserted,900,1800,2.5204052576888296,0.11787932441453863,45,True
+Manchester,15 minutes unfinished / 30 minutes uninserted,900,1800,236.53912382607692,99.25754951314909,89,True

@@ -1,0 +1,3 @@
+from_junction,to_junction,connected_in_undirected_A5103_graph,permitted_driving_route_verified
+Princess Road / Barlow Moor Road,Princess Road / Nell Lane,True,False
+Princess Road / Nell Lane,Princess Road / The Boulevard,True,False

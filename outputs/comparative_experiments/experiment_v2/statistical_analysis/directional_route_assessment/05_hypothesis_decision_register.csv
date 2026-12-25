@@ -1,0 +1,13 @@
+hypothesis,city,assessment,matched_pairs,demand_conditions,mean_difference_pp,bootstrap_ci_lower,bootstrap_ci_upper,cohens_dz,p_value,p_holm,test_available,significant_holm,effect_direction,hypothesis_decision,statistical_interpretation
+H05,Birmingham,Directional completion imbalance,90,9,-0.26948334786656,-0.490907296131849,-0.0573714445360956,-0.244741113516589,0.0239043353758519,0.0239043353758519,True,True,Deterioration,Reject H0,Statistically significant deterioration
+H05,Manchester,Directional completion imbalance,90,9,-13.7525136365278,-13.9137002213318,-13.5423959212598,-1.40044091067969,2.55634912879243e-25,5.11269825758485e-25,True,True,Deterioration,Reject H0,Statistically significant deterioration
+H06,Birmingham,Bristol Road Northbound,90,9,-0.0482580844239689,-0.217310704167113,0.120401951289649,-0.057161366353521,0.595160336121295,0.595160336121295,True,False,Deterioration,Fail to reject H0,No statistically significant difference
+H06,Birmingham,Bristol Road Southbound,90,9,0.221225263442591,0.0788188168144121,0.36587828600861,0.305232259715951,0.00600758800613498,0.01201517601227,True,True,Improvement,Reject H0,Statistically significant improvement
+H06,Birmingham,Pebble Mill Road,60,6,0,,,,,,False,,No change,Not tested — insufficient variation,Identical observed completion outcomes
+H06,Birmingham,Priory Road,60,6,0,,,,,,False,,No change,Not tested — insufficient variation,Identical observed completion outcomes
+H06,Birmingham,Wellington Road,60,6,0,,,,,,False,,No change,Not tested — insufficient variation,Identical observed completion outcomes
+H06,Manchester,Princess Road Northbound,90,9,11.066476981967,10.8829114739528,11.1995273723657,7.54113581825182,1.96602040910685e-21,7.86408163642741e-21,True,True,Improvement,Reject H0,Statistically significant improvement
+H06,Manchester,Princess Road Southbound,90,9,-2.57765224978668,-2.64627076451615,-2.50849527236477,-0.261682784811679,1.37357230353705e-53,6.86786151768523e-53,True,True,Deterioration,Reject H0,Statistically significant deterioration
+H06,Manchester,Barlow Moor Road,60,6,0,,,,,,False,,No change,Not tested — insufficient variation,Identical observed completion outcomes
+H06,Manchester,Nell Lane,60,6,-1.70833333333333,-2.375,-1.08333333333333,-0.645618748927698,3.58183199536812e-05,0.000107454959861043,True,True,Deterioration,Reject H0,Statistically significant deterioration
+H06,Manchester,The Boulevard,60,6,0,,,,,,False,,No change,Not tested — insufficient variation,Identical observed completion outcomes

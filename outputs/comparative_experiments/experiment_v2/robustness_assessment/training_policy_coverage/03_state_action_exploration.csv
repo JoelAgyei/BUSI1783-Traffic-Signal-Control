@@ -1,0 +1,109 @@
+﻿candidate_id,state,action,visits,city,side_road,training_visited,evaluation_visited,total_visits,evaluation_visits,policy_action,fallback,action_name,action_explored,selected_by_policy,selected_during_evaluation,within_state_training_pct,evaluation_action_decisions
+AI_01,0,0,729,Birmingham,Priory Road,True,True,2655,5310,1,False,Maintain baseline,True,False,False,27.45762711864407,0
+AI_01,0,1,1322,Birmingham,Priory Road,True,True,2655,5310,1,False,Main-road priority,True,True,True,49.792843691148775,5310
+AI_01,0,2,604,Birmingham,Priory Road,True,True,2655,5310,1,False,Side-road priority,True,False,False,22.749529190207156,0
+AI_01,1,0,0,Birmingham,Priory Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_01,1,1,0,Birmingham,Priory Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_01,1,2,0,Birmingham,Priory Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_01,2,0,0,Birmingham,Priory Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_01,2,1,0,Birmingham,Priory Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_01,2,2,0,Birmingham,Priory Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_01,3,0,0,Birmingham,Priory Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_01,3,1,0,Birmingham,Priory Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_01,3,2,0,Birmingham,Priory Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_01,4,0,0,Birmingham,Priory Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_01,4,1,0,Birmingham,Priory Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_01,4,2,0,Birmingham,Priory Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_01,5,0,0,Birmingham,Priory Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_01,5,1,0,Birmingham,Priory Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_01,5,2,0,Birmingham,Priory Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_01,6,0,0,Birmingham,Priory Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_01,6,1,0,Birmingham,Priory Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_01,6,2,0,Birmingham,Priory Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_01,7,0,0,Birmingham,Priory Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_01,7,1,0,Birmingham,Priory Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_01,7,2,0,Birmingham,Priory Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_01,8,0,0,Birmingham,Priory Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_01,8,1,0,Birmingham,Priory Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_01,8,2,0,Birmingham,Priory Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_02,0,0,14,Manchester,Barlow Moor Road,True,True,45,90,0,False,Maintain baseline,True,True,True,31.11111111111111,90
+AI_02,0,1,15,Manchester,Barlow Moor Road,True,True,45,90,0,False,Main-road priority,True,False,False,33.333333333333336,0
+AI_02,0,2,16,Manchester,Barlow Moor Road,True,True,45,90,0,False,Side-road priority,True,False,False,35.55555555555556,0
+AI_02,1,0,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_02,1,1,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_02,1,2,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_02,2,0,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_02,2,1,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_02,2,2,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_02,3,0,693,Manchester,Barlow Moor Road,True,True,2117,5200,1,False,Maintain baseline,True,False,False,32.735002361832784,0
+AI_02,3,1,840,Manchester,Barlow Moor Road,True,True,2117,5200,1,False,Main-road priority,True,True,True,39.678790741615494,5200
+AI_02,3,2,584,Manchester,Barlow Moor Road,True,True,2117,5200,1,False,Side-road priority,True,False,False,27.586206896551722,0
+AI_02,4,0,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_02,4,1,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_02,4,2,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_02,5,0,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_02,5,1,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_02,5,2,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_02,6,0,129,Manchester,Barlow Moor Road,True,True,493,20,2,False,Maintain baseline,True,False,False,26.16632860040568,0
+AI_02,6,1,227,Manchester,Barlow Moor Road,True,True,493,20,2,False,Main-road priority,True,False,False,46.0446247464503,0
+AI_02,6,2,137,Manchester,Barlow Moor Road,True,True,493,20,2,False,Side-road priority,True,True,True,27.789046653144016,20
+AI_02,7,0,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_02,7,1,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_02,7,2,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_02,8,0,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_02,8,1,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_02,8,2,0,Manchester,Barlow Moor Road,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_03,0,0,34,Manchester,Nell Lane,True,True,90,180,0,False,Maintain baseline,True,True,True,37.77777777777778,180
+AI_03,0,1,26,Manchester,Nell Lane,True,True,90,180,0,False,Main-road priority,True,False,False,28.88888888888889,0
+AI_03,0,2,30,Manchester,Nell Lane,True,True,90,180,0,False,Side-road priority,True,False,False,33.333333333333336,0
+AI_03,1,0,0,Manchester,Nell Lane,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_03,1,1,0,Manchester,Nell Lane,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_03,1,2,0,Manchester,Nell Lane,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_03,2,0,0,Manchester,Nell Lane,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_03,2,1,0,Manchester,Nell Lane,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_03,2,2,0,Manchester,Nell Lane,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_03,3,0,10,Manchester,Nell Lane,True,True,30,60,1,False,Maintain baseline,True,False,False,33.333333333333336,0
+AI_03,3,1,9,Manchester,Nell Lane,True,True,30,60,1,False,Main-road priority,True,True,True,30.0,60
+AI_03,3,2,11,Manchester,Nell Lane,True,True,30,60,1,False,Side-road priority,True,False,False,36.666666666666664,0
+AI_03,4,0,5,Manchester,Nell Lane,True,True,15,30,2,False,Maintain baseline,True,False,False,33.333333333333336,0
+AI_03,4,1,6,Manchester,Nell Lane,True,True,15,30,2,False,Main-road priority,True,False,False,40.0,0
+AI_03,4,2,4,Manchester,Nell Lane,True,True,15,30,2,False,Side-road priority,True,True,True,26.666666666666668,30
+AI_03,5,0,0,Manchester,Nell Lane,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_03,5,1,0,Manchester,Nell Lane,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_03,5,2,0,Manchester,Nell Lane,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_03,6,0,255,Manchester,Nell Lane,True,True,840,1680,1,False,Maintain baseline,True,False,False,30.357142857142858,0
+AI_03,6,1,366,Manchester,Nell Lane,True,True,840,1680,1,False,Main-road priority,True,True,True,43.57142857142857,1680
+AI_03,6,2,219,Manchester,Nell Lane,True,True,840,1680,1,False,Side-road priority,True,False,False,26.071428571428573,0
+AI_03,7,0,483,Manchester,Nell Lane,True,True,1680,3360,2,False,Maintain baseline,True,False,False,28.75,0
+AI_03,7,1,800,Manchester,Nell Lane,True,True,1680,3360,2,False,Main-road priority,True,False,False,47.61904761904762,0
+AI_03,7,2,397,Manchester,Nell Lane,True,True,1680,3360,2,False,Side-road priority,True,True,True,23.63095238095238,3360
+AI_03,8,0,0,Manchester,Nell Lane,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_03,8,1,0,Manchester,Nell Lane,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_03,8,2,0,Manchester,Nell Lane,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_04,0,0,32,Manchester,The Boulevard,True,True,90,180,2,False,Maintain baseline,True,False,False,35.55555555555556,0
+AI_04,0,1,26,Manchester,The Boulevard,True,True,90,180,2,False,Main-road priority,True,False,False,28.88888888888889,0
+AI_04,0,2,32,Manchester,The Boulevard,True,True,90,180,2,False,Side-road priority,True,True,True,35.55555555555556,180
+AI_04,1,0,0,Manchester,The Boulevard,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_04,1,1,0,Manchester,The Boulevard,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_04,1,2,0,Manchester,The Boulevard,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_04,2,0,0,Manchester,The Boulevard,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_04,2,1,0,Manchester,The Boulevard,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_04,2,2,0,Manchester,The Boulevard,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_04,3,0,677,Manchester,The Boulevard,True,True,2565,5130,0,False,Maintain baseline,True,True,True,26.393762183235868,5130
+AI_04,3,1,1174,Manchester,The Boulevard,True,True,2565,5130,0,False,Main-road priority,True,False,False,45.76998050682261,0
+AI_04,3,2,714,Manchester,The Boulevard,True,True,2565,5130,0,False,Side-road priority,True,False,False,27.83625730994152,0
+AI_04,4,0,0,Manchester,The Boulevard,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_04,4,1,0,Manchester,The Boulevard,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_04,4,2,0,Manchester,The Boulevard,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_04,5,0,0,Manchester,The Boulevard,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_04,5,1,0,Manchester,The Boulevard,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_04,5,2,0,Manchester,The Boulevard,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_04,6,0,0,Manchester,The Boulevard,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_04,6,1,0,Manchester,The Boulevard,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_04,6,2,0,Manchester,The Boulevard,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_04,7,0,0,Manchester,The Boulevard,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_04,7,1,0,Manchester,The Boulevard,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_04,7,2,0,Manchester,The Boulevard,False,False,0,0,0,True,Side-road priority,False,False,False,,0
+AI_04,8,0,0,Manchester,The Boulevard,False,False,0,0,0,True,Maintain baseline,False,True,False,,0
+AI_04,8,1,0,Manchester,The Boulevard,False,False,0,0,0,True,Main-road priority,False,False,False,,0
+AI_04,8,2,0,Manchester,The Boulevard,False,False,0,0,0,True,Side-road priority,False,False,False,,0

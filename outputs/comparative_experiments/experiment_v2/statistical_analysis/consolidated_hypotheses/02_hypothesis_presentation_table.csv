@@ -1,0 +1,27 @@
+hypothesis,city,assessment,unit,mean_difference,cohens_dz,p_value,p_holm,hypothesis_decision,statistical_outcome,95% CI
+H01,Birmingham,System time per scheduled vehicle,Seconds,2.40252593327429,0.15711968536277,0.1479,0.1479,Fail to reject H0,Not statistically significant,"[-0.7282, 5.4210]"
+H01,Manchester,System time per scheduled vehicle,Seconds,137.281574312928,1.31200485703856,<0.001,<0.001,Reject H0,Significant improvement,"[133.3961, 139.9981]"
+H02,Birmingham,Journey completion rate,Percentage points,0.0775837368541401,0.153228083982023,0.1615,0.3231,Fail to reject H0,Not statistically significant,"[-0.0265, 0.1776]"
+H02,Manchester,Journey completion rate,Percentage points,5.44478185812661,1.31432740727572,<0.001,<0.001,Reject H0,Significant improvement,"[5.3452, 5.5229]"
+H03,Birmingham,Vehicle insertion rate,Percentage points,-0.0644860341414132,-0.114121862422816,0.2789,0.3231,Fail to reject H0,Not statistically significant,"[-0.1735, 0.0434]"
+H03,Manchester,Vehicle insertion rate,Percentage points,5.5838347544455,1.37210201346575,<0.001,<0.001,Reject H0,Significant improvement,"[5.4850, 5.6604]"
+H04a,Birmingham,Mean travel time,Seconds,5.38567202531212,0.268328367349172,0.0145,0.0722,Fail to reject H0,Not statistically significant,"[1.4383, 9.3338]"
+H04a,Manchester,Mean travel time,Seconds,111.601972979477,1.95232100129688,<0.001,<0.001,Reject H0,Significant improvement,"[109.5721, 113.1181]"
+H04b,Birmingham,Mean waiting time,Seconds,4.78871827242918,0.267120236947373,0.0150,0.0722,Fail to reject H0,Not statistically significant,"[1.2374, 8.3062]"
+H04b,Manchester,Mean waiting time,Seconds,94.6583619588452,1.79047764481283,<0.001,<0.001,Reject H0,Significant improvement,"[92.8672, 96.0200]"
+H04c,Birmingham,Mean time loss,Seconds,5.40586556515362,0.268517164407953,0.0144,0.0722,Fail to reject H0,Not statistically significant,"[1.4399, 9.3677]"
+H04c,Manchester,Mean time loss,Seconds,111.798990214913,1.95986541525327,<0.001,<0.001,Reject H0,Significant improvement,"[109.7452, 113.3233]"
+H04d,Birmingham,Mean vehicle speed,km/h,0.0715278687020372,0.330076760549073,0.0029,0.0174,Reject H0,Significant improvement,"[0.0285, 0.1147]"
+H04d,Manchester,Mean vehicle speed,km/h,1.1371063961378,7.04977337201826,<0.001,<0.001,Reject H0,Significant improvement,"[1.1221, 1.1481]"
+H05,Birmingham,Directional completion balance,Percentage points,-0.26948334786656,-0.244741113516589,0.0239,0.0239,Reject H0,Significant deterioration,"[-0.4909, -0.0574]"
+H05,Manchester,Directional completion balance,Percentage points,-13.7525136365278,-1.40044091067969,<0.001,<0.001,Reject H0,Significant deterioration,"[-13.9137, -13.5424]"
+H06,Birmingham,Bristol Road Northbound,Percentage points,-0.0482580844239689,-0.057161366353521,0.5952,0.5952,Fail to reject H0,Not statistically significant,"[-0.2173, 0.1204]"
+H06,Birmingham,Bristol Road Southbound,Percentage points,0.221225263442591,0.305232259715951,0.0060,0.0120,Reject H0,Significant improvement,"[0.0788, 0.3659]"
+H06,Birmingham,Pebble Mill Road,Percentage points,0,,N/A,N/A,Not tested,Identical outcomes — not tested,N/A
+H06,Birmingham,Priory Road,Percentage points,0,,N/A,N/A,Not tested,Identical outcomes — not tested,N/A
+H06,Birmingham,Wellington Road,Percentage points,0,,N/A,N/A,Not tested,Identical outcomes — not tested,N/A
+H06,Manchester,Princess Road Northbound,Percentage points,11.066476981967,7.54113581825182,<0.001,<0.001,Reject H0,Significant improvement,"[10.8829, 11.1995]"
+H06,Manchester,Princess Road Southbound,Percentage points,-2.57765224978668,-0.261682784811679,<0.001,<0.001,Reject H0,Significant deterioration,"[-2.6463, -2.5085]"
+H06,Manchester,Barlow Moor Road,Percentage points,0,,N/A,N/A,Not tested,Identical outcomes — not tested,N/A
+H06,Manchester,Nell Lane,Percentage points,-1.70833333333333,-0.645618748927698,<0.001,<0.001,Reject H0,Significant deterioration,"[-2.3750, -1.0833]"
+H06,Manchester,The Boulevard,Percentage points,0,,N/A,N/A,Not tested,Identical outcomes — not tested,N/A

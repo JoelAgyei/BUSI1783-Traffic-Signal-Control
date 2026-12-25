@@ -1,0 +1,3 @@
+city,status,source_sha256,warning_lines,road_edges,controller_ids,controlled_connections,projection
+Birmingham,Converted,a18cf9b7ab5d315abcfaacf8fe7d85f60f24b5673a78c9e3cb9c4af5718794bc,76,4249,141,385,-
+Manchester,Converted,693f81f6393cae7dc95428c74431e2e290e8e7de2376fd68a627e77a3c5f8af3,62,5362,153,473,-

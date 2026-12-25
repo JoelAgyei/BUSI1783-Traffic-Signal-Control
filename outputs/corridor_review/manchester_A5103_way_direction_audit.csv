@@ -1,0 +1,34 @@
+osm_way_id,name,highway,oneway_tag,graph_direction,additional_review_needed,additional_tags_for_review
+4243889,Princess Road,trunk,yes,forward,False,{}
+4394358,Princess Road,trunk_link,yes,forward,False,{}
+32152199,Princess Road,trunk,yes,forward,True,"{""turn:lanes"": ""left;through|through|right""}"
+32152200,Princess Road,trunk,yes,forward,True,"{""turn:lanes"": ""through|through|right""}"
+145483363,Princess Road,trunk,yes,forward,False,{}
+145483366,Princess Road,trunk,yes,forward,False,{}
+145483369,Princess Road,trunk,yes,forward,False,{}
+145483372,Princess Road,trunk,yes,forward,False,{}
+148758869,Princess Road,trunk,yes,forward,False,{}
+155003358,Princess Road,trunk,yes,forward,False,{}
+155003359,Princess Road,trunk,yes,forward,False,{}
+155003360,Princess Road,trunk,yes,forward,False,{}
+155003361,Princess Road,trunk,yes,forward,False,{}
+526771299,Princess Road,trunk,yes,forward,False,{}
+526771302,Princess Road,trunk,yes,forward,False,{}
+701379155,Princess Road,trunk,yes,forward,False,{}
+701379156,Princess Road,trunk,yes,forward,False,{}
+701379157,Princess Road,trunk,yes,forward,False,{}
+701379158,Princess Road,trunk,yes,forward,False,{}
+949052573,Princess Road,trunk,yes,forward,False,{}
+972648535,Princess Road,trunk,yes,forward,False,{}
+972648537,Princess Road,trunk,yes,forward,True,"{""turn:lanes"": ""through|through|right""}"
+972648538,Princess Road,trunk,yes,forward,False,{}
+1005290303,Princess Road,trunk,yes,forward,False,{}
+1005296768,Princess Road,trunk,yes,forward,True,"{""turn:lanes"": ""left;through|through|right""}"
+1005296769,Princess Road,trunk,yes,forward,True,"{""turn:lanes"": ""left;through|through|right""}"
+1037317914,Princess Road,trunk,yes,forward,False,{}
+1038335020,Princess Road,trunk,yes,forward,False,{}
+1073253525,Princess Road,trunk,yes,forward,False,{}
+1073254163,Princess Road,trunk,yes,forward,False,{}
+1073257996,Princess Road,trunk,yes,forward,False,{}
+1073257997,Princess Road,trunk,yes,forward,False,{}
+1358196982,Princess Road,trunk,yes,forward,False,{}

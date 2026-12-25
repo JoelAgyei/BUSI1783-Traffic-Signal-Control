@@ -1,0 +1,13 @@
+city,scenario_id,strategy,seed,scheduled,route_file
+Birmingham,birmingham_Moderate_Lower,Fixed-time,20001,1995,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/birmingham_Moderate_Lower.rou.xml
+Birmingham,birmingham_Moderate_Lower,Q-learning,20001,1995,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/birmingham_Moderate_Lower.rou.xml
+Birmingham,birmingham_Moderate_Lower,Fixed-time,20002,1995,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/birmingham_Moderate_Lower.rou.xml
+Birmingham,birmingham_Moderate_Lower,Q-learning,20002,1995,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/birmingham_Moderate_Lower.rou.xml
+Birmingham,birmingham_Moderate_Lower,Fixed-time,20003,1995,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/birmingham_Moderate_Lower.rou.xml
+Birmingham,birmingham_Moderate_Lower,Q-learning,20003,1995,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/birmingham_Moderate_Lower.rou.xml
+Manchester,manchester_Moderate_Lower,Fixed-time,20001,4307,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/manchester_Moderate_Lower.rou.xml
+Manchester,manchester_Moderate_Lower,Q-learning,20001,4307,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/manchester_Moderate_Lower.rou.xml
+Manchester,manchester_Moderate_Lower,Fixed-time,20002,4307,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/manchester_Moderate_Lower.rou.xml
+Manchester,manchester_Moderate_Lower,Q-learning,20002,4307,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/manchester_Moderate_Lower.rou.xml
+Manchester,manchester_Moderate_Lower,Fixed-time,20003,4307,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/manchester_Moderate_Lower.rou.xml
+Manchester,manchester_Moderate_Lower,Q-learning,20003,4307,/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/traffic_demand/simulation_inputs/experimental_routes/manchester_Moderate_Lower.rou.xml

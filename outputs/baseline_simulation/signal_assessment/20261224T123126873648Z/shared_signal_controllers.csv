@@ -1,0 +1,16 @@
+city,controller_id,main_routes,side_routes,main_min_green_s,main_max_green_s,side_min_green_s,side_max_green_s
+Birmingham,cluster_1654431876_2400588030_6531625547_8286963692,Bristol Road Northbound; Bristol Road Southbound,Priory Road,82.0,82.0,82.0,82.0
+Birmingham,cluster_1654453894_2400608032_6262521700,Bristol Road Northbound; Bristol Road Southbound,Priory Road,42.0,42.0,42.0,42.0
+Birmingham,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,Bristol Road Northbound; Bristol Road Southbound,Priory Road,36.0,45.0,36.0,36.0
+Birmingham,joinedS_6531709013_6531709019_cluster_10036558362_6531709016,Bristol Road Northbound; Bristol Road Southbound,Priory Road,12.0,12.0,12.0,12.0
+Manchester,3104061773,Princess Road Southbound,The Boulevard,82.0,82.0,82.0,82.0
+Manchester,6679520009,Princess Road Southbound,The Boulevard,82.0,82.0,82.0,82.0
+Manchester,9210788613,Princess Road Southbound,The Boulevard,82.0,82.0,82.0,82.0
+Manchester,9210822255,Princess Road Southbound,The Boulevard,82.0,82.0,82.0,82.0
+Manchester,9275043190,Princess Road Northbound,Barlow Moor Road,82.0,82.0,82.0,82.0
+Manchester,cluster_25445008_6466533942,Princess Road Southbound,The Boulevard,42.0,42.0,42.0,42.0
+Manchester,cluster_25445137_6983157713_9288520530,Princess Road Northbound,Barlow Moor Road; Nell Lane,42.0,42.0,42.0,42.0
+Manchester,cluster_6412435524_9288520528,Princess Road Northbound,Barlow Moor Road; Nell Lane,82.0,82.0,82.0,82.0
+Manchester,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,Princess Road Northbound,Barlow Moor Road,15.0,15.0,15.0,15.0
+Manchester,joinedS_6252257397_6252257399_cluster_13606480127_25445106,Princess Road Southbound,Nell Lane; The Boulevard,15.0,15.0,15.0,15.0
+Manchester,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,Princess Road Northbound; Princess Road Southbound,Barlow Moor Road; Nell Lane; The Boulevard,27.0,53.0,26.0,56.0

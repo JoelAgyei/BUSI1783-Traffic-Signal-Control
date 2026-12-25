@@ -1,0 +1,11 @@
+route,scheduled,arrived,running,pending,city,inserted,completion_pct,pending_pct,route_name
+N,890,409,105,376,Birmingham,514,45.96,42.25,Bristol Road Northbound
+S,925,547,137,241,Birmingham,684,59.14,26.05,Bristol Road Southbound
+side1,60,60,0,0,Birmingham,60,100.0,0.0,Pebble Mill Road
+side2,60,60,0,0,Birmingham,60,100.0,0.0,Priory Road
+side3,60,60,0,0,Birmingham,60,100.0,0.0,Wellington Road
+N,2465,1173,224,1068,Manchester,1397,47.59,43.33,Princess Road Northbound
+S,1662,733,270,659,Manchester,1003,44.1,39.65,Princess Road Southbound
+side1,60,60,0,0,Manchester,60,100.0,0.0,Barlow Moor Road
+side2,60,5,26,29,Manchester,31,8.33,48.33,Nell Lane
+side3,60,60,0,0,Manchester,60,100.0,0.0,The Boulevard

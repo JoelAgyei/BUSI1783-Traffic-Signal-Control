@@ -1,0 +1,9 @@
+city,direction,count_point_id,road,osm_way_id,matched,matched_edges,total_route_edges,first_edge_position,last_edge_position,segment_start_pct,segment_end_pct,location_category,matched_edge_ids
+Birmingham,N,6392,Bristol Road,76237620,False,0,39,,,,,No original way match,
+Birmingham,N,26395,Bristol Road,448158587,True,2,39,29.0,30.0,74.67,89.48,Internal route segment,-448158587#1; -448158587#0
+Birmingham,S,6392,Bristol Road,76237620,True,4,33,25.0,28.0,61.65,79.68,Internal route segment,76237620#0; 76237620#1; 76237620#3; 76237620#4
+Birmingham,S,26395,Bristol Road,448158587,True,2,33,7.0,8.0,10.03,24.65,Internal route segment,448158587#0; 448158587#1
+Manchester,N,37809,Princess Road,145483363,False,0,18,,,,,No original way match,
+Manchester,N,17675,Princess Road,4243889,False,0,18,,,,,No original way match,
+Manchester,S,37809,Princess Road,145483363,True,11,33,23.0,33.0,74.77,100.0,Includes exit edge,145483363#0; 145483363#1; 145483363#2; 145483363#3; 145483363#4; 145483363#5; 145483363#6; 145483363#7; 145483363#8; 145483363#9; 145483363#10
+Manchester,S,17675,Princess Road,4243889,True,6,33,1.0,6.0,0.0,35.02,Includes entry edge,4243889#3; 4243889#4; 4243889#6; 4243889#7; 4243889#8; 4243889#9

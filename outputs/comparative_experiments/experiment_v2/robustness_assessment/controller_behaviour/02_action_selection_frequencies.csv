@@ -1,0 +1,13 @@
+candidate_id,city,side_road,action,action_name,decisions,selection_pct,fallback_decisions,trained_decisions
+AI_01,Birmingham,Priory Road,0,Maintain baseline,0,0,0,0
+AI_01,Birmingham,Priory Road,1,Main-road priority,5310,100,0,5310
+AI_01,Birmingham,Priory Road,2,Side-road priority,0,0,0,0
+AI_02,Manchester,Barlow Moor Road,0,Maintain baseline,90,1.69491525423729,0,90
+AI_02,Manchester,Barlow Moor Road,1,Main-road priority,5200,97.9284369114878,0,5200
+AI_02,Manchester,Barlow Moor Road,2,Side-road priority,20,0.376647834274953,0,20
+AI_03,Manchester,Nell Lane,0,Maintain baseline,180,3.38983050847458,0,180
+AI_03,Manchester,Nell Lane,1,Main-road priority,1740,32.7683615819209,0,1740
+AI_03,Manchester,Nell Lane,2,Side-road priority,3390,63.8418079096045,0,3390
+AI_04,Manchester,The Boulevard,0,Maintain baseline,5130,96.6101694915254,0,5130
+AI_04,Manchester,The Boulevard,1,Main-road priority,0,0,0,0
+AI_04,Manchester,The Boulevard,2,Side-road priority,180,3.38983050847458,0,180

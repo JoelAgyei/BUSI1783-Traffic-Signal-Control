@@ -1,0 +1,5 @@
+candidate_id,city,side_road,possible_states,fallback_states,training_visits,trained_states
+AI_01,Birmingham,Priory Road,9,8,2655,1
+AI_02,Manchester,Barlow Moor Road,9,6,2655,3
+AI_03,Manchester,Nell Lane,9,4,2655,5
+AI_04,Manchester,The Boulevard,9,7,2655,2

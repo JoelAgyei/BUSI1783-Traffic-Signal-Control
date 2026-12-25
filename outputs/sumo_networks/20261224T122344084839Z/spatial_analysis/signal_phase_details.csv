@@ -1,0 +1,96 @@
+city,main_road,side_road,controller_id,programme_id,phase_number,duration_s,signal_state,green_signal_indices,has_green,has_yellow,all_red
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,0,0,42.0,GgrrGg,0; 1; 4; 5,True,False,False
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,0,1,3.0,ygrryg,1; 5,True,True,False
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,0,2,42.0,rGGGrG,1; 2; 3; 5,True,False,False
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,0,3,3.0,ryyyry,,False,True,False
+Birmingham,Bristol Road,Pebble Mill Road,6135353165,0,0,82.0,G,0,True,False,False
+Birmingham,Bristol Road,Pebble Mill Road,6135353165,0,1,3.0,y,,False,True,False
+Birmingham,Bristol Road,Pebble Mill Road,6135353165,0,2,5.0,r,,False,False,True
+Birmingham,Bristol Road,Priory Road,2632458328,0,0,42.0,rrrrrGggGGg,5; 6; 7; 8; 9; 10,True,False,False
+Birmingham,Bristol Road,Priory Road,2632458328,0,1,3.0,rrrrryyyyyy,,False,True,False
+Birmingham,Bristol Road,Priory Road,2632458328,0,2,42.0,GGGGGrrrrrr,0; 1; 2; 3; 4,True,False,False
+Birmingham,Bristol Road,Priory Road,2632458328,0,3,3.0,yyyyyrrrrrr,,False,True,False
+Birmingham,Bristol Road,Priory Road,1654512298,0,0,82.0,GG,0; 1,True,False,False
+Birmingham,Bristol Road,Priory Road,1654512298,0,1,3.0,yy,,False,True,False
+Birmingham,Bristol Road,Priory Road,1654512298,0,2,5.0,rr,,False,False,True
+Birmingham,Bristol Road,Priory Road,2714183910,0,0,82.0,GG,0; 1,True,False,False
+Birmingham,Bristol Road,Priory Road,2714183910,0,1,3.0,yy,,False,True,False
+Birmingham,Bristol Road,Priory Road,2714183910,0,2,5.0,rr,,False,False,True
+Birmingham,Bristol Road,Priory Road,6531623396,0,0,82.0,GG,0; 1,True,False,False
+Birmingham,Bristol Road,Priory Road,6531623396,0,1,3.0,yy,,False,True,False
+Birmingham,Bristol Road,Priory Road,6531623396,0,2,5.0,rr,,False,False,True
+Birmingham,Bristol Road,Wellington Road,6531709013,0,0,82.0,GG,0; 1,True,False,False
+Birmingham,Bristol Road,Wellington Road,6531709013,0,1,3.0,yy,,False,True,False
+Birmingham,Bristol Road,Wellington Road,6531709013,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,3104061770,0,0,82.0,GGG,0; 1; 2,True,False,False
+Manchester,Princess Road,Barlow Moor Road,3104061770,0,1,3.0,yyy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,3104061770,0,2,5.0,rrr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,6679520012,0,0,82.0,GGG,0; 1; 2,True,False,False
+Manchester,Princess Road,Barlow Moor Road,6679520012,0,1,3.0,yyy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,6679520012,0,2,5.0,rrr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,9210788613,0,0,82.0,GGG,0; 1; 2,True,False,False
+Manchester,Princess Road,Barlow Moor Road,9210788613,0,1,3.0,yyy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,9210788613,0,2,5.0,rrr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,9275097117,0,0,82.0,GGG,0; 1; 2,True,False,False
+Manchester,Princess Road,Barlow Moor Road,9275097117,0,1,3.0,yyy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,9275097117,0,2,5.0,rrr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,12526763986,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,12526763986,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,12526763986,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,1588976164,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,1588976164,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,1588976164,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,3104061766,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,3104061766,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,3104061766,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,3104061772,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,3104061772,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,3104061772,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,6466533942,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,6466533942,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,6466533942,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,9210788604,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,9210788604,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,9210788604,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,9210796657,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,9210796657,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,9210796657,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,9210796679,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,9210796679,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,9210796679,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,9210822255,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Barlow Moor Road,9210822255,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,9210822255,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,9210788612,0,0,82.0,G,0,True,False,False
+Manchester,Princess Road,Barlow Moor Road,9210788612,0,1,3.0,y,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,9210788612,0,2,5.0,r,,False,False,True
+Manchester,Princess Road,Barlow Moor Road,9210796680,0,0,82.0,G,0,True,False,False
+Manchester,Princess Road,Barlow Moor Road,9210796680,0,1,3.0,y,,False,True,False
+Manchester,Princess Road,Barlow Moor Road,9210796680,0,2,5.0,r,,False,False,True
+Manchester,Princess Road,Nell Lane,6252257397,0,0,82.0,GggGGg,0; 1; 2; 3; 4; 5,True,False,False
+Manchester,Princess Road,Nell Lane,6252257397,0,1,3.0,yyyyyy,,False,True,False
+Manchester,Princess Road,Nell Lane,6252257397,0,2,5.0,rrrrrr,,False,False,True
+Manchester,Princess Road,Nell Lane,9275043190,0,0,82.0,GGG,0; 1; 2,True,False,False
+Manchester,Princess Road,Nell Lane,9275043190,0,1,3.0,yyy,,False,True,False
+Manchester,Princess Road,Nell Lane,9275043190,0,2,5.0,rrr,,False,False,True
+Manchester,Princess Road,Nell Lane,25445106,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Nell Lane,25445106,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Nell Lane,25445106,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,Nell Lane,6252257399,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,Nell Lane,6252257399,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,Nell Lane,6252257399,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,The Boulevard,9275230128,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,The Boulevard,9275230128,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,The Boulevard,9275230128,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,The Boulevard,9275230129,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,The Boulevard,9275230129,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,The Boulevard,9275230129,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,The Boulevard,9275230130,0,0,82.0,GG,0; 1,True,False,False
+Manchester,Princess Road,The Boulevard,9275230130,0,1,3.0,yy,,False,True,False
+Manchester,Princess Road,The Boulevard,9275230130,0,2,5.0,rr,,False,False,True
+Manchester,Princess Road,The Boulevard,9275230125,0,0,82.0,G,0,True,False,False
+Manchester,Princess Road,The Boulevard,9275230125,0,1,3.0,y,,False,True,False
+Manchester,Princess Road,The Boulevard,9275230125,0,2,5.0,r,,False,False,True
+Manchester,Princess Road,The Boulevard,9275230126,0,0,82.0,G,0,True,False,False
+Manchester,Princess Road,The Boulevard,9275230126,0,1,3.0,y,,False,True,False
+Manchester,Princess Road,The Boulevard,9275230126,0,2,5.0,r,,False,False,True

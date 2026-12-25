@@ -1,0 +1,21 @@
+city,route_id,route_name,route_type,strategy,simulations,scheduled_vehicles,completed_journeys,expected_simulations,verified
+Birmingham,N,Bristol Road Northbound,Main road,Fixed-time,90,81300,37173,90,True
+Birmingham,N,Bristol Road Northbound,Main road,Q-learning,90,81300,37137,90,True
+Birmingham,S,Bristol Road Southbound,Main road,Fixed-time,90,85560,50383,90,True
+Birmingham,S,Bristol Road Southbound,Main road,Q-learning,90,85560,50567,90,True
+Birmingham,side1,Pebble Mill Road,Side road,Fixed-time,60,5400,5400,60,True
+Birmingham,side1,Pebble Mill Road,Side road,Q-learning,60,5400,5400,60,True
+Birmingham,side2,Priory Road,Side road,Fixed-time,60,5400,5400,60,True
+Birmingham,side2,Priory Road,Side road,Q-learning,60,5400,5400,60,True
+Birmingham,side3,Wellington Road,Side road,Fixed-time,60,5400,5400,60,True
+Birmingham,side3,Wellington Road,Side road,Q-learning,60,5400,5400,60,True
+Manchester,N,Princess Road Northbound,Main road,Fixed-time,90,227850,105205,90,True
+Manchester,N,Princess Road Northbound,Main road,Q-learning,90,227850,130112,90,True
+Manchester,S,Princess Road Southbound,Main road,Fixed-time,90,154470,65600,90,True
+Manchester,S,Princess Road Southbound,Main road,Q-learning,90,154470,61690,90,True
+Manchester,side1,Barlow Moor Road,Side road,Fixed-time,60,5400,5400,60,True
+Manchester,side1,Barlow Moor Road,Side road,Q-learning,60,5400,5400,60,True
+Manchester,side2,Nell Lane,Side road,Fixed-time,60,5400,249,60,True
+Manchester,side2,Nell Lane,Side road,Q-learning,60,5400,168,60,True
+Manchester,side3,The Boulevard,Side road,Fixed-time,60,5400,5400,60,True
+Manchester,side3,The Boulevard,Side road,Q-learning,60,5400,5400,60,True

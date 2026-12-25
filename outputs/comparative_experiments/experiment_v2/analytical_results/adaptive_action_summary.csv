@@ -1,0 +1,5 @@
+candidate_id,maintain_baseline,prioritise_main,prioritise_side,total_decisions,fallback_decisions,fallback_pct
+AI_01,0,5310,0,5310,0,0.0
+AI_02,90,5200,20,5310,0,0.0
+AI_03,180,1740,3390,5310,0,0.0
+AI_04,5130,0,180,5310,0,0.0

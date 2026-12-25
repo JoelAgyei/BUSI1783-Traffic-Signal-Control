@@ -1,0 +1,3 @@
+city,scenario_id,inserted,arrived,running,pending,baseline_counts_verified
+Birmingham,birmingham_Moderate_Lower,1378,1136,242,617,True
+Manchester,manchester_Moderate_Lower,2551,2031,520,1756,True

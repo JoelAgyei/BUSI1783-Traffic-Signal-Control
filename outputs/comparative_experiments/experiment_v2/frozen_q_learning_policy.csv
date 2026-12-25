@@ -1,0 +1,37 @@
+candidate_id,city,side_road,state,action,fallback,training_visits
+AI_01,Birmingham,Priory Road,0,1,False,2655
+AI_01,Birmingham,Priory Road,1,0,True,0
+AI_01,Birmingham,Priory Road,2,0,True,0
+AI_01,Birmingham,Priory Road,3,0,True,0
+AI_01,Birmingham,Priory Road,4,0,True,0
+AI_01,Birmingham,Priory Road,5,0,True,0
+AI_01,Birmingham,Priory Road,6,0,True,0
+AI_01,Birmingham,Priory Road,7,0,True,0
+AI_01,Birmingham,Priory Road,8,0,True,0
+AI_02,Manchester,Barlow Moor Road,0,0,False,45
+AI_02,Manchester,Barlow Moor Road,1,0,True,0
+AI_02,Manchester,Barlow Moor Road,2,0,True,0
+AI_02,Manchester,Barlow Moor Road,3,1,False,2117
+AI_02,Manchester,Barlow Moor Road,4,0,True,0
+AI_02,Manchester,Barlow Moor Road,5,0,True,0
+AI_02,Manchester,Barlow Moor Road,6,2,False,493
+AI_02,Manchester,Barlow Moor Road,7,0,True,0
+AI_02,Manchester,Barlow Moor Road,8,0,True,0
+AI_03,Manchester,Nell Lane,0,0,False,90
+AI_03,Manchester,Nell Lane,1,0,True,0
+AI_03,Manchester,Nell Lane,2,0,True,0
+AI_03,Manchester,Nell Lane,3,1,False,30
+AI_03,Manchester,Nell Lane,4,2,False,15
+AI_03,Manchester,Nell Lane,5,0,True,0
+AI_03,Manchester,Nell Lane,6,1,False,840
+AI_03,Manchester,Nell Lane,7,2,False,1680
+AI_03,Manchester,Nell Lane,8,0,True,0
+AI_04,Manchester,The Boulevard,0,2,False,90
+AI_04,Manchester,The Boulevard,1,0,True,0
+AI_04,Manchester,The Boulevard,2,0,True,0
+AI_04,Manchester,The Boulevard,3,0,False,2565
+AI_04,Manchester,The Boulevard,4,0,True,0
+AI_04,Manchester,The Boulevard,5,0,True,0
+AI_04,Manchester,The Boulevard,6,0,True,0
+AI_04,Manchester,The Boulevard,7,0,True,0
+AI_04,Manchester,The Boulevard,8,0,True,0

@@ -1,0 +1,37 @@
+candidate_id,city,side_road,state,action,fallback,training_visits,evaluation_visits,distinct_actions,fallback_decisions,simulations_visited,evaluation_visited,training_visited,evaluation_share_pct,policy_action_name
+AI_01,Birmingham,Priory Road,0,1,False,2655,5310,1,0,90,True,True,100,Main-road priority
+AI_01,Birmingham,Priory Road,1,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_01,Birmingham,Priory Road,2,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_01,Birmingham,Priory Road,3,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_01,Birmingham,Priory Road,4,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_01,Birmingham,Priory Road,5,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_01,Birmingham,Priory Road,6,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_01,Birmingham,Priory Road,7,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_01,Birmingham,Priory Road,8,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_02,Manchester,Barlow Moor Road,0,0,False,45,90,1,0,90,True,True,1.69491525423729,Maintain baseline
+AI_02,Manchester,Barlow Moor Road,1,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_02,Manchester,Barlow Moor Road,2,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_02,Manchester,Barlow Moor Road,3,1,False,2117,5200,1,0,90,True,True,97.9284369114878,Main-road priority
+AI_02,Manchester,Barlow Moor Road,4,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_02,Manchester,Barlow Moor Road,5,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_02,Manchester,Barlow Moor Road,6,2,False,493,20,1,0,2,True,True,0.376647834274953,Side-road priority
+AI_02,Manchester,Barlow Moor Road,7,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_02,Manchester,Barlow Moor Road,8,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_03,Manchester,Nell Lane,0,0,False,90,180,1,0,90,True,True,3.38983050847458,Maintain baseline
+AI_03,Manchester,Nell Lane,1,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_03,Manchester,Nell Lane,2,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_03,Manchester,Nell Lane,3,1,False,30,60,1,0,60,True,True,1.12994350282486,Main-road priority
+AI_03,Manchester,Nell Lane,4,2,False,15,30,1,0,30,True,True,0.564971751412429,Side-road priority
+AI_03,Manchester,Nell Lane,5,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_03,Manchester,Nell Lane,6,1,False,840,1680,1,0,30,True,True,31.638418079096,Main-road priority
+AI_03,Manchester,Nell Lane,7,2,False,1680,3360,1,0,60,True,True,63.2768361581921,Side-road priority
+AI_03,Manchester,Nell Lane,8,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_04,Manchester,The Boulevard,0,2,False,90,180,1,0,90,True,True,3.38983050847458,Side-road priority
+AI_04,Manchester,The Boulevard,1,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_04,Manchester,The Boulevard,2,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_04,Manchester,The Boulevard,3,0,False,2565,5130,1,0,90,True,True,96.6101694915254,Maintain baseline
+AI_04,Manchester,The Boulevard,4,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_04,Manchester,The Boulevard,5,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_04,Manchester,The Boulevard,6,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_04,Manchester,The Boulevard,7,0,True,0,0,0,0,0,False,False,0,Maintain baseline
+AI_04,Manchester,The Boulevard,8,0,True,0,0,0,0,0,False,False,0,Maintain baseline

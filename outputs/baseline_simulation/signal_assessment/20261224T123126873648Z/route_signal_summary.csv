@@ -1,0 +1,11 @@
+city,route_id,route_name,network_edges,controllers,controlled_edge_pairs,controlled_connections,minimum_green_pct,maximum_green_pct,no_green_connections
+Birmingham,N,Bristol Road Northbound,39,7,9,18,13.333333333333334,95.55555555555556,0
+Birmingham,S,Bristol Road Southbound,33,6,7,14,13.333333333333334,91.11111111111111,0
+Birmingham,side1,Pebble Mill Road,5,0,0,0,,,0
+Birmingham,side2,Priory Road,32,4,4,7,13.333333333333334,91.11111111111111,0
+Birmingham,side3,Wellington Road,6,0,0,0,,,0
+Manchester,N,Princess Road Northbound,18,7,7,18,16.666666666666668,91.11111111111111,0
+Manchester,S,Princess Road Southbound,33,9,9,20,16.666666666666668,91.11111111111111,0
+Manchester,side1,Barlow Moor Road,22,6,7,15,16.666666666666668,91.11111111111111,0
+Manchester,side2,Nell Lane,13,4,4,7,16.666666666666668,91.11111111111111,0
+Manchester,side3,The Boulevard,30,7,8,16,16.666666666666668,91.11111111111111,0

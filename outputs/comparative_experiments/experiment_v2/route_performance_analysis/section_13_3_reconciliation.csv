@@ -1,0 +1,3 @@
+city,additional_arrivals,pending_vehicle_reduction,expected_arrivals,expected_pending_reduction,arrivals_verified,pending_verified
+Birmingham,148,-88,148,-88,True,True
+Manchester,20916,21483,20916,21483,True,True

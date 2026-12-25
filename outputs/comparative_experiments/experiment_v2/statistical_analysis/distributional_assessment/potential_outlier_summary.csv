@@ -1,0 +1,15 @@
+city,metric,performance_measure,demand_conditions,observations,potential_outliers,outlier_pct
+Birmingham,completion_change_pp,Completion rate change,9,90,8,8.88888888888889
+Birmingham,insertion_change_pp,Insertion rate change,9,90,1,1.1111111111111112
+Birmingham,speed_increase_kmh,Vehicle speed increase,9,90,8,8.88888888888889
+Birmingham,system_time_reduction,System time reduction,9,90,4,4.444444444444445
+Birmingham,time_loss_reduction,Time loss reduction,9,90,9,10.0
+Birmingham,travel_time_reduction,Travel time reduction,9,90,8,8.88888888888889
+Birmingham,waiting_time_reduction,Waiting time reduction,9,90,7,7.777777777777778
+Manchester,completion_change_pp,Completion rate change,9,90,6,6.666666666666667
+Manchester,insertion_change_pp,Insertion rate change,9,90,6,6.666666666666667
+Manchester,speed_increase_kmh,Vehicle speed increase,9,90,8,8.88888888888889
+Manchester,system_time_reduction,System time reduction,9,90,11,12.222222222222221
+Manchester,time_loss_reduction,Time loss reduction,9,90,7,7.777777777777778
+Manchester,travel_time_reduction,Travel time reduction,9,90,6,6.666666666666667
+Manchester,waiting_time_reduction,Waiting time reduction,9,90,5,5.555555555555555

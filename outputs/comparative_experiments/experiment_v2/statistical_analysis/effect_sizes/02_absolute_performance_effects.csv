@@ -1,0 +1,15 @@
+city,performance_measure,unit,fixed_time_mean,q_learning_mean,absolute_improvement,effect_direction
+Birmingham,System time per scheduled vehicle,Seconds,2053.84762932661,2051.44510339334,2.40252593327429,Improvement
+Birmingham,Journey completion rate,Percentage points,56.8484070529274,56.9259907897816,0.0775837368541401,Improvement
+Birmingham,Vehicle insertion rate,Percentage points,68.3503689286699,68.2858828945285,-0.0644860341414132,Deterioration
+Birmingham,Mean travel time,Seconds,787.422863796309,782.037191770997,5.38567202531212,Improvement
+Birmingham,Mean waiting time,Seconds,531.032980068207,526.244261795778,4.78871827242918,Improvement
+Birmingham,Mean time loss,Seconds,638.93780888573,633.531943320576,5.40586556515362,Improvement
+Birmingham,Mean vehicle speed,km/h,13.1064058647599,13.177933733462,0.0715278687020372,Improvement
+Manchester,System time per scheduled vehicle,Seconds,2433.14033011815,2295.85875580522,137.281574312928,Improvement
+Manchester,Journey completion rate,Percentage points,46.2627609389516,51.7075427970783,5.44478185812661,Improvement
+Manchester,Vehicle insertion rate,Percentage points,57.9046210353085,63.488455789754,5.5838347544455,Improvement
+Manchester,Mean travel time,Seconds,1115.15203659474,1003.55006361526,111.601972979477,Improvement
+Manchester,Mean waiting time,Seconds,756.060311133969,661.401949175123,94.6583619588452,Improvement
+Manchester,Mean time loss,Seconds,941.759899593743,829.96090937883,111.798990214913,Improvement
+Manchester,Mean vehicle speed,km/h,9.48827235620251,10.6253787523403,1.1371063961378,Improvement
