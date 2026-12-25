@@ -1,0 +1,5 @@
+candidate_id,road,total_updates,states_visited,possible_states,visited_pairs,possible_pairs,coverage_pct,dominant_state,dominant_state_pct
+AI_01,Priory Road,2655,1,9,3,27,11.11111111111111,0,100.0
+AI_02,Barlow Moor Road,2655,3,9,9,27,33.333333333333336,3,79.73634651600753
+AI_03,Nell Lane,2655,5,9,15,27,55.55555555555556,7,63.27683615819209
+AI_04,The Boulevard,2655,2,9,6,27,22.22222222222222,3,96.61016949152543

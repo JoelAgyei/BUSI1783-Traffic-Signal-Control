@@ -1,0 +1,7 @@
+city,scenario,northbound,southbound,total_main_road_demand,northbound_pct,southbound_pct,scenario_type
+Birmingham,Low,863,792,1655,52.15,47.85,Synthetic directional combination
+Birmingham,Moderate,890,925,1815,49.04,50.96,Synthetic directional combination
+Birmingham,High,957,1135,2092,45.75,54.25,Synthetic directional combination
+Manchester,Low,2215,1441,3656,60.59,39.41,Synthetic directional combination
+Manchester,Moderate,2465,1662,4127,59.73,40.27,Synthetic directional combination
+Manchester,High,2915,2046,4961,58.76,41.24,Synthetic directional combination

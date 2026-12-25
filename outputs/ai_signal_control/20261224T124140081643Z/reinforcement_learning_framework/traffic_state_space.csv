@@ -1,0 +1,10 @@
+state_id,main_queue_category,side_queue_category,main_queue_description,side_queue_description
+0,0,0,Low,Low
+1,0,1,Low,Moderate
+2,0,2,Low,High
+3,1,0,Moderate,Low
+4,1,1,Moderate,Moderate
+5,1,2,Moderate,High
+6,2,0,High,Low
+7,2,1,High,Moderate
+8,2,2,High,High

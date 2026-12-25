@@ -1,0 +1,37 @@
+candidate_id,city,side_road,controller_id,phase_number,duration_s,signal_state,main_green,side_green,contains_amber,all_red,classification,adjustable_candidate
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,0,36.0,GGGGrrrrrrrrGGGggggGggrrrrrrrrggggggggggggggg,True,False,False,False,Main-road green only,True
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,1,3.0,GGGGrrrrrrrryyyggggyggrrrrrrrrggggggggggggggg,True,False,True,False,Amber transition,False
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,2,6.0,GGGGrrrrrrrrrrrgggGrggrrrrrrrrgggggGgggGggggg,True,False,False,False,Main-road green only,False
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,3,3.0,yyyyrrrrrrrrrrryyyyryyrrrrrrrryyyyyyyyyyyyyyy,False,False,True,False,Amber transition,False
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,4,1.0,rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr,False,False,False,True,All-red clearance,False
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,5,36.0,GGGrGGGGGgggrrrrrrrrrrGGGGggggrrrrrrrrrrrrrrr,False,True,False,False,Side-road green only,True
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,6,3.0,yyyryyyyyyyyrrrrrrrrrryyyyyyyyrrrrrrrrrrrrrrr,False,False,True,False,Amber transition,False
+AI_01,Birmingham,Priory Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,7,2.0,rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr,False,False,False,True,All-red clearance,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,0,14.0,GGrrrrrrrrrrrrrr,False,False,False,False,Other controlled movements,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,1,3.0,yyrrrrrrrrrrrrrr,False,False,True,False,Amber transition,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,2,15.0,rrGrrrrGrrrrrrrr,False,False,False,False,Other controlled movements,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,3,3.0,rryrrrryrrrrrrrr,False,False,True,False,Amber transition,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,4,15.0,rrrGGGGrrrrrrrrr,False,False,False,False,Other controlled movements,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,5,3.0,rrryyyyrrrrrrrrr,False,False,True,False,Amber transition,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,6,15.0,rrrrrrrrGGGrrrrr,False,True,False,False,Side-road green only,True
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,7,3.0,rrrrrrrryyyrrrrr,False,False,True,False,Amber transition,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,8,15.0,rrrrrrrrrrrGGGGG,True,False,False,False,Main-road green only,True
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,9,3.0,rrrrrrrrrrryyyyy,False,False,True,False,Amber transition,False
+AI_02,Manchester,Barlow Moor Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,10,1.0,rrrrrrrrrrrrrrrr,False,False,False,True,All-red clearance,False
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,0,15.0,GGGrrrrrrr,False,False,False,False,Other controlled movements,False
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,1,3.0,yyyrrrrrrr,False,False,True,False,Amber transition,False
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,2,15.0,rrrGGGrrrr,False,True,False,False,Side-road green only,True
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,3,3.0,rrryyyrrrr,False,False,True,False,Amber transition,False
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,4,15.0,rrrrrrGGrr,True,False,False,False,Main-road green only,True
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,5,3.0,rrrrrryyrr,False,False,True,False,Amber transition,False
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,6,15.0,rrrrrrrrGr,False,False,False,False,Other controlled movements,False
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,7,3.0,rrrrrrrryr,False,False,True,False,Amber transition,False
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,8,15.0,rrrrrrrrrG,False,False,False,False,Other controlled movements,False
+AI_03,Manchester,Nell Lane,joinedS_6252257397_6252257399_cluster_13606480127_25445106,9,3.0,rrrrrrrrry,False,False,True,False,Amber transition,False
+AI_04,Manchester,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,0,26.0,GrrrrrrGGGgrGGgGgg,True,True,False,False,Simultaneous green,False
+AI_04,Manchester,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,1,3.0,yrrrrrryyyyryyyyyy,False,False,True,False,Amber transition,False
+AI_04,Manchester,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,2,1.0,rrrrrrrrrrrrrrrrrr,False,False,False,True,All-red clearance,False
+AI_04,Manchester,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,3,27.0,rrgGGGgGGrrrrrrGGG,True,False,False,False,Main-road green only,True
+AI_04,Manchester,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,4,3.0,rrgGyyyyyrrrrrrGyy,False,False,True,False,Amber transition,False
+AI_04,Manchester,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,5,27.0,rGgGrrrrrrrGGGrGrr,False,True,False,False,Side-road green only,True
+AI_04,Manchester,The Boulevard,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,6,3.0,ryyyrrrrrrryGGrGrr,False,True,True,False,Amber transition,False

@@ -1,0 +1,7 @@
+city,main_road,side_road,route_id,side_approach_controllers,direct_shared_controllers,separate_stage_candidates,review_candidates,status
+Birmingham,Bristol Road,Pebble Mill Road,side1,0,0,0,0,No directly shared approach controller
+Birmingham,Bristol Road,Priory Road,side2,1,1,1,0,Separate green stages identified
+Birmingham,Bristol Road,Wellington Road,side3,0,0,0,0,No directly shared approach controller
+Manchester,Princess Road,Barlow Moor Road,side1,2,1,1,0,Separate green stages identified
+Manchester,Princess Road,Nell Lane,side2,1,1,1,0,Separate green stages identified
+Manchester,Princess Road,The Boulevard,side3,1,1,1,0,Separate green stages identified

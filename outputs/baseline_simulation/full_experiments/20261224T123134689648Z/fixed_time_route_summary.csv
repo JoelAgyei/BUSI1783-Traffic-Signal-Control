@@ -1,0 +1,11 @@
+city,route_name,scenarios,scheduled,arrived,pending,minimum_completion_pct,maximum_completion_pct,overall_completion_pct
+Birmingham,Bristol Road Northbound,9,8130,3724,3469,43.155694879832815,48.66743916570104,45.80565805658057
+Birmingham,Bristol Road Southbound,9,8556,5040,2381,50.22026431718062,70.2020202020202,58.906030855539974
+Birmingham,Pebble Mill Road,6,540,540,0,100.0,100.0,100.0
+Birmingham,Priory Road,6,540,540,0,100.0,100.0,100.0
+Birmingham,Wellington Road,6,540,540,0,100.0,100.0,100.0
+Manchester,Barlow Moor Road,6,540,540,0,100.0,100.0,100.0
+Manchester,Nell Lane,6,540,27,355,3.3333333333333335,8.333333333333332,5.0
+Manchester,Princess Road Northbound,9,22785,10508,10258,39.96569468267582,52.686230248307,46.11806012727672
+Manchester,Princess Road Southbound,9,15447,6566,6478,33.62658846529814,53.22692574600971,42.506635592671714
+Manchester,The Boulevard,6,540,540,0,100.0,100.0,100.0

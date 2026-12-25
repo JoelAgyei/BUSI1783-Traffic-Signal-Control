@@ -1,0 +1,5 @@
+city,configuration,road_edges,controller_ids,passenger_controlled_connections,projection
+Birmingham,Original,4249,141,269,-
+Birmingham,Grouped,3846,56,290,-
+Manchester,Original,5362,153,346,-
+Manchester,Grouped,4830,64,411,-

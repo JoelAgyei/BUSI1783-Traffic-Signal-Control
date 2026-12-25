@@ -1,0 +1,15 @@
+city,metric,performance_measure,observations,shapiro_w,shapiro_p,normality_assessment
+Birmingham,system_time_reduction,System time reduction,90,0.9885581731796265,0.6250231266021729,Normality not rejected
+Birmingham,completion_change_pp,Completion rate change,90,0.9857502579689026,0.43434232473373413,Normality not rejected
+Birmingham,insertion_change_pp,Insertion rate change,90,0.9923552870750427,0.886496901512146,Normality not rejected
+Birmingham,travel_time_reduction,Travel time reduction,90,0.9899944067001343,0.7305697798728943,Normality not rejected
+Birmingham,waiting_time_reduction,Waiting time reduction,90,0.9895613789558411,0.6988494396209717,Normality not rejected
+Birmingham,time_loss_reduction,Time loss reduction,90,0.9895851612091064,0.7006002068519592,Normality not rejected
+Birmingham,speed_increase_kmh,Vehicle speed increase,90,0.9908372163772583,0.7906293869018555,Normality not rejected
+Manchester,system_time_reduction,System time reduction,90,0.769814133644104,1.4743399556760295e-10,Evidence against normality
+Manchester,completion_change_pp,Completion rate change,90,0.7490190267562866,4.229300937241831e-11,Evidence against normality
+Manchester,insertion_change_pp,Insertion rate change,90,0.7480409145355225,3.994999817069633e-11,Evidence against normality
+Manchester,travel_time_reduction,Travel time reduction,90,0.7036478519439697,3.474330632219358e-12,Evidence against normality
+Manchester,waiting_time_reduction,Waiting time reduction,90,0.7012701034545898,3.0706476857739196e-12,Evidence against normality
+Manchester,time_loss_reduction,Time loss reduction,90,0.704501748085022,3.6325150786636895e-12,Evidence against normality
+Manchester,speed_increase_kmh,Vehicle speed increase,90,0.8959210515022278,2.6716338652477134e-06,Evidence against normality

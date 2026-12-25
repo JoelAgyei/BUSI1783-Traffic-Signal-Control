@@ -1,0 +1,10 @@
+reference_id,Left turn,Partial left turn,Right turn,Straight,U-turn,Total
+TLS_01,1,0,1,8,1,11
+TLS_02,4,0,4,10,4,22
+TLS_03,0,0,0,4,0,4
+TLS_04,3,0,2,10,1,16
+TLS_05,3,0,1,7,2,13
+TLS_06,1,0,1,7,0,9
+TLS_07,1,0,1,6,2,10
+TLS_08,3,1,3,6,5,18
+Total,16,1,13,58,15,103

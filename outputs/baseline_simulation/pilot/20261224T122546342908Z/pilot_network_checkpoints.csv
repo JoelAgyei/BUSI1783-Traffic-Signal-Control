@@ -1,0 +1,5 @@
+city,scenario,checkpoint,elapsed_seconds,scheduled,inserted,arrived,running,waiting_for_insertion,halting,collisions,teleports
+Birmingham,birmingham_Moderate_Lower,Demand period end,3600,1995,1014,801,213,981,151,0,0
+Birmingham,birmingham_Moderate_Lower,Clearance period end,5400,1995,1378,1136,242,617,173,0,0
+Manchester,manchester_Moderate_Lower,Demand period end,3600,4307,1859,1333,526,2448,420,0,0
+Manchester,manchester_Moderate_Lower,Clearance period end,5400,4307,2551,2031,520,1756,421,0,0

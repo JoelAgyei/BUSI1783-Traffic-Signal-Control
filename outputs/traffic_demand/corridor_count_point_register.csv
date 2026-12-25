@@ -1,0 +1,5 @@
+city,road,point,street,latitude,longitude,years_observed,observed_years,observation_rows,survey_dates,valid_date_rows,selection_status,way_id,offset_m,year_coverage_pct,missing_years,osm_segment_matched
+Birmingham,A38,6392,Bristol Road,52.45393596,-1.9116583,1,2022,24,1,24,"Pending OSM signalisation, connectivity and location verification",76237620,7.5,16.67,"2020, 2021, 2023, 2024, 2025",True
+Birmingham,A38,26395,Bristol Road,52.46260541,-1.90407603,1,2022,24,1,24,"Pending OSM signalisation, connectivity and location verification",448158587,6.2,16.67,"2020, 2021, 2023, 2024, 2025",True
+Manchester,A5103,37809,Princess Road,53.42363321,-2.25728366,4,"2021, 2022, 2023, 2024",96,4,96,"Pending OSM signalisation, connectivity and location verification",145483363,6.3,66.67,"2020, 2025",True
+Manchester,A5103,17675,Princess Road,53.43354149,-2.24760479,2,"2021, 2023",48,2,48,"Pending OSM signalisation, connectivity and location verification",4243889,5.2,33.33,"2020, 2022, 2024, 2025",True

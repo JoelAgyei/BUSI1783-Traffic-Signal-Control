@@ -1,0 +1,21 @@
+city,route_name,strategy,mean_scheduled,mean_arrived,mean_pending,completion_pct,waiting_time_s
+Birmingham,Bristol Road Northbound,Fixed-time,890.0,412.6666666666667,373.3333333333333,46.36704119850187,764.9440111491493
+Birmingham,Bristol Road Northbound,Q-learning,890.0,413.3333333333333,372.3333333333333,46.441947565543074,759.990073613585
+Birmingham,Bristol Road Southbound,Fixed-time,925.0,556.6666666666666,239.0,60.18018018018017,514.7163694243847
+Birmingham,Bristol Road Southbound,Q-learning,925.0,555.0,246.66666666666666,60.0,506.2910741930868
+Birmingham,Pebble Mill Road,Fixed-time,60.0,60.0,0.0,100.0,0.5944444444444444
+Birmingham,Pebble Mill Road,Q-learning,60.0,60.0,0.0,100.0,0.5333333333333333
+Birmingham,Priory Road,Fixed-time,60.0,60.0,0.0,100.0,42.40555555555556
+Birmingham,Priory Road,Q-learning,60.0,60.0,0.0,100.0,44.24444444444445
+Birmingham,Wellington Road,Fixed-time,60.0,60.0,0.0,100.0,0.4888888888888889
+Birmingham,Wellington Road,Q-learning,60.0,60.0,0.0,100.0,0.38888888888888884
+Manchester,Barlow Moor Road,Fixed-time,60.0,60.0,0.0,100.0,51.52777777777778
+Manchester,Barlow Moor Road,Q-learning,60.0,60.0,0.0,100.0,52.47777777777778
+Manchester,Nell Lane,Fixed-time,60.0,5.0,29.0,8.333333333333332,1486.6666666666667
+Manchester,Nell Lane,Q-learning,60.0,2.3333333333333335,31.666666666666668,3.8888888888888893,463.6111111111111
+Manchester,Princess Road Northbound,Fixed-time,2465.0,1173.3333333333333,1068.0,47.599729546991206,579.1136156052511
+Manchester,Princess Road Northbound,Q-learning,2465.0,1453.0,784.6666666666666,58.94523326572008,451.66714686644997
+Manchester,Princess Road Southbound,Fixed-time,1662.0,729.6666666666666,664.0,43.90292819895708,1131.5494119066523
+Manchester,Princess Road Southbound,Q-learning,1662.0,571.3333333333334,813.0,34.376253509827514,1416.6666975518667
+Manchester,The Boulevard,Fixed-time,60.0,60.0,0.0,100.0,229.9722222222222
+Manchester,The Boulevard,Q-learning,60.0,60.0,0.0,100.0,307.4166666666667

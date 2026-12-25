@@ -1,0 +1,11 @@
+city,route_name,Fixed-time,Q-learning,completion_change_pp
+Birmingham,Bristol Road Northbound,46.36704119850187,46.441947565543074,0.07490636704120135
+Birmingham,Bristol Road Southbound,60.18018018018017,60.0,-0.180180180180173
+Birmingham,Pebble Mill Road,100.0,100.0,0.0
+Birmingham,Priory Road,100.0,100.0,0.0
+Birmingham,Wellington Road,100.0,100.0,0.0
+Manchester,Barlow Moor Road,100.0,100.0,0.0
+Manchester,Nell Lane,8.333333333333332,3.8888888888888893,-4.444444444444443
+Manchester,Princess Road Northbound,47.599729546991206,58.94523326572008,11.345503718728871
+Manchester,Princess Road Southbound,43.90292819895708,34.376253509827514,-9.526674689129564
+Manchester,The Boulevard,100.0,100.0,0.0

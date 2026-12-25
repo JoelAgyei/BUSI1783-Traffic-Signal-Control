@@ -1,0 +1,332 @@
+city,controller_id,has_program,controlled_connections,street_names
+Birmingham,12151412904,True,3,Pershore Road
+Birmingham,12151412905,True,2,Pershore Road
+Birmingham,12851914441,True,2,Bristol Road
+Birmingham,12851914453,True,1,
+Birmingham,12851914454,True,1,
+Birmingham,12851914479,True,2,Pershore Road
+Birmingham,12851914480,True,2,Pershore Road
+Birmingham,12851914482,True,3,Edgbaston Road
+Birmingham,12851914483,True,3,Edgbaston Road
+Birmingham,12851944458,True,1,Gooch Street
+Birmingham,12851944459,True,1,Gooch Street
+Birmingham,12851944466,True,2,Sherlock Street
+Birmingham,1303602701,True,2,Pershore Road
+Birmingham,1303602702,True,3,
+Birmingham,1353715398,True,1,
+Birmingham,1353715401,True,1,
+Birmingham,1455941071,True,2,Bristol Road
+Birmingham,1611990214,True,7,Lee Bank Middleway
+Birmingham,1611990249,True,7,Lee Bank Middleway
+Birmingham,1613157880,True,3,Lee Bank Middleway
+Birmingham,1654431876,True,8,Bristol Road
+Birmingham,1654453894,True,8,Bristol Road
+Birmingham,1654512298,True,2,Bristol Road
+Birmingham,1654512305,True,3,Priory Road
+Birmingham,1654512324,True,2,Bristol Road
+Birmingham,19756528,True,3,Bristol Street
+Birmingham,2030350074,True,4,
+Birmingham,2030350098,True,1,
+Birmingham,2030365454,True,2,
+Birmingham,205168,True,3,Belgrave Middleway
+Birmingham,205170,True,2,Belgrave Middleway
+Birmingham,221511,True,3,Edgbaston Road
+Birmingham,221679,True,2,Church Road
+Birmingham,221681,True,2,Church Road
+Birmingham,2396677850,True,2,Bristol Road
+Birmingham,2396677854,True,2,Bristol Road
+Birmingham,2400564577,True,2,
+Birmingham,2400564583,True,6,
+Birmingham,2400564584,True,1,
+Birmingham,2632458328,True,11,Priory Road
+Birmingham,269957921,True,3,Belgrave Middleway
+Birmingham,269957922,True,3,Belgrave Middleway
+Birmingham,269961656,True,1,
+Birmingham,270945649,True,2,Gooch Street
+Birmingham,2714183903,True,2,Priory Road
+Birmingham,2714183910,True,2,Priory Road
+Birmingham,272405705,True,14,Pershore Road
+Birmingham,272417177,True,10,Edgbaston Road; The Ashes
+Birmingham,272417178,True,2,The Ashes
+Birmingham,273069820,True,1,
+Birmingham,3220349314,True,2,Edgbaston Road
+Birmingham,3220349325,True,3,Edgbaston Road
+Birmingham,3220349327,True,3,Edgbaston Road
+Birmingham,3220349340,True,3,Edgbaston Road
+Birmingham,3220349367,True,2,Pershore Road
+Birmingham,3220349370,True,3,Edgbaston Road
+Birmingham,3220349377,True,3,Priory Road
+Birmingham,3220349379,True,3,Pershore Road
+Birmingham,323099195,True,2,Arthur Road
+Birmingham,351768314,True,3,Bristol Street
+Birmingham,3901373410,True,2,Bristol Road
+Birmingham,3909968526,True,1,
+Birmingham,3909968540,True,3,Belgrave Middleway
+Birmingham,3909968541,True,3,Belgrave Middleway
+Birmingham,3909968542,True,1,
+Birmingham,3909968543,True,3,Belgrave Middleway
+Birmingham,3909968544,True,3,Belgrave Middleway
+Birmingham,3909968545,True,1,Longmore Street
+Birmingham,3909968551,True,1,Longmore Street
+Birmingham,3909994279,True,2,Horton Square
+Birmingham,3909999501,True,2,Longmore Street
+Birmingham,3910023002,True,1,Longmore Street
+Birmingham,3947794806,True,1,
+Birmingham,408476756,True,3,
+Birmingham,408476757,True,4,
+Birmingham,410720222,True,3,Edgbaston Road
+Birmingham,4235496160,True,2,
+Birmingham,4235496161,True,4,Bristol Road
+Birmingham,4235496162,True,2,
+Birmingham,4235496163,True,4,Bristol Street
+Birmingham,4289037112,True,6,Bristol Road
+Birmingham,4289037115,True,6,Bristol Road
+Birmingham,4475332417,True,2,Bristol Road
+Birmingham,4475332437,True,2,Sherlock Street
+Birmingham,4475332440,True,1,Gooch Street
+Birmingham,4475332441,True,2,Sherlock Street
+Birmingham,470620993,True,2,Bristol Road
+Birmingham,4713565860,True,2,Edgbaston Park Road
+Birmingham,4805983183,True,3,Pershore Road
+Birmingham,502552037,True,2,Pershore Road
+Birmingham,520328158,True,2,Bristol Road
+Birmingham,520328167,True,2,Bristol Road
+Birmingham,5919346600,True,7,Bristol Street
+Birmingham,5919346603,True,7,Bristol Street
+Birmingham,6135353165,True,1,Pebble Mill Road
+Birmingham,6236368132,True,2,
+Birmingham,6236368134,True,2,
+Birmingham,6236410227,True,2,
+Birmingham,6258895619,True,2,
+Birmingham,6531551564,True,2,Bristol Road
+Birmingham,6531551565,True,2,
+Birmingham,6531551566,True,2,
+Birmingham,6531568697,True,2,
+Birmingham,6531623396,True,2,Bristol Road
+Birmingham,6531623399,True,2,
+Birmingham,6531623400,True,2,
+Birmingham,6531623402,True,6,Bristol Road
+Birmingham,6531623403,True,2,Bristol Road
+Birmingham,6531684284,True,1,
+Birmingham,6531708985,True,2,
+Birmingham,6531708986,True,2,
+Birmingham,6531708990,True,2,
+Birmingham,6531709012,True,2,Bristol Road
+Birmingham,6531709013,True,2,Bristol Road
+Birmingham,6531709016,True,2,
+Birmingham,6531709018,True,2,
+Birmingham,6531709021,True,2,
+Birmingham,654112169,True,2,Edward Road
+Birmingham,746797869,True,3,Pershore Road
+Birmingham,8286963678,True,2,Bristol Road
+Birmingham,8286963679,True,1,
+Birmingham,8286963700,True,5,
+Birmingham,8319896499,True,2,Edgbaston Road
+Birmingham,8319896507,True,2,Edgbaston Road
+Birmingham,8319896510,True,3,Edgbaston Road
+Birmingham,8332396656,True,1,Arthur Road
+Birmingham,866882442,True,5,
+Birmingham,866901763,True,1,
+Birmingham,866901766,True,3,
+Birmingham,870928537,True,3,Belgrave Middleway
+Birmingham,901541010,True,5,Priory Road
+Birmingham,9034461328,True,2,Sherlock Street
+Birmingham,951620254,True,3,Pershore Road
+Birmingham,9642778802,True,2,Pershore Road
+Birmingham,9642778803,True,2,Pershore Road
+Birmingham,9642778805,True,1,Priory Road
+Birmingham,9642778806,True,3,Priory Road
+Birmingham,9897085044,True,2,
+Birmingham,9897085049,True,3,
+Birmingham,9897085051,True,2,
+Birmingham,9963918988,True,2,The Ashes
+Manchester,10708219224,True,3,Princess Road
+Manchester,10708219225,True,3,Princess Road
+Manchester,1105881932,False,1,Metrolink
+Manchester,1105881933,False,3,Mauldeth Road West; Metrolink
+Manchester,11476412439,False,3,Metrolink
+Manchester,11476412440,False,3,Metrolink
+Manchester,12526763986,True,2,Barlow Moor Road
+Manchester,13100134491,True,2,Burton Road
+Manchester,13100134492,True,2,Burton Road
+Manchester,13351650748,True,2,Lapwing Lane
+Manchester,1339404326,False,1,MSD2
+Manchester,1339404346,False,1,MSD2
+Manchester,1588976067,True,1,Barlow Moor Road
+Manchester,1588976164,True,2,Barlow Moor Road
+Manchester,1674506581,True,3,Princess Road
+Manchester,1674506583,True,3,Wilbraham Road
+Manchester,1674506589,True,3,Wilbraham Road
+Manchester,1674506592,True,3,Princess Road
+Manchester,1680937836,True,2,Barlow Moor Road
+Manchester,1908208946,True,2,Burton Road
+Manchester,25445065,True,2,Barlow Moor Road
+Manchester,25445069,True,2,Barlow Moor Road
+Manchester,25445106,True,2,Nell Lane
+Manchester,25445136,True,6,Princess Road
+Manchester,25445137,True,6,Princess Road
+Manchester,25445274,True,2,Mauldeth Road West
+Manchester,255671378,True,2,Palatine Road
+Manchester,255672579,True,1,Barlow Moor Road
+Manchester,255673364,True,2,Barlow Moor Road
+Manchester,25885787,True,3,Barlow Moor Road
+Manchester,25885895,True,16,Burton Road; Cavendish Road; Lapwing Lane
+Manchester,28889306,True,3,Barlow Moor Road
+Manchester,31006419,True,1,Barlow Moor Road
+Manchester,3104061765,True,3,Princess Road
+Manchester,3104061766,True,2,Barlow Moor Road; Princess Road
+Manchester,3104061769,True,2,Barlow Moor Road
+Manchester,3104061770,True,3,Princess Road
+Manchester,3104061772,True,2,Barlow Moor Road
+Manchester,3104061773,True,2,Princess Road
+Manchester,3104061775,True,2,Barlow Moor Road
+Manchester,31285119,True,1,Hardy Lane
+Manchester,3563963207,True,2,Lapwing Lane
+Manchester,3571358,True,2,Mauldeth Road West
+Manchester,364575106,False,3,Fallowfield Loop; GTP3
+Manchester,3672858503,True,2,Withington Road
+Manchester,4656539551,False,5,Barlow Moor Road; Metrolink
+Manchester,4656539553,False,5,Barlow Moor Road; Metrolink
+Manchester,4656539555,False,1,Metrolink
+Manchester,4656539557,True,2,Mauldeth Road West
+Manchester,4656539558,True,2,Mauldeth Road West
+Manchester,4656539561,True,10,Mauldeth Road West
+Manchester,4656539562,False,3,Metrolink
+Manchester,4656539565,True,10,Mauldeth Road West
+Manchester,4814023480,True,2,Barlow Moor Road
+Manchester,5456595606,True,3,Princess Road
+Manchester,5931577476,True,14,Nell Lane
+Manchester,5931577478,True,14,Nell Lane
+Manchester,5931577480,True,2,Mauldeth Road West
+Manchester,5931579088,False,1,Metrolink
+Manchester,5931579089,False,3,Metrolink; Nell Lane
+Manchester,5931579092,False,1,Metrolink
+Manchester,5931579093,True,2,Mauldeth Road West
+Manchester,5931579096,False,1,Metrolink
+Manchester,5931579099,True,2,Mauldeth Road West
+Manchester,5931579104,False,3,Metrolink
+Manchester,5931579105,True,10,Mauldeth Road West
+Manchester,5931579108,True,10,Mauldeth Road West
+Manchester,5984750697,True,2,Chelsfield Grove
+Manchester,6031777411,True,2,Nell Lane
+Manchester,6044372813,False,3,Fallowfield Loop; GTP3
+Manchester,6044372864,True,1,
+Manchester,6044372866,True,1,
+Manchester,6044372877,False,3,Mauldeth Road West; Metrolink
+Manchester,6044372879,False,1,Metrolink
+Manchester,6044372880,False,3,Metrolink; Nell Lane
+Manchester,6044372986,False,3,Metrolink
+Manchester,6044372988,False,1,Metrolink
+Manchester,6044372989,False,1,Metrolink
+Manchester,6044373007,True,2,Hardy Lane
+Manchester,6044373008,False,1,Metrolink
+Manchester,6044373013,True,2,Barlow Moor Road
+Manchester,6044373018,False,3,Burrows Avenue; Metrolink
+Manchester,6044373019,False,3,Darley Avenue; Metrolink
+Manchester,6044373050,False,1,Metrolink
+Manchester,6058659902,False,1,MSD2
+Manchester,6252257397,True,6,Nell Lane
+Manchester,6252257399,True,2,Princess Road
+Manchester,6278643302,False,3,MSD2
+Manchester,6278643303,False,3,MSD2
+Manchester,6283596050,False,1,MSD2
+Manchester,6283596063,False,1,MSD2
+Manchester,6412435524,True,2,Princess Road
+Manchester,6412435527,True,2,Princess Road
+Manchester,6412435550,True,2,Princess Road
+Manchester,6412435553,True,2,Princess Road
+Manchester,6466533942,True,2,Princess Road
+Manchester,6524222715,False,2,Hardy Lane; Metrolink
+Manchester,6524222716,False,2,Hardy Lane; Metrolink
+Manchester,6524222717,False,3,Metrolink
+Manchester,6679520009,True,3,Princess Road
+Manchester,6679520012,True,3,Princess Road
+Manchester,6983157701,False,1,MSD2
+Manchester,6987083112,False,3,Metrolink
+Manchester,7078018767,True,2,Wilbraham Road
+Manchester,7529642103,True,3,Princess Road
+Manchester,9210644730,True,1,Barlow Moor Road
+Manchester,9210788604,True,2,Barlow Moor Road
+Manchester,9210788605,True,2,Barlow Moor Road
+Manchester,9210788612,True,1,Barlow Moor Road
+Manchester,9210788613,True,3,Princess Road
+Manchester,9210788614,True,3,Princess Road
+Manchester,9210796656,True,2,Princess Road
+Manchester,9210796657,True,2,Barlow Moor Road
+Manchester,9210796678,True,2,Barlow Moor Road
+Manchester,9210796679,True,2,Barlow Moor Road
+Manchester,9210796680,True,1,Barlow Moor Road
+Manchester,9210822255,True,2,Princess Road
+Manchester,9210822256,True,1,Barlow Moor Road
+Manchester,9211098751,True,2,Barlow Moor Road
+Manchester,9273108085,True,1,
+Manchester,9273108086,True,2,Mauldeth Road West
+Manchester,9273108088,True,2,Barlow Moor Road
+Manchester,9273108091,True,1,Hardy Lane
+Manchester,9273108092,True,1,
+Manchester,9273108094,True,2,Barlow Moor Road
+Manchester,9274847342,True,2,Sandy Lane
+Manchester,9275043190,True,3,Princess Road
+Manchester,9275097117,True,3,Princess Road
+Manchester,9275227073,True,3,Princess Road
+Manchester,9275227074,True,2,Princess Road
+Manchester,9275230125,True,1,The Boulevard
+Manchester,9275230126,True,1,The Boulevard
+Manchester,9275230127,True,2,Princess Road
+Manchester,9275230128,True,2,Princess Road
+Manchester,9275230129,True,2,Princess Road
+Manchester,9275230130,True,2,Princess Road
+Manchester,9275230134,True,1,Mauldeth Road West
+Manchester,9275230135,True,2,Princess Road
+Manchester,9275230136,True,2,Mauldeth Road West
+Manchester,9275230139,True,2,Princess Road
+Manchester,9275230140,True,2,Mauldeth Road West
+Manchester,9275251567,True,2,Princess Road
+Manchester,9275251568,True,3,Princess Road
+Manchester,9278897725,True,2,Mauldeth Road West
+Manchester,9278897727,True,2,Nell Lane
+Manchester,9278897729,True,2,Nell Lane
+Manchester,9278897731,True,2,Mauldeth Road West
+Manchester,9280384659,True,2,Mauldeth Road West
+Manchester,9280384660,True,2,Mauldeth Road West
+Manchester,9280384662,True,2,Chelsfield Grove
+Manchester,9280384663,True,2,Mauldeth Road West
+Manchester,9280384664,True,2,Mauldeth Road West
+Manchester,9280384665,True,1,Withington Road
+Manchester,9280384667,True,1,Withington Road
+Manchester,9280384669,True,1,Mauldeth Road West
+Manchester,9280384670,True,2,Mauldeth Road West
+Manchester,9280384671,True,2,Mauldeth Road West
+Manchester,9280384674,True,2,Mauldeth Road West
+Manchester,9280651215,True,2,Wilbraham Road
+Manchester,9280653741,True,2,Wilbraham Road
+Manchester,9280653743,True,2,Alexandra Road South
+Manchester,9280653745,True,4,Wilbraham Road
+Manchester,9280653747,True,2,Alexandra Road South
+Manchester,9280687259,True,2,Wilbraham Road
+Manchester,9280687262,True,1,
+Manchester,9280687263,True,2,Wilbraham Road
+Manchester,9280687265,True,2,Withington Road
+Manchester,9283430521,True,2,Wilbraham Road
+Manchester,9288520527,True,2,Princess Road
+Manchester,9288520528,True,2,Princess Road
+Manchester,9288520529,True,2,Princess Road
+Manchester,9288520530,True,2,Princess Road
+Manchester,9288532821,True,2,Barlow Moor Road
+Manchester,9288532824,True,2,Palatine Road
+Manchester,9288532827,True,2,Palatine Road
+Manchester,9288532828,True,2,Barlow Moor Road
+Manchester,9288532829,True,2,Barlow Moor Road
+Manchester,9288532834,True,2,Barlow Moor Road
+Manchester,9288532844,True,2,Palatine Road
+Manchester,9288532861,True,3,Barlow Moor Road
+Manchester,9288532862,True,2,Palatine Road
+Manchester,9405585928,True,2,St Werburgh&apos;s Road
+Manchester,9467095467,True,2,Barlow Moor Road
+Manchester,9467095468,True,2,Barlow Moor Road
+Manchester,9467095821,True,2,Mauldeth Road West
+Manchester,9467095822,True,2,Mauldeth Road West
+Manchester,9467095863,True,2,Mauldeth Road West
+Manchester,9467095904,True,4,
+Manchester,9467095925,True,1,Withington Road
+Manchester,9467095956,True,2,Mauldeth Road West

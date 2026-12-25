@@ -1,0 +1,15 @@
+city,metric,performance_measure,demand_conditions,valid_diagnostics,evidence_against_normality,normality_not_rejected,constant_conditions
+Birmingham,completion_change_pp,Completion rate change,9,9,0,9,0
+Birmingham,insertion_change_pp,Insertion rate change,9,9,1,8,0
+Birmingham,speed_increase_kmh,Vehicle speed increase,9,9,0,9,0
+Birmingham,system_time_reduction,System time reduction,9,9,1,8,0
+Birmingham,time_loss_reduction,Time loss reduction,9,9,0,9,0
+Birmingham,travel_time_reduction,Travel time reduction,9,9,0,9,0
+Birmingham,waiting_time_reduction,Waiting time reduction,9,9,0,9,0
+Manchester,completion_change_pp,Completion rate change,9,9,1,8,0
+Manchester,insertion_change_pp,Insertion rate change,9,9,1,8,0
+Manchester,speed_increase_kmh,Vehicle speed increase,9,9,2,7,0
+Manchester,system_time_reduction,System time reduction,9,9,1,8,0
+Manchester,time_loss_reduction,Time loss reduction,9,9,2,7,0
+Manchester,travel_time_reduction,Travel time reduction,9,9,1,8,0
+Manchester,waiting_time_reduction,Waiting time reduction,9,9,1,8,0

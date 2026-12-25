@@ -1,0 +1,18 @@
+{
+    "replications": 10,
+    "demand_duration_s": 3600,
+    "clearance_duration_s": 1800,
+    "simulation_duration_s": 5400,
+    "signal_cycle_s": 90,
+    "cycles_per_simulation": 60,
+    "initial_observation_cycles": 1,
+    "adaptive_decision_cycles": 59,
+    "exploration_probability": 0.0,
+    "learning_updates": false,
+    "schedule_randomisation_seed": 2026,
+    "first_evaluation_seed": 30001,
+    "primary_measure": "system_time_per_vehicle_s",
+    "state_representation": "Previous cycle average",
+    "unseen_state_action": "Maintain baseline",
+    "trained_policy_directory": "/Users/macbookpro/Desktop/BUSI1783-Traffic-Signal-Control/outputs/ai_signal_control/20261224T124140081643Z/q_learning_training/training_v1"
+}

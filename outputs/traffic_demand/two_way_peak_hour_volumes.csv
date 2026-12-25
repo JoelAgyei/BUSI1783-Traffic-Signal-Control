@@ -1,0 +1,25 @@
+city,count_point_id,count_date,period,hour,peak_interval,peak_volume
+Birmingham,26395,2022-05-06,Morning peak,8,08:00–09:00,2137
+Birmingham,6392,2022-07-01,Morning peak,8,08:00–09:00,2158
+Manchester,17675,2021-07-16,Morning peak,9,09:00–10:00,2637
+Manchester,17675,2023-09-13,Morning peak,8,08:00–09:00,3981
+Manchester,37809,2021-06-29,Morning peak,8,08:00–09:00,5802
+Manchester,37809,2022-03-25,Morning peak,8,08:00–09:00,5648
+Manchester,37809,2023-04-20,Morning peak,8,08:00–09:00,5216
+Manchester,37809,2024-10-18,Morning peak,8,08:00–09:00,5909
+Birmingham,26395,2022-05-06,Evening peak,16,16:00–17:00,2208
+Birmingham,6392,2022-07-01,Evening peak,16,16:00–17:00,2074
+Manchester,17675,2021-07-16,Evening peak,17,17:00–18:00,3571
+Manchester,17675,2023-09-13,Evening peak,17,17:00–18:00,4104
+Manchester,37809,2021-06-29,Evening peak,16,16:00–17:00,5346
+Manchester,37809,2022-03-25,Evening peak,16,16:00–17:00,6127
+Manchester,37809,2023-04-20,Evening peak,16,16:00–17:00,6253
+Manchester,37809,2024-10-18,Evening peak,16,16:00–17:00,6374
+Birmingham,26395,2022-05-06,Overall peak,16,16:00–17:00,2208
+Birmingham,6392,2022-07-01,Overall peak,14,14:00–15:00,2249
+Manchester,17675,2021-07-16,Overall peak,17,17:00–18:00,3571
+Manchester,17675,2023-09-13,Overall peak,17,17:00–18:00,4104
+Manchester,37809,2021-06-29,Overall peak,8,08:00–09:00,5802
+Manchester,37809,2022-03-25,Overall peak,16,16:00–17:00,6127
+Manchester,37809,2023-04-20,Overall peak,16,16:00–17:00,6253
+Manchester,37809,2024-10-18,Overall peak,16,16:00–17:00,6374

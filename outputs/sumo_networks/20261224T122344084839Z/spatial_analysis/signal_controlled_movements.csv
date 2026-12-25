@@ -1,0 +1,80 @@
+city,main_road,side_road,controller_id,link_index,incoming_edge,outgoing_edge,incoming_road,outgoing_road,incoming_lane,outgoing_lane,direction
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,0,-429730929#3,-429730929#2,,,0,0,s
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,1,-429730929#3,429730929#3,,,0,0,T
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,4,429730929#2,429730929#3,,,0,0,s
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,5,429730929#2,-429730929#2,,,0,0,T
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,2,485892319#1,485892319#2,Bristol Road,Bristol Road,0,0,s
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,3,485892319#1,485892319#2,Bristol Road,Bristol Road,1,1,s
+Birmingham,Bristol Road,Pebble Mill Road,6135353165,0,4699075#0,4699075#1,Pebble Mill Road,Pebble Mill Road,0,0,s
+Birmingham,Bristol Road,Priory Road,2632458328,5,-257775452#6,-257775452#5,,,0,0,s
+Birmingham,Bristol Road,Priory Road,2632458328,6,-257775452#6,76467962#3,,Priory Road,0,2,r
+Birmingham,Bristol Road,Priory Road,2632458328,7,-257775452#6,257775452#6,,,0,0,T
+Birmingham,Bristol Road,Priory Road,2632458328,8,257775452#5,76467962#3,,Priory Road,0,0,l
+Birmingham,Bristol Road,Priory Road,2632458328,9,257775452#5,257775452#6,,,0,0,s
+Birmingham,Bristol Road,Priory Road,2632458328,10,257775452#5,-257775452#5,,,0,0,T
+Birmingham,Bristol Road,Priory Road,2632458328,0,76467962#2,-257775452#5,Priory Road,,0,0,l
+Birmingham,Bristol Road,Priory Road,2632458328,1,76467962#2,76467962#3,Priory Road,Priory Road,0,0,s
+Birmingham,Bristol Road,Priory Road,2632458328,2,76467962#2,76467962#3,Priory Road,Priory Road,1,1,s
+Birmingham,Bristol Road,Priory Road,2632458328,3,76467962#2,76467962#3,Priory Road,Priory Road,2,2,s
+Birmingham,Bristol Road,Priory Road,2632458328,4,76467962#2,257775452#6,Priory Road,,2,0,r
+Birmingham,Bristol Road,Priory Road,1654512298,0,1058867017#0,1058867017#1,Bristol Road,Bristol Road,0,0,s
+Birmingham,Bristol Road,Priory Road,1654512298,1,1058867017#0,1058867017#1,Bristol Road,Bristol Road,1,1,s
+Birmingham,Bristol Road,Priory Road,2714183910,0,4704814#0,4704814#1,Priory Road,Priory Road,0,0,s
+Birmingham,Bristol Road,Priory Road,2714183910,1,4704814#0,4704814#1,Priory Road,Priory Road,1,1,s
+Birmingham,Bristol Road,Priory Road,6531623396,0,429730925#0,429730925#1,Bristol Road,Bristol Road,0,0,s
+Birmingham,Bristol Road,Priory Road,6531623396,1,429730925#0,429730925#1,Bristol Road,Bristol Road,1,1,s
+Birmingham,Bristol Road,Wellington Road,6531709013,0,429730927#0,429730927#1,Bristol Road,Bristol Road,0,0,s
+Birmingham,Bristol Road,Wellington Road,6531709013,1,429730927#0,429730927#1,Bristol Road,Bristol Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,3104061770,0,526771299#7,526771299#8,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,3104061770,1,526771299#7,526771299#8,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,3104061770,2,526771299#7,526771299#8,Princess Road,Princess Road,2,2,s
+Manchester,Princess Road,Barlow Moor Road,6679520012,0,526771299#2,526771299#3,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,6679520012,1,526771299#2,526771299#3,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,6679520012,2,526771299#2,526771299#3,Princess Road,Princess Road,2,2,s
+Manchester,Princess Road,Barlow Moor Road,9210788613,0,145483363#0,145483363#1,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,9210788613,1,145483363#0,145483363#1,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,9210788613,2,145483363#0,145483363#1,Princess Road,Princess Road,2,2,s
+Manchester,Princess Road,Barlow Moor Road,9275097117,0,1073253525#0,1073253525#1,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,9275097117,1,1073253525#0,1073253525#1,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,9275097117,2,1073253525#0,1073253525#1,Princess Road,Princess Road,2,2,s
+Manchester,Princess Road,Barlow Moor Road,12526763986,0,4394359#1,4394359#2,Barlow Moor Road,Barlow Moor Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,12526763986,1,4394359#1,4394359#2,Barlow Moor Road,Barlow Moor Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,1588976164,0,1005276796#0,1005276796#1,Barlow Moor Road,Barlow Moor Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,1588976164,1,1005276796#0,1005276796#1,Barlow Moor Road,Barlow Moor Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,3104061766,0,305741552,4394358#0,Barlow Moor Road,Princess Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,3104061766,1,305741552,4394358#0,Barlow Moor Road,Princess Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,3104061772,0,526771300#0,526771300#1,Barlow Moor Road,Barlow Moor Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,3104061772,1,526771300#0,526771300#1,Barlow Moor Road,Barlow Moor Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,6466533942,0,1073257996#0,1073257996#1,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,6466533942,1,1073257996#0,1073257996#1,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,9210788604,0,1005276793#0,1005276793#1,Barlow Moor Road,Barlow Moor Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,9210788604,1,1005276793#0,1005276793#1,Barlow Moor Road,Barlow Moor Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,9210796657,0,4394360#0,4394360#1,Barlow Moor Road,Barlow Moor Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,9210796657,1,4394360#0,4394360#1,Barlow Moor Road,Barlow Moor Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,9210796679,0,4474061#2,4474061#3,Barlow Moor Road,Barlow Moor Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,9210796679,1,4474061#2,4474061#3,Barlow Moor Road,Barlow Moor Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,9210822255,0,1073257997#1,1073257997#2,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,9210822255,1,1073257997#1,1073257997#2,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,Barlow Moor Road,9210788612,0,4394362#1,4394362#2,Barlow Moor Road,Barlow Moor Road,0,0,s
+Manchester,Princess Road,Barlow Moor Road,9210796680,0,4824377#1,4824377#2,Barlow Moor Road,Barlow Moor Road,0,0,s
+Manchester,Princess Road,Nell Lane,6252257397,0,-4336384#5,-4336384#4,Nell Lane,Nell Lane,0,0,s
+Manchester,Princess Road,Nell Lane,6252257397,1,-4336384#5,1005280704#0,Nell Lane,Nell Lane,0,0,r
+Manchester,Princess Road,Nell Lane,6252257397,2,-4336384#5,4336384#5,Nell Lane,Nell Lane,0,0,T
+Manchester,Princess Road,Nell Lane,6252257397,3,4336384#4,1005280704#0,Nell Lane,Nell Lane,0,0,l
+Manchester,Princess Road,Nell Lane,6252257397,4,4336384#4,4336384#5,Nell Lane,Nell Lane,0,0,s
+Manchester,Princess Road,Nell Lane,6252257397,5,4336384#4,-4336384#4,Nell Lane,Nell Lane,0,0,T
+Manchester,Princess Road,Nell Lane,9275043190,0,145483372#0,145483372#1,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,Nell Lane,9275043190,1,145483372#0,145483372#1,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,Nell Lane,9275043190,2,145483372#0,145483372#1,Princess Road,Princess Road,2,2,s
+Manchester,Princess Road,Nell Lane,25445106,1,-152549227#3,-152549227#2,Nell Lane,Nell Lane,0,0,s
+Manchester,Princess Road,Nell Lane,25445106,0,152549227#2,152549227#3,Nell Lane,Nell Lane,0,0,s
+Manchester,Princess Road,Nell Lane,6252257399,0,701379158#9,701379158#10,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,Nell Lane,6252257399,1,701379158#9,701379158#10,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,The Boulevard,9275230128,0,701379158#7,701379158#8,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,The Boulevard,9275230128,1,701379158#7,701379158#8,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,The Boulevard,9275230129,0,949052573#2,949052573#3,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,The Boulevard,9275230129,1,949052573#2,949052573#3,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,The Boulevard,9275230130,0,701379158#4,701379158#5,Princess Road,Princess Road,0,0,s
+Manchester,Princess Road,The Boulevard,9275230130,1,701379158#4,701379158#5,Princess Road,Princess Road,1,1,s
+Manchester,Princess Road,The Boulevard,9275230125,0,32152132#0,32152132#1,The Boulevard,The Boulevard,0,0,s
+Manchester,Princess Road,The Boulevard,9275230126,0,4447727#0,4447727#1,The Boulevard,The Boulevard,0,0,s

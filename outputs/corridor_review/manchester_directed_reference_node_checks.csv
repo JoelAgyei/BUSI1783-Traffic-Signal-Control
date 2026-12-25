@@ -1,0 +1,5 @@
+from_junction,to_junction,from_node,to_node,evaluated,directed_path_found,path_node_count,path_edge_count,path_node_ids
+Princess Road / Barlow Moor Road,Princess Road / Nell Lane,3104061770,9275043190,True,True,16,15,3104061770;25444998;25444999;9275097117;31006418;25445000;13955614436;6466533935;25445001;25445089;25445090;25445091;25445092;25445099;25445100;9275043190
+Princess Road / Nell Lane,Princess Road / Barlow Moor Road,9275043190,3104061770,True,False,,,
+Princess Road / Nell Lane,Princess Road / The Boulevard,9275043190,9275230127,True,True,11,10,9275043190;9275043189;3164344474;25445101;9275043195;25445109;25445110;25445111;5810084073;25445112;9275230127
+Princess Road / The Boulevard,Princess Road / Nell Lane,9275230127,9275043190,True,False,,,

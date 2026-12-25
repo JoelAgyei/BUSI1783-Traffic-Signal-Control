@@ -1,0 +1,5 @@
+city,strategy,simulations,matched_pairs,demand_conditions,scheduled_vehicles,simulated_hours
+Birmingham,Fixed-time,90,90,9,183060,135.0
+Birmingham,Q-learning,90,90,9,183060,135.0
+Manchester,Fixed-time,90,90,9,398520,135.0
+Manchester,Q-learning,90,90,9,398520,135.0

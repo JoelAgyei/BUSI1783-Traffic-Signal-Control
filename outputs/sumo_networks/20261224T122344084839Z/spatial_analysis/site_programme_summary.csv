@@ -1,0 +1,7 @@
+city,side_road,controllers,programmes,minimum_phases,maximum_phases,minimum_green_patterns,maximum_green_patterns
+Birmingham,Pebble Mill Road,2,2,3,4,1,2
+Birmingham,Priory Road,4,4,3,4,1,2
+Birmingham,Wellington Road,1,1,3,3,1,1
+Manchester,Barlow Moor Road,15,15,3,3,1,1
+Manchester,Nell Lane,4,4,3,3,1,1
+Manchester,The Boulevard,5,5,3,3,1,1

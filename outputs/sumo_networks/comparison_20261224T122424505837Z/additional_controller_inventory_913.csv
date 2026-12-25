@@ -1,0 +1,38 @@
+city,main_road,controller_id,reference_id,incoming_roads,named_incoming_roads,main_road_edge_pairs,previously_selected
+Birmingham,Bristol Road,3901373410,Not shortlisted,Bristol Road,1,1,False
+Birmingham,Bristol Road,470620993,Not shortlisted,Bristol Road,1,1,False
+Birmingham,Bristol Road,520328158,Not shortlisted,Bristol Road,1,1,False
+Birmingham,Bristol Road,520328167,Not shortlisted,Bristol Road,1,1,False
+Birmingham,Bristol Road,8286963678,Not shortlisted,Bristol Road,1,1,False
+Birmingham,Bristol Road,cluster_1654431876_2400588030_6531625547_8286963692,Not shortlisted,Bristol Road,1,2,False
+Birmingham,Bristol Road,cluster_1654453894_2400608032_6262521700,Not shortlisted,Bristol Road,1,2,False
+Birmingham,Bristol Road,cluster_2396677854_4475332417,Not shortlisted,Bristol Road,1,1,False
+Birmingham,Bristol Road,joinedS_1353715398_6236410227_cluster_12851914441_1353715401_1353715402_2396677850_#4more,Not shortlisted,Bristol Road,1,2,False
+Birmingham,Bristol Road,joinedS_2030350098_2030365454_2400564577_2400564583_#13more,Not shortlisted,Bristol Road; Bristol Street,2,1,False
+Birmingham,Bristol Road,joinedS_2714183903_6531623400_cluster_1455941067_1455941071_1654512298_1654512305_#14more,TLS_02,Bristol Road; Priory Road,2,2,True
+Birmingham,Bristol Road,joinedS_6531551565_cluster_1654521304_221532_2632458307_6135353165_#2more_cluster_4289037111_4289037112_6258895614_6531551564_cluster_4289037115_4289037116,TLS_01,Bristol Road,1,4,True
+Birmingham,Bristol Road,joinedS_6531623402_6531623403,Not shortlisted,Bristol Road,1,2,False
+Birmingham,Bristol Road,joinedS_6531709013_6531709019_cluster_10036558362_6531709016,TLS_03,Bristol Road,1,2,True
+Manchester,Princess Road,10708219224,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,3104061773,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,5456595606,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,6679520009,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,6679520012,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,7529642103,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,9210788613,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,9210822255,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,9275043190,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,9275251567,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,9275251568,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,cluster_25445008_6466533942,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,cluster_25445136_9288520529,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,cluster_25445137_6983157713_9288520530,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,cluster_6412435524_9288520528,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,cluster_6412435527_9288520527,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,joinedS_10708219225_5456595609,Not shortlisted,Princess Road,1,1,False
+Manchester,Princess Road,joinedS_1588976164_31006419_cluster_25444998_25444999_31006418_3104061770_#6more,TLS_04,Barlow Moor Road; Princess Road,2,1,True
+Manchester,Princess Road,joinedS_1674506583_1674506589_1674506592_cluster_1674506581_25445296_25445297_25445300_#9more,Not shortlisted,Princess Road; Wilbraham Road,2,3,False
+Manchester,Princess Road,joinedS_6252257397_6252257399_cluster_13606480127_25445106,TLS_07,Nell Lane; Princess Road,2,1,True
+Manchester,Princess Road,joinedS_9275230136_cluster_13161327409_13161327410_25445240_25445242_#11more_cluster_6412435542_9275230134_cluster_6412435550_9275230141_9275230142,Not shortlisted,Mauldeth Road West; Princess Road,2,4,False
+Manchester,Princess Road,joinedS_cluster_25444995_3104061765_cluster_3104061766_9210796656,TLS_06,Barlow Moor Road; Princess Road,2,4,True
+Manchester,Princess Road,joinedS_cluster_25445113_25445114_27312568_360988903_#6more_cluster_25445129_9275230125_9275230126,TLS_08,Princess Road; The Boulevard,2,2,True

@@ -1,0 +1,73 @@
+candidate_id,city,side_road,method,state_id,observations,frequency_pct
+AI_01,Birmingham,Priory Road,Cycle-end,0,55,91.66666666666667
+AI_01,Birmingham,Priory Road,Cycle-end,1,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-end,2,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-end,3,5,8.333333333333334
+AI_01,Birmingham,Priory Road,Cycle-end,4,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-end,5,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-end,6,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-end,7,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-end,8,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-average,0,60,100.0
+AI_01,Birmingham,Priory Road,Cycle-average,1,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-average,2,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-average,3,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-average,4,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-average,5,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-average,6,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-average,7,0,0.0
+AI_01,Birmingham,Priory Road,Cycle-average,8,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,0,60,100.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,1,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,2,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,3,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,4,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,5,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,6,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,7,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-end,8,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-average,0,1,1.6666666666666667
+AI_02,Manchester,Barlow Moor Road,Cycle-average,1,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-average,2,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-average,3,47,78.33333333333333
+AI_02,Manchester,Barlow Moor Road,Cycle-average,4,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-average,5,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-average,6,12,20.0
+AI_02,Manchester,Barlow Moor Road,Cycle-average,7,0,0.0
+AI_02,Manchester,Barlow Moor Road,Cycle-average,8,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-end,0,1,1.6666666666666667
+AI_03,Manchester,Nell Lane,Cycle-end,1,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-end,2,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-end,3,1,1.6666666666666667
+AI_03,Manchester,Nell Lane,Cycle-end,4,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-end,5,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-end,6,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-end,7,58,96.66666666666667
+AI_03,Manchester,Nell Lane,Cycle-end,8,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-average,0,2,3.3333333333333335
+AI_03,Manchester,Nell Lane,Cycle-average,1,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-average,2,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-average,3,1,1.6666666666666667
+AI_03,Manchester,Nell Lane,Cycle-average,4,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-average,5,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-average,6,0,0.0
+AI_03,Manchester,Nell Lane,Cycle-average,7,57,95.0
+AI_03,Manchester,Nell Lane,Cycle-average,8,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-end,0,1,1.6666666666666667
+AI_04,Manchester,The Boulevard,Cycle-end,1,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-end,2,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-end,3,1,1.6666666666666667
+AI_04,Manchester,The Boulevard,Cycle-end,4,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-end,5,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-end,6,58,96.66666666666667
+AI_04,Manchester,The Boulevard,Cycle-end,7,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-end,8,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-average,0,2,3.3333333333333335
+AI_04,Manchester,The Boulevard,Cycle-average,1,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-average,2,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-average,3,58,96.66666666666667
+AI_04,Manchester,The Boulevard,Cycle-average,4,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-average,5,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-average,6,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-average,7,0,0.0
+AI_04,Manchester,The Boulevard,Cycle-average,8,0,0.0

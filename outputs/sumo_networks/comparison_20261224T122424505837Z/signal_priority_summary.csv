@@ -1,0 +1,10 @@
+reference_id,Mixed green priority,Priority green only,Yielding green only,Total
+TLS_01,0,10,1,11
+TLS_02,2,11,9,22
+TLS_03,0,4,0,4
+TLS_04,0,16,0,16
+TLS_05,2,10,1,13
+TLS_06,0,9,0,9
+TLS_07,0,10,0,10
+TLS_08,2,12,4,18
+Total,6,82,15,103

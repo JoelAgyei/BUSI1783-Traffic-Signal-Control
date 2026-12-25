@@ -1,0 +1,7 @@
+city,scenario,two_wheeled_motor_vehicles,cars_and_taxis,buses_and_coaches,lgvs,all_hgvs,total_vehicles
+Birmingham,Low,7,1310,17,242,79,1655
+Birmingham,Moderate,17,1487,21,218,72,1815
+Birmingham,High,32,1789,21,216,34,2092
+Manchester,Low,9,3007,47,524,69,3656
+Manchester,Moderate,13,3610,35,422,47,4127
+Manchester,High,18,4386,38,464,55,4961

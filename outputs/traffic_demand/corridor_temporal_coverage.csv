@@ -1,0 +1,3 @@
+city,road,count_points,observation_rows,point_survey_days,available_years,shared_years,minimum_offset_m,maximum_offset_m
+Birmingham,A38,2,48,2,2022,2022,6.2,7.5
+Manchester,A5103,2,144,6,"2021, 2022, 2023, 2024","2021, 2023",5.2,6.3

@@ -1,0 +1,13 @@
+candidate_id,city,side_road,action_id,action,main_phase,side_phase,main_duration_s,side_duration_s,cycle_s,cycle_verified,minimum_verified,protected_phases_verified
+AI_01,Birmingham,Priory Road,0,Maintain baseline,0,5,36.0,36.0,90.0,True,True,True
+AI_01,Birmingham,Priory Road,1,Prioritise main road,0,5,39.0,33.0,90.0,True,True,True
+AI_01,Birmingham,Priory Road,2,Prioritise side road,0,5,33.0,39.0,90.0,True,True,True
+AI_02,Manchester,Barlow Moor Road,0,Maintain baseline,8,6,15.0,15.0,90.0,True,True,True
+AI_02,Manchester,Barlow Moor Road,1,Prioritise main road,8,6,18.0,12.0,90.0,True,True,True
+AI_02,Manchester,Barlow Moor Road,2,Prioritise side road,8,6,12.0,18.0,90.0,True,True,True
+AI_03,Manchester,Nell Lane,0,Maintain baseline,4,2,15.0,15.0,90.0,True,True,True
+AI_03,Manchester,Nell Lane,1,Prioritise main road,4,2,18.0,12.0,90.0,True,True,True
+AI_03,Manchester,Nell Lane,2,Prioritise side road,4,2,12.0,18.0,90.0,True,True,True
+AI_04,Manchester,The Boulevard,0,Maintain baseline,3,5,27.0,27.0,90.0,True,True,True
+AI_04,Manchester,The Boulevard,1,Prioritise main road,3,5,30.0,24.0,90.0,True,True,True
+AI_04,Manchester,The Boulevard,2,Prioritise side road,3,5,24.0,30.0,90.0,True,True,True

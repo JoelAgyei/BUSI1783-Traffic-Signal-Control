@@ -1,0 +1,73 @@
+city,scenario_id,main_demand,side_demand,route_id,scheduled,inserted,arrived,running,pending,completion_pct,mean_completed_travel_time_s,mean_completed_waiting_time_s,mean_completed_time_loss_s,route_name
+Birmingham,birmingham_Low_None,Low,None,N,863,521,420,101,342,48.66743916570104,1071.1666666666667,743.6023809523809,909.2010476190476,Bristol Road Northbound
+Birmingham,birmingham_Low_None,Low,None,S,792,678,551,127,114,69.57070707070707,759.8221415607985,507.15607985480943,597.5106896551724,Bristol Road Southbound
+Birmingham,birmingham_Low_Lower,Low,Lower,N,863,513,412,101,350,47.740440324449594,1087.9733009708739,759.2694174757281,925.3214805825243,Bristol Road Northbound
+Birmingham,birmingham_Low_Lower,Low,Lower,S,792,675,554,121,117,69.94949494949495,748.3610108303249,497.7364620938628,586.8214801444043,Bristol Road Southbound
+Birmingham,birmingham_Low_Lower,Low,Lower,side1,60,60,60,0,0,100.0,53.18333333333333,0.5166666666666667,8.0155,Pebble Mill Road
+Birmingham,birmingham_Low_Lower,Low,Lower,side2,60,60,60,0,0,100.0,191.85,39.78333333333333,68.46666666666667,Priory Road
+Birmingham,birmingham_Low_Lower,Low,Lower,side3,60,60,60,0,0,100.0,37.2,0.43333333333333335,7.909833333333333,Wellington Road
+Birmingham,birmingham_Low_Higher,Low,Higher,N,863,515,411,104,348,47.62456546929316,1092.7372262773722,761.8856447688564,930.065596107056,Bristol Road Northbound
+Birmingham,birmingham_Low_Higher,Low,Higher,S,792,674,556,118,118,70.2020202020202,730.8093525179856,481.6546762589928,569.0885611510791,Bristol Road Southbound
+Birmingham,birmingham_Low_Higher,Low,Higher,side1,120,120,120,0,0,100.0,52.68333333333333,0.6583333333333333,8.25525,Pebble Mill Road
+Birmingham,birmingham_Low_Higher,Low,Higher,side2,120,120,120,0,0,100.0,206.10833333333332,53.025,84.15041666666667,Priory Road
+Birmingham,birmingham_Low_Higher,Low,Higher,side3,120,120,120,0,0,100.0,38.583333333333336,0.8,8.689416666666666,Wellington Road
+Birmingham,birmingham_Moderate_None,Moderate,None,N,890,516,411,105,374,46.17977528089888,1098.69099756691,765.9367396593674,936.3519221411193,Bristol Road Northbound
+Birmingham,birmingham_Moderate_None,Moderate,None,S,925,681,553,128,244,59.78378378378378,777.117540687161,523.6636528028934,615.0721699819168,Bristol Road Southbound
+Birmingham,birmingham_Moderate_Lower,Moderate,Lower,N,890,514,409,105,376,45.95505617977528,1097.4083129584353,764.6870415647921,934.8685330073349,Bristol Road Northbound
+Birmingham,birmingham_Moderate_Lower,Moderate,Lower,S,925,684,547,137,241,59.13513513513513,776.4881170018282,522.6946983546618,614.8736014625229,Bristol Road Southbound
+Birmingham,birmingham_Moderate_Lower,Moderate,Lower,side1,60,60,60,0,0,100.0,53.45,0.55,7.999833333333333,Pebble Mill Road
+Birmingham,birmingham_Moderate_Lower,Moderate,Lower,side2,60,60,60,0,0,100.0,197.28333333333333,45.88333333333333,74.6455,Priory Road
+Birmingham,birmingham_Moderate_Lower,Moderate,Lower,side3,60,60,60,0,0,100.0,37.766666666666666,0.5,7.888000000000001,Wellington Road
+Birmingham,birmingham_Moderate_Higher,Moderate,Higher,N,890,520,413,107,370,46.40449438202247,1105.7675544794188,772.9975786924939,944.0328571428572,Bristol Road Northbound
+Birmingham,birmingham_Moderate_Higher,Moderate,Higher,S,925,678,557,121,247,60.21621621621621,805.6104129263914,548.4488330341113,643.6714542190305,Bristol Road Southbound
+Birmingham,birmingham_Moderate_Higher,Moderate,Higher,side1,120,120,120,0,0,100.0,53.4,0.475,8.103166666666667,Pebble Mill Road
+Birmingham,birmingham_Moderate_Higher,Moderate,Higher,side2,120,120,120,0,0,100.0,215.16666666666666,60.458333333333336,91.77358333333332,Priory Road
+Birmingham,birmingham_Moderate_Higher,Moderate,Higher,side3,120,120,120,0,0,100.0,38.625,1.0916666666666666,8.655,Wellington Road
+Birmingham,birmingham_High_None,High,None,N,957,517,413,104,440,43.155694879832815,1093.9661016949153,762.1452784503632,931.1118886198547,Bristol Road Northbound
+Birmingham,birmingham_High_None,High,None,S,1135,704,578,126,431,50.92511013215859,740.3910034602076,491.05190311418687,578.5994117647058,Bristol Road Southbound
+Birmingham,birmingham_High_Lower,High,Lower,N,957,523,416,107,434,43.46917450365726,1086.1538461538462,755.9350961538462,923.4896394230768,Bristol Road Northbound
+Birmingham,birmingham_High_Lower,High,Lower,S,1135,699,570,129,436,50.22026431718062,762.7666666666667,510.8385964912281,600.754456140351,Bristol Road Southbound
+Birmingham,birmingham_High_Lower,High,Lower,side1,60,60,60,0,0,100.0,52.8,0.3,7.977666666666667,Pebble Mill Road
+Birmingham,birmingham_High_Lower,High,Lower,side2,60,60,60,0,0,100.0,191.33333333333334,42.016666666666666,70.54283333333333,Priory Road
+Birmingham,birmingham_High_Lower,High,Lower,side3,60,60,60,0,0,100.0,36.666666666666664,0.26666666666666666,7.623333333333333,Wellington Road
+Birmingham,birmingham_High_Higher,High,Higher,N,957,522,419,103,435,43.78265412748171,1089.18138424821,757.3293556085919,926.2132696897374,Bristol Road Northbound
+Birmingham,birmingham_High_Higher,High,Higher,S,1135,702,574,128,433,50.5726872246696,743.7386759581882,494.7317073170732,582.1721602787455,Bristol Road Southbound
+Birmingham,birmingham_High_Higher,High,Higher,side1,120,120,120,0,0,100.0,53.3,0.5,8.027333333333333,Pebble Mill Road
+Birmingham,birmingham_High_Higher,High,Higher,side2,120,120,120,0,0,100.0,215.84166666666667,60.94166666666667,93.01616666666665,Priory Road
+Birmingham,birmingham_High_Higher,High,Higher,side3,120,120,120,0,0,100.0,37.94166666666667,0.8333333333333334,8.390749999999999,Wellington Road
+Manchester,manchester_Low_None,Low,None,N,2215,1387,1165,222,828,52.595936794582386,915.8789699570815,580.5201716738197,740.2669613733906,Princess Road Northbound
+Manchester,manchester_Low_None,Low,None,S,1441,1029,767,262,412,53.22692574600971,1467.4276401564537,1053.6558018252933,1292.8004172099086,Princess Road Southbound
+Manchester,manchester_Low_Lower,Low,Lower,N,2215,1390,1167,223,825,52.686230248307,911.4695801199657,574.6101113967438,736.8786289631533,Princess Road Northbound
+Manchester,manchester_Low_Lower,Low,Lower,S,1441,972,709,263,469,49.20194309507286,1569.1537376586741,1143.0267983074752,1393.4886600846262,Princess Road Southbound
+Manchester,manchester_Low_Lower,Low,Lower,side1,60,60,60,0,0,100.0,228.98333333333332,51.483333333333334,73.9235,Barlow Moor Road
+Manchester,manchester_Low_Lower,Low,Lower,side2,60,29,3,26,31,5.0,1015.3333333333334,879.0,900.0566666666667,Nell Lane
+Manchester,manchester_Low_Lower,Low,Lower,side3,60,60,60,0,0,100.0,427.35,229.83333333333334,290.9398333333333,The Boulevard
+Manchester,manchester_Low_Higher,Low,Higher,N,2215,1384,1159,225,831,52.32505643340858,918.3166522864539,579.4219154443485,742.0090250215703,Princess Road Northbound
+Manchester,manchester_Low_Higher,Low,Higher,S,1441,923,660,263,518,45.80152671755725,1655.889393939394,1225.5666666666666,1482.2283636363638,Princess Road Southbound
+Manchester,manchester_Low_Higher,Low,Higher,side1,120,120,120,0,0,100.0,228.6,52.125,74.5305,Barlow Moor Road
+Manchester,manchester_Low_Higher,Low,Higher,side2,120,30,4,26,90,3.3333333333333335,1454.75,1317.25,1346.0225,Nell Lane
+Manchester,manchester_Low_Higher,Low,Higher,side3,120,120,120,0,0,100.0,429.31666666666666,232.91666666666666,295.9090833333333,The Boulevard
+Manchester,manchester_Moderate_None,Moderate,None,N,2465,1402,1179,223,1063,47.82961460446247,912.6556403731976,576.8388464800679,736.852994062765,Princess Road Northbound
+Manchester,manchester_Moderate_None,Moderate,None,S,1662,1056,789,267,606,47.47292418772563,1452.1470215462612,1043.1939163498098,1277.579885931559,Princess Road Southbound
+Manchester,manchester_Moderate_Lower,Moderate,Lower,N,2465,1397,1173,224,1068,47.58620689655172,915.9735720375106,578.0801364023871,740.2623188405797,Princess Road Northbound
+Manchester,manchester_Moderate_Lower,Moderate,Lower,S,1662,1003,733,270,659,44.103489771359804,1545.8240109140518,1126.1718963165074,1371.423533424284,Princess Road Southbound
+Manchester,manchester_Moderate_Lower,Moderate,Lower,side1,60,60,60,0,0,100.0,230.85,51.083333333333336,74.9215,Barlow Moor Road
+Manchester,manchester_Moderate_Lower,Moderate,Lower,side2,60,31,5,26,29,8.333333333333332,1348.4,1216.6,1247.0819999999999,Nell Lane
+Manchester,manchester_Moderate_Lower,Moderate,Lower,side3,60,60,60,0,0,100.0,427.4,229.88333333333333,290.27933333333334,The Boulevard
+Manchester,manchester_Moderate_Higher,Moderate,Higher,N,2465,1396,1166,230,1069,47.302231237322516,918.1080617495712,580.2255574614065,742.726295025729,Princess Road Northbound
+Manchester,manchester_Moderate_Higher,Moderate,Higher,S,1662,948,677,271,714,40.734055354993984,1654.6336779911373,1224.2599704579025,1479.9368094534714,Princess Road Southbound
+Manchester,manchester_Moderate_Higher,Moderate,Higher,side1,120,120,120,0,0,100.0,236.45833333333334,55.6,79.50966666666666,Barlow Moor Road
+Manchester,manchester_Moderate_Higher,Moderate,Higher,side2,120,32,5,27,88,4.166666666666666,1720.8,1568.4,1598.3799999999999,Nell Lane
+Manchester,manchester_Moderate_Higher,Moderate,Higher,side3,120,120,120,0,0,100.0,426.075,229.50833333333333,291.99399999999997,The Boulevard
+Manchester,manchester_High_None,High,None,N,2915,1387,1168,219,1528,40.06861063464837,924.013698630137,585.9845890410959,748.6957962328768,Princess Road Northbound
+Manchester,manchester_High_None,High,None,S,2046,1067,798,269,979,39.002932551319645,1473.7368421052631,1060.5075187969924,1298.2129448621554,Princess Road Southbound
+Manchester,manchester_High_Lower,High,Lower,N,2915,1393,1165,228,1522,39.96569468267582,922.474678111588,582.7072961373391,746.3818798283261,Princess Road Northbound
+Manchester,manchester_High_Lower,High,Lower,S,2046,1014,745,269,1032,36.41251221896383,1570.4120805369128,1146.3704697986577,1396.015288590604,Princess Road Southbound
+Manchester,manchester_High_Lower,High,Lower,side1,60,60,60,0,0,100.0,232.96666666666667,55.21666666666667,78.24016666666668,Barlow Moor Road
+Manchester,manchester_High_Lower,High,Lower,side2,60,31,4,27,29,6.666666666666667,533.5,401.25,431.00750000000005,Nell Lane
+Manchester,manchester_High_Lower,High,Lower,side3,60,60,60,0,0,100.0,418.81666666666666,222.03333333333333,282.0271666666667,The Boulevard
+Manchester,manchester_High_Higher,High,Higher,N,2915,1391,1166,225,1524,40.0,923.0849056603773,582.5728987993139,746.6637392795883,Princess Road Northbound
+Manchester,manchester_High_Higher,High,Higher,S,2046,957,688,269,1089,33.62658846529814,1683.1061046511627,1251.5988372093022,1508.7037790697673,Princess Road Southbound
+Manchester,manchester_High_Higher,High,Higher,side1,120,120,120,0,0,100.0,231.48333333333332,53.90833333333333,77.52158333333334,Barlow Moor Road
+Manchester,manchester_High_Higher,High,Higher,side2,120,32,6,26,88,5.0,1766.0,1620.5,1657.9016666666666,Nell Lane
+Manchester,manchester_High_Higher,High,Higher,side3,120,120,120,0,0,100.0,428.59166666666664,233.06666666666666,296.40625,The Boulevard

@@ -1,0 +1,12 @@
+candidate_id,episode,state,preferred_action,actions_visited,total_visits,all_actions_visited,q_margin,previous_action,previous_complete,new_visits,comparable,policy_changed,block,preferred_action_name,road
+AI_01,45,0,1,3,2655,True,3.673273321842906,1.0,True,59.0,True,False,5,Prioritise main road,Priory Road
+AI_02,45,0,0,3,45,True,3.2484213655657044,2.0,True,1.0,True,True,5,Maintain baseline,Barlow Moor Road
+AI_02,45,3,1,3,2117,True,17.076697328779346,0.0,True,50.0,True,True,5,Prioritise main road,Barlow Moor Road
+AI_02,45,6,2,3,493,True,0.19310130231011158,1.0,True,8.0,True,True,5,Prioritise side road,Barlow Moor Road
+AI_03,45,0,0,3,90,True,7.098039158990339,0.0,True,2.0,True,False,5,Maintain baseline,Nell Lane
+AI_03,45,3,1,3,30,True,3.5362988732787812,1.0,True,0.0,False,False,5,Prioritise main road,Nell Lane
+AI_03,45,4,2,3,15,True,14.22663796106994,0.0,True,1.0,True,True,5,Prioritise side road,Nell Lane
+AI_03,45,6,1,3,840,True,20.81619222023852,1.0,True,0.0,False,False,5,Prioritise main road,Nell Lane
+AI_03,45,7,2,3,1680,True,24.09420354586075,1.0,True,56.0,True,True,5,Prioritise side road,Nell Lane
+AI_04,45,0,2,3,90,True,3.28202735480005,2.0,True,2.0,True,False,5,Prioritise side road,The Boulevard
+AI_04,45,3,0,3,2565,True,17.83742024515567,2.0,True,57.0,True,True,5,Maintain baseline,The Boulevard

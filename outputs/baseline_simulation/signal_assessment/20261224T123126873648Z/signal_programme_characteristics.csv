@@ -1,0 +1,3 @@
+city,distinct_controllers,minimum_cycle_s,maximum_cycle_s,minimum_green_s,maximum_green_s,minimum_green_pct,maximum_green_pct
+Birmingham,8,90.0,90.0,12.0,86.0,13.333333333333334,95.55555555555556
+Manchester,16,90.0,90.0,15.0,82.0,16.666666666666668,91.11111111111111

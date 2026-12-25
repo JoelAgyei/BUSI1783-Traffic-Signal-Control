@@ -1,0 +1,17 @@
+city,count_point_id,count_date,direction_of_travel,observations,distinct_hours,first_hour,last_hour,complete_12_hours
+Birmingham,26395,2022-05-06,N,12,12,7,18,True
+Birmingham,26395,2022-05-06,S,12,12,7,18,True
+Birmingham,6392,2022-07-01,N,12,12,7,18,True
+Birmingham,6392,2022-07-01,S,12,12,7,18,True
+Manchester,17675,2021-07-16,N,12,12,7,18,True
+Manchester,17675,2021-07-16,S,12,12,7,18,True
+Manchester,17675,2023-09-13,N,12,12,7,18,True
+Manchester,17675,2023-09-13,S,12,12,7,18,True
+Manchester,37809,2021-06-29,N,12,12,7,18,True
+Manchester,37809,2021-06-29,S,12,12,7,18,True
+Manchester,37809,2022-03-25,N,12,12,7,18,True
+Manchester,37809,2022-03-25,S,12,12,7,18,True
+Manchester,37809,2023-04-20,N,12,12,7,18,True
+Manchester,37809,2023-04-20,S,12,12,7,18,True
+Manchester,37809,2024-10-18,N,12,12,7,18,True
+Manchester,37809,2024-10-18,S,12,12,7,18,True

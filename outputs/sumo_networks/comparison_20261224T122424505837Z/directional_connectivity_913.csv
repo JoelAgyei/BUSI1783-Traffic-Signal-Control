@@ -1,0 +1,17 @@
+city,main_road,direction,threshold_m,assessment,site_sequence,connected,edge_count,controller_sequence
+Birmingham,Bristol Road,Forward,50,Intersection areas,Pebble Mill Road → Priory Road → Wellington Road,True,29.0,TLS_01 → TLS_02 → TLS_03
+Birmingham,Bristol Road,Forward,50,Shortlisted controllers,Pebble Mill Road → Priory Road → Wellington Road,True,29.0,TLS_01 → TLS_02 → TLS_03
+Birmingham,Bristol Road,Reverse,50,Intersection areas,Wellington Road → Priory Road → Pebble Mill Road,True,27.0,TLS_03 → TLS_02 → TLS_01
+Birmingham,Bristol Road,Reverse,50,Shortlisted controllers,Wellington Road → Priory Road → Pebble Mill Road,True,27.0,TLS_03 → TLS_02 → TLS_01
+Birmingham,Bristol Road,Forward,100,Intersection areas,Pebble Mill Road → Priory Road → Wellington Road,True,29.0,TLS_01 → 520328167 → TLS_03
+Birmingham,Bristol Road,Forward,100,Shortlisted controllers,Pebble Mill Road → Priory Road → Wellington Road,True,29.0,TLS_01 → TLS_02 → TLS_03
+Birmingham,Bristol Road,Reverse,100,Intersection areas,Wellington Road → Priory Road → Pebble Mill Road,True,27.0,TLS_03 → TLS_02 → TLS_01
+Birmingham,Bristol Road,Reverse,100,Shortlisted controllers,Wellington Road → Priory Road → Pebble Mill Road,True,27.0,TLS_03 → TLS_02 → TLS_01
+Manchester,Princess Road,Forward,50,Intersection areas,Barlow Moor Road → Nell Lane → The Boulevard,True,7.0,TLS_04 → 9275043190 → TLS_08
+Manchester,Princess Road,Forward,50,Shortlisted controllers,Barlow Moor Road → Nell Lane → The Boulevard,False,,
+Manchester,Princess Road,Reverse,50,Intersection areas,The Boulevard → Nell Lane → Barlow Moor Road,True,10.0,TLS_08 → TLS_07 → 3104061773
+Manchester,Princess Road,Reverse,50,Shortlisted controllers,The Boulevard → Nell Lane → Barlow Moor Road,False,,
+Manchester,Princess Road,Forward,100,Intersection areas,Barlow Moor Road → Nell Lane → The Boulevard,True,7.0,TLS_04 → 9275043190 → TLS_08
+Manchester,Princess Road,Forward,100,Shortlisted controllers,Barlow Moor Road → Nell Lane → The Boulevard,False,,
+Manchester,Princess Road,Reverse,100,Intersection areas,The Boulevard → Nell Lane → Barlow Moor Road,True,7.0,TLS_08 → TLS_07 → cluster_25445008_6466533942
+Manchester,Princess Road,Reverse,100,Shortlisted controllers,The Boulevard → Nell Lane → Barlow Moor Road,False,,

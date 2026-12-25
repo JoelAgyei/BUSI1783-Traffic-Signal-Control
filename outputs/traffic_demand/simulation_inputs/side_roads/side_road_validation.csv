@@ -1,0 +1,7 @@
+city,side_road,route_id,arrived,travel_time_s,route_length_m,waiting_time_s,warning_lines
+Birmingham,Pebble Mill Road,side1,True,54.0,581.74,0.0,0
+Birmingham,Priory Road,side2,True,197.0,1605.08,59.0,0
+Birmingham,Wellington Road,side3,True,33.0,324.37,0.0,0
+Manchester,Barlow Moor Road,side1,True,247.0,2025.5,65.0,0
+Manchester,Nell Lane,side2,True,149.0,1468.75,31.0,0
+Manchester,The Boulevard,side3,True,232.0,1628.12,86.0,0

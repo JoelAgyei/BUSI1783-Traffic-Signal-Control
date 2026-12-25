@@ -1,0 +1,9 @@
+city,threshold_m,assessment,directions_examined,connected_directions,bidirectional
+Birmingham,50,Intersection areas,2,2,True
+Birmingham,50,Shortlisted controllers,2,2,True
+Birmingham,100,Intersection areas,2,2,True
+Birmingham,100,Shortlisted controllers,2,2,True
+Manchester,50,Intersection areas,2,2,True
+Manchester,50,Shortlisted controllers,2,0,False
+Manchester,100,Intersection areas,2,2,True
+Manchester,100,Shortlisted controllers,2,0,False

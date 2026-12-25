@@ -1,0 +1,6 @@
+hypothesis,city,route_id,route_name,route_type,matched_pairs,demand_conditions,fixed_time_mean_pp,q_learning_mean_pp,mean_difference_pp,paired_standard_deviation,standard_error,degrees_freedom,test_statistic,p_value,bootstrap_ci_lower,bootstrap_ci_upper,cohens_dz,improved,unchanged,deteriorated,improved_pct,deteriorated_pct,constant_distribution,test_available,effect_direction,p_holm,family_test_count,significant_holm,hypothesis_decision,statistical_interpretation
+H06,Birmingham,side1,Pebble Mill Road,Side road,60,6,100,100,0,0,,,,,,,,0,60,0,0,0,True,False,No change,,5,,Not tested — insufficient variation,Identical observed completion outcomes
+H06,Birmingham,side2,Priory Road,Side road,60,6,100,100,0,0,,,,,,,,0,60,0,0,0,True,False,No change,,5,,Not tested — insufficient variation,Identical observed completion outcomes
+H06,Birmingham,side3,Wellington Road,Side road,60,6,100,100,0,0,,,,,,,,0,60,0,0,0,True,False,No change,,5,,Not tested — insufficient variation,Identical observed completion outcomes
+H06,Manchester,side1,Barlow Moor Road,Side road,60,6,100,100,0,0,,,,,,,,0,60,0,0,0,True,False,No change,,5,,Not tested — insufficient variation,Identical observed completion outcomes
+H06,Manchester,side3,The Boulevard,Side road,60,6,100,100,0,0,,,,,,,,0,60,0,0,0,True,False,No change,,5,,Not tested — insufficient variation,Identical observed completion outcomes

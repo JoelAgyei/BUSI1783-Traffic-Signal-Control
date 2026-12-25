@@ -1,0 +1,9 @@
+city,road,point,observed_years,survey_dates,offset_m,way_id,street
+Birmingham,A4540,17998,"2021, 2023, 2025",3,2.3,202263900,Belgrave Middleway
+Birmingham,A4540,57194,"2020, 2022, 2024",3,22.1,4704818,Belgrave Middleway
+Birmingham,A4029,89247,"2020, 2021",2,2.0,37902117,Pebble Mill Road
+Birmingham,A38,26395,2022,1,6.2,448158587,Bristol Road
+Birmingham,A441,47176,2022,1,2.1,488194164,Pershore Road
+Birmingham,A38,6392,2022,1,7.5,76237620,Bristol Road
+Manchester,A5103,37809,"2021, 2022, 2023, 2024",4,6.3,145483363,Princess Road
+Manchester,A5103,17675,"2021, 2023",2,5.2,4243889,Princess Road

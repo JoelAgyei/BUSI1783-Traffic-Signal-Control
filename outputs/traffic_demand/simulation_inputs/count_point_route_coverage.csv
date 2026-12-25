@@ -1,0 +1,5 @@
+city,count_point_id,directions_examined,matched_directions,matched_route_edges
+Birmingham,26395,2,2,4
+Birmingham,6392,2,1,4
+Manchester,17675,2,1,6
+Manchester,37809,2,1,11

@@ -1,0 +1,134 @@
+city,controller_id,junction_id,street_names,x,y,junction_type,has_program,controlled_connections,preliminary_candidate,mapped
+Birmingham,2632458328,2632458328,Priory Road,1122.4,1230.42,traffic_light,True,11,True,True
+Birmingham,1654431876,1654431876,Bristol Road,1551.7,2020.27,traffic_light,True,8,True,True
+Birmingham,1654453894,1654453894,Bristol Road,1309.01,1591.93,traffic_light,True,8,True,True
+Birmingham,4289037112,4289037112,Bristol Road,889.9,902.3,traffic_light,True,6,True,True
+Birmingham,4289037115,4289037115,Bristol Road,870.25,910.26,traffic_light,True,6,True,True
+Birmingham,6531623402,6531623402,Bristol Road,992.65,1045.05,traffic_light,True,6,True,True
+Birmingham,901541010,901541010,Priory Road,1129.56,1240.3,traffic_light,True,5,True,True
+Birmingham,4235496161,4235496161,Bristol Road,1740.8,2496.23,traffic_light,True,4,True,True
+Birmingham,1654512305,1654512305,Priory Road,1129.1,1230.54,traffic_light,True,3,True,True
+Birmingham,205168,205168,Belgrave Middleway,2015.09,2394.34,traffic_light,True,3,True,True
+Birmingham,269957921,269957921,Belgrave Middleway,2601.07,2110.15,traffic_light,True,3,True,True
+Birmingham,269957922,269957922,Belgrave Middleway,2590.25,2139.59,traffic_light,True,3,True,True
+Birmingham,3220349377,3220349377,Priory Road,1303.91,1207.6,traffic_light,True,3,True,True
+Birmingham,3909968540,3909968540,Belgrave Middleway,2376.35,2221.8,traffic_light,True,3,True,True
+Birmingham,3909968541,3909968541,Belgrave Middleway,2379.67,2237.9,traffic_light,True,3,True,True
+Birmingham,3909968543,3909968543,Belgrave Middleway,2356.84,2249.35,traffic_light,True,3,True,True
+Birmingham,3909968544,3909968544,Belgrave Middleway,2379.29,2220.28,traffic_light,True,3,True,True
+Birmingham,870928537,870928537,Belgrave Middleway,2686.22,2099.97,traffic_light,True,3,True,True
+Birmingham,9642778806,9642778806,Priory Road,1308.92,1206.06,traffic_light,True,3,True,True
+Birmingham,12851914441,12851914441,Bristol Road,586.87,678.11,traffic_light,True,2,True,True
+Birmingham,1455941071,1455941071,Bristol Road,1113.67,1252.4,traffic_light,True,2,True,True
+Birmingham,1654512298,1654512298,Bristol Road,1097.27,1224.99,traffic_light,True,2,True,True
+Birmingham,1654512324,1654512324,Bristol Road,1129.02,1260.53,traffic_light,True,2,True,True
+Birmingham,205170,205170,Belgrave Middleway,2030.52,2423.9,traffic_light,True,2,True,True
+Birmingham,2396677850,2396677850,Bristol Road,590.26,680.83,traffic_light,True,2,True,True
+Birmingham,2396677854,2396677854,Bristol Road,620.5,681.03,traffic_light,True,2,True,True
+Birmingham,2714183903,2714183903,Priory Road,1099.12,1237.41,traffic_light,True,2,True,True
+Birmingham,2714183910,2714183910,Priory Road,1097.62,1248.45,traffic_light,True,2,True,True
+Birmingham,3901373410,3901373410,Bristol Road,69.81,339.93,traffic_light,True,2,True,True
+Birmingham,3909999501,3909999501,Longmore Street,2360.95,2216.83,traffic_light,True,2,True,True
+Birmingham,4475332417,4475332417,Bristol Road,623.95,684.06,traffic_light,True,2,True,True
+Birmingham,470620993,470620993,Bristol Road,90.27,364.14,traffic_light,True,2,True,True
+Birmingham,520328158,520328158,Bristol Road,1077.28,1169.57,traffic_light,True,2,True,True
+Birmingham,520328167,520328167,Bristol Road,1072.51,1178.75,traffic_light,True,2,True,True
+Birmingham,6531551564,6531551564,Bristol Road,892.96,905.29,traffic_light,True,2,True,True
+Birmingham,6531623396,6531623396,Bristol Road,1126.99,1257.15,traffic_light,True,2,True,True
+Birmingham,6531623403,6531623403,Bristol Road,1004.3,1061.16,traffic_light,True,2,True,True
+Birmingham,6531709012,6531709012,Bristol Road,1694.87,2287.43,traffic_light,True,2,True,True
+Birmingham,6531709013,6531709013,Bristol Road,1676.33,2267.36,traffic_light,True,2,True,True
+Birmingham,8286963678,8286963678,Bristol Road,72.15,357.44,traffic_light,True,2,True,True
+Birmingham,3909968545,3909968545,Longmore Street,2348.36,2219.05,traffic_light,True,1,True,True
+Birmingham,3909968551,3909968551,Longmore Street,2374.13,2211.41,traffic_light,True,1,True,True
+Birmingham,3910023002,3910023002,Longmore Street,2377.45,2212.03,traffic_light,True,1,True,True
+Birmingham,6135353165,6135353165,Pebble Mill Road,860.12,894.53,traffic_light,True,1,True,True
+Birmingham,9642778805,9642778805,Priory Road,1299.15,1197.25,traffic_light,True,1,True,True
+Manchester,5931577476,5931577476,Nell Lane,1452.46,2630.38,traffic_light,True,14,True,True
+Manchester,5931577478,5931577478,Nell Lane,1483.86,2603.16,traffic_light,True,14,True,True
+Manchester,25445136,25445136,Princess Road,2546.84,2372.04,traffic_light,True,6,True,True
+Manchester,25445137,25445137,Princess Road,2533.46,2374.03,traffic_light,True,6,True,True
+Manchester,6252257397,6252257397,Nell Lane,2270.23,1976.72,traffic_light,True,6,True,True
+Manchester,10708219224,10708219224,Princess Road,1755.72,1017.77,traffic_light,True,3,True,True
+Manchester,10708219225,10708219225,Princess Road,1780.96,1037.33,traffic_light,True,3,True,True
+Manchester,1674506581,1674506581,Princess Road,2870.86,3540.95,traffic_light,True,3,True,True
+Manchester,1674506592,1674506592,Princess Road,2883.61,3585.44,traffic_light,True,3,True,True
+Manchester,25885787,25885787,Barlow Moor Road,2960.63,1092.77,traffic_light,True,3,True,True
+Manchester,28889306,28889306,Barlow Moor Road,1971.49,1628.83,traffic_light,True,3,True,True
+Manchester,3104061765,3104061765,Princess Road,1956.87,1437.13,traffic_light,True,3,True,True
+Manchester,3104061770,3104061770,Princess Road,2037.94,1557.66,traffic_light,True,3,True,True
+Manchester,5456595606,5456595606,Princess Road,1761.04,1027.32,traffic_light,True,3,True,True
+Manchester,6679520009,6679520009,Princess Road,1934.12,1366.83,traffic_light,True,3,True,True
+Manchester,6679520012,6679520012,Princess Road,1917.18,1368.88,traffic_light,True,3,True,True
+Manchester,7529642103,7529642103,Princess Road,2883.09,3877.71,traffic_light,True,3,True,True
+Manchester,9210788613,9210788613,Princess Road,2080.59,1536.01,traffic_light,True,3,True,True
+Manchester,9210788614,9210788614,Princess Road,2035.97,1555.28,traffic_light,True,3,True,True
+Manchester,9275043190,9275043190,Princess Road,2268.92,1927.28,traffic_light,True,3,True,True
+Manchester,9275097117,9275097117,Princess Road,2057.5,1582.02,traffic_light,True,3,True,True
+Manchester,9275227073,9275227073,Princess Road,2870.79,3545.58,traffic_light,True,3,True,True
+Manchester,9275251568,9275251568,Princess Road,2883.16,3929.94,traffic_light,True,3,True,True
+Manchester,9288532861,9288532861,Barlow Moor Road,2954.25,1095.92,traffic_light,True,3,True,True
+Manchester,12526763986,12526763986,Barlow Moor Road,1982.07,1599.34,traffic_light,True,2,True,True
+Manchester,1588976164,1588976164,Barlow Moor Road,2063.29,1555.89,traffic_light,True,2,True,True
+Manchester,1680937836,1680937836,Barlow Moor Road,1097.49,2400.79,traffic_light,True,2,True,True
+Manchester,25445065,25445065,Barlow Moor Road,1972.82,1601.24,traffic_light,True,2,True,True
+Manchester,25445069,25445069,Barlow Moor Road,1996.32,1598.6,traffic_light,True,2,True,True
+Manchester,25445106,25445106,Nell Lane,2315.26,1928.28,traffic_light,True,2,True,True
+Manchester,255673364,255673364,Barlow Moor Road,2645.81,1254.51,traffic_light,True,2,True,True
+Manchester,3104061766,3104061766,Barlow Moor Road; Princess Road,1975.42,1503.73,traffic_light,True,2,True,True
+Manchester,3104061769,3104061769,Barlow Moor Road,2107.71,1535.89,traffic_light,True,2,True,True
+Manchester,3104061772,3104061772,Barlow Moor Road,2078.82,1561.79,traffic_light,True,2,True,True
+Manchester,3104061773,3104061773,Princess Road,2107.48,1561.94,traffic_light,True,2,True,True
+Manchester,3104061775,3104061775,Barlow Moor Road,2034.24,1587.82,traffic_light,True,2,True,True
+Manchester,4814023480,4814023480,Barlow Moor Road,1669.69,1848.75,traffic_light,True,2,True,True
+Manchester,6031777411,6031777411,Nell Lane,2826.64,1647.06,traffic_light,True,2,True,True
+Manchester,6044373013,6044373013,Barlow Moor Road,1122.17,2371.96,traffic_light,True,2,True,True
+Manchester,6252257399,6252257399,Princess Road,2301.97,1978.12,traffic_light,True,2,True,True
+Manchester,6412435524,6412435524,Princess Road,2786.06,2771.98,traffic_light,True,2,True,True
+Manchester,6412435527,6412435527,Princess Road,2800.8,2772.68,traffic_light,True,2,True,True
+Manchester,6412435550,6412435550,Princess Road,2873.78,3232.75,traffic_light,True,2,True,True
+Manchester,6412435553,6412435553,Princess Road,2884.18,3217.13,traffic_light,True,2,True,True
+Manchester,6466533942,6466533942,Princess Road,2162.12,1634.93,traffic_light,True,2,True,True
+Manchester,9210788604,9210788604,Barlow Moor Road,2099.95,1539.22,traffic_light,True,2,True,True
+Manchester,9210788605,9210788605,Barlow Moor Road,2108.8,1546.62,traffic_light,True,2,True,True
+Manchester,9210796656,9210796656,Princess Road,1975.1,1499.62,traffic_light,True,2,True,True
+Manchester,9210796657,9210796657,Barlow Moor Road,1959.17,1495.19,traffic_light,True,2,True,True
+Manchester,9210796678,9210796678,Barlow Moor Road,2032.14,1573.94,traffic_light,True,2,True,True
+Manchester,9210796679,9210796679,Barlow Moor Road,2042.09,1583.1,traffic_light,True,2,True,True
+Manchester,9210822255,9210822255,Princess Road,2104.94,1558.96,traffic_light,True,2,True,True
+Manchester,9211098751,9211098751,Barlow Moor Road,1292.93,2193.09,traffic_light,True,2,True,True
+Manchester,9273108088,9273108088,Barlow Moor Road,1127.62,2366.03,traffic_light,True,2,True,True
+Manchester,9273108094,9273108094,Barlow Moor Road,1092.59,2406.74,traffic_light,True,2,True,True
+Manchester,9275227074,9275227074,Princess Road,2885.32,3539.6,traffic_light,True,2,True,True
+Manchester,9275230127,9275230127,Princess Road,2394.96,2178.93,traffic_light,True,2,True,True
+Manchester,9275230128,9275230128,Princess Road,2407.5,2175.09,traffic_light,True,2,True,True
+Manchester,9275230129,9275230129,Princess Road,2396.9,2181.72,traffic_light,True,2,True,True
+Manchester,9275230130,9275230130,Princess Road,2423.87,2197.25,traffic_light,True,2,True,True
+Manchester,9275230135,9275230135,Princess Road,2874.05,3181.55,traffic_light,True,2,True,True
+Manchester,9275230139,9275230139,Princess Road,2884.15,3223.71,traffic_light,True,2,True,True
+Manchester,9275251567,9275251567,Princess Road,2871.78,3889.19,traffic_light,True,2,True,True
+Manchester,9278897727,9278897727,Nell Lane,1446.12,2635.79,traffic_light,True,2,True,True
+Manchester,9278897729,9278897729,Nell Lane,1490.59,2597.1,traffic_light,True,2,True,True
+Manchester,9288520527,9288520527,Princess Road,2802.68,2776.78,traffic_light,True,2,True,True
+Manchester,9288520528,9288520528,Princess Road,2784.5,2768.76,traffic_light,True,2,True,True
+Manchester,9288520529,9288520529,Princess Road,2549.76,2376.28,traffic_light,True,2,True,True
+Manchester,9288520530,9288520530,Princess Road,2530.64,2369.65,traffic_light,True,2,True,True
+Manchester,9288532821,9288532821,Barlow Moor Road,2921.88,1112.82,traffic_light,True,2,True,True
+Manchester,9288532828,9288532828,Barlow Moor Road,2641.98,1256.59,traffic_light,True,2,True,True
+Manchester,9288532829,9288532829,Barlow Moor Road,2649.76,1252.34,traffic_light,True,2,True,True
+Manchester,9288532834,9288532834,Barlow Moor Road,2928.08,1109.78,traffic_light,True,2,True,True
+Manchester,9467095467,9467095467,Barlow Moor Road,1289.96,2196.07,traffic_light,True,2,True,True
+Manchester,9467095468,9467095468,Barlow Moor Road,1296.2,2190.0,traffic_light,True,2,True,True
+Manchester,1588976067,1588976067,Barlow Moor Road,2096.88,1527.2,traffic_light,True,1,True,True
+Manchester,255672579,255672579,Barlow Moor Road,981.36,2554.73,traffic_light,True,1,True,True
+Manchester,31006419,31006419,Barlow Moor Road,2037.09,1590.57,traffic_light,True,1,True,True
+Manchester,9210644730,9210644730,Barlow Moor Road,2117.19,1559.0,traffic_light,True,1,True,True
+Manchester,9210788612,9210788612,Barlow Moor Road,2086.47,1525.84,traffic_light,True,1,True,True
+Manchester,9210796680,9210796680,Barlow Moor Road,2046.52,1591.02,traffic_light,True,1,True,True
+Manchester,9210822256,9210822256,Barlow Moor Road,2117.84,1555.45,traffic_light,True,1,True,True
+Manchester,9275230125,9275230125,The Boulevard,2419.7,2164.36,traffic_light,True,1,True,True
+Manchester,9275230126,9275230126,The Boulevard,2423.41,2170.31,traffic_light,True,1,True,True
+Manchester,4656539551,4656539551,Barlow Moor Road; Metrolink,1110.82,2384.48,rail_crossing,False,5,False,True
+Manchester,4656539553,4656539553,Barlow Moor Road; Metrolink,1108.04,2387.75,rail_crossing,False,5,False,True
+Manchester,5931579089,5931579089,Metrolink; Nell Lane,1470.44,2618.92,rail_crossing,False,3,False,True
+Manchester,6044372880,6044372880,Metrolink; Nell Lane,1467.21,2621.19,rail_crossing,False,3,False,True

@@ -1,0 +1,5 @@
+candidate_id,city,side_road,cycles,cycle_end_states,cycle_average_states,agreement_pct,main_understatement_pct,side_understatement_pct,main_overstatement_pct,side_overstatement_pct,mean_reward,disagreement_pct
+AI_01,Birmingham,Priory Road,60,2,1,91.66666666666666,0.0,0.0,8.333333333333332,0.0,-4.036666666666666,8.333333333333343
+AI_02,Manchester,Barlow Moor Road,60,1,3,1.6666666666666667,98.33333333333333,0.0,0.0,0.0,-23.10703703703704,98.33333333333333
+AI_03,Manchester,Nell Lane,60,3,3,96.66666666666667,0.0,0.0,3.3333333333333335,1.6666666666666667,-35.64018518518518,3.3333333333333286
+AI_04,Manchester,The Boulevard,60,3,2,1.6666666666666667,0.0,0.0,98.33333333333333,0.0,-23.692592592592593,98.33333333333333

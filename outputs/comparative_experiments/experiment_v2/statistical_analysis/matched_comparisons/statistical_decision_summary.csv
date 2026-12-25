@@ -1,0 +1,5 @@
+city,category,statistical_tests,significant_unadjusted,significant_after_holm,bootstrap_intervals_excluding_zero,not_significant_after_holm
+Birmingham,Primary,1,0,0,0,1
+Birmingham,Secondary,6,4,1,4,5
+Manchester,Primary,1,1,1,1,0
+Manchester,Secondary,6,6,6,6,0

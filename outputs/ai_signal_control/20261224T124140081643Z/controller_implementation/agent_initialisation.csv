@@ -1,0 +1,5 @@
+candidate_id,states,actions,initial_q_values,nonzero_q_values,learning_updates
+AI_01,9,3,27,0,0
+AI_02,9,3,27,0,0
+AI_03,9,3,27,0,0
+AI_04,9,3,27,0,0

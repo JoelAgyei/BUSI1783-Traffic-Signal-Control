@@ -1,0 +1,5 @@
+city,log_line,category,warning_message
+Birmingham,77,Traffic signal configuration,Warning: The traffic light '2632458272' does not control any links; it will not be build.
+Birmingham,78,Traffic signal configuration,Warning: Could not build program '0' for traffic light '2632458272'
+Manchester,72,Traffic signal configuration,Warning: The traffic light '5456595609' does not control any links; it will not be build.
+Manchester,73,Traffic signal configuration,Warning: Could not build program '0' for traffic light '5456595609'

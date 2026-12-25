@@ -1,0 +1,7 @@
+city,main_road,side_road,shared_nodes,within_25m,within_50m,within_75m,within_100m,direct_controllers,approach_controllers,supported_controllers,supported_controller_ids,status
+Birmingham,Bristol Road,Pebble Mill Road,3,3,4,4,4,0,1,1,4289037112,Controller evidence identified
+Birmingham,Bristol Road,Priory Road,4,9,9,11,11,0,3,3,1654512298; 2632458328; 6531623396,Controller evidence identified
+Birmingham,Bristol Road,Wellington Road,2,2,2,2,2,0,0,0,,Further inspection required
+Manchester,Princess Road,Barlow Moor Road,9,23,25,29,31,1,10,11,3104061766; 3104061770; 3104061772; 6679520012; 9210788604; 9210788612; 9210788613; 9210796679; 9210796680; 9210822255; 9275097117,Controller evidence identified
+Manchester,Princess Road,Nell Lane,3,2,4,4,4,0,2,2,6252257399; 9275043190,Controller evidence identified
+Manchester,Princess Road,The Boulevard,4,6,6,6,6,0,3,3,9275230128; 9275230129; 9275230130,Controller evidence identified

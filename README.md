@@ -54,4 +54,16 @@ For a full rerun:
 3. In Section 13.1, set `experiment_version131` to an unused version such as `"experiment_v3"` before running the notebook in order with a fresh kernel. The published `experiment_v2` directory contains selected reference results, not a resumable checkpoint set. Keep the configuration checks enabled.
 4. Allow at least 5 GB of free space for Section 13.2 and several hours for simulation. Compare the new matched results and hypothesis decisions with the reference tables. Section 15.4 checks the original mean savings of 2.4025 and 137.2816 seconds; investigate discrepancies before interpreting the sensitivity results.
 
-The earlier data audit notebook, if present, is historical. Use the completed notebook linked above for the full analysis.
+## Supporting results
+
+The [output inventory](docs/output-manifest.csv) records paths, sizes and SHA-256 checksums for the selected files. The dated directories correspond to the December 24 run recorded in the notebook.
+
+| Stage | Evidence |
+|---|---|
+| Input screening | [Data audit](outputs/data_audit/) and [corridor review](outputs/corridor_review/) |
+| Network and demand | [SUMO networks](outputs/sumo_networks/) and [traffic demand](outputs/traffic_demand/) |
+| Fixed-time control | [Pilot, sensitivity, signal assessment and baseline results](outputs/baseline_simulation/) |
+| Q-learning | [Controller design, training, convergence and validation](outputs/ai_signal_control/20261224T124140081643Z/) |
+| Evaluation | [Experiment design, frozen policy, comparative results and robustness checks](outputs/comparative_experiments/experiment_v2/) |
+
+Raw simulation directories, episode folders and recovery checkpoints are excluded. Paths recorded in the original run tables describe the study machine. For a fresh run, use a separate working copy with the six inputs and an empty outputs directory so the saved reference files stay separate.

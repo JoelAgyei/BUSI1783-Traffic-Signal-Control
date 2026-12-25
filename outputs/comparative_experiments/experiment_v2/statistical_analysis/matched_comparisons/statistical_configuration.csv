@@ -1,0 +1,17 @@
+parameter,value
+Significance level,0.05
+Confidence level,0.95
+Bootstrap iterations per city,10000
+Bootstrap random seed,20261217
+Demand conditions per city,9
+Replications per condition,10
+Demand-condition weighting,Equal
+Bootstrap method,Stratified percentile bootstrap
+Statistical test,Stratified studentised mean difference
+Degrees of freedom,Welch–Satterthwaite approximation
+Test direction,Two-sided
+Multiple-testing adjustment,Holm
+Primary testing family,2
+Secondary testing family,12
+Sensitivity method,Leave-one-pair-out
+Observations removed,0

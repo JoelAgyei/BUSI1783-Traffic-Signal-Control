@@ -1,0 +1,13 @@
+city,side_road,configuration,local_programmes,multiple_green_patterns,both_roads_multiple_patterns,alternating_green_programmes
+Birmingham,Pebble Mill Road,Original,4,0,0,0
+Birmingham,Priory Road,Original,11,0,0,0
+Birmingham,Wellington Road,Original,2,0,0,0
+Birmingham,Pebble Mill Road,Grouped,1,1,0,0
+Birmingham,Priory Road,Grouped,3,1,1,0
+Birmingham,Wellington Road,Grouped,1,1,0,0
+Manchester,Barlow Moor Road,Original,31,0,0,0
+Manchester,Nell Lane,Original,4,0,0,0
+Manchester,The Boulevard,Original,6,0,0,0
+Manchester,Barlow Moor Road,Grouped,18,3,2,1
+Manchester,Nell Lane,Grouped,2,1,1,1
+Manchester,The Boulevard,Grouped,1,1,1,0

@@ -1,0 +1,59 @@
+city,main_road,side_road,controller_id,controller_node,nearest_junction_node,street_names,junction_type,distance_m,controlled_connections,main_road_match,side_road_match,direct_node_match,controlled_approach_match,connected_site_nodes,association_evidence,x,y,number_of_candidate_sites,multiple_site_review
+Birmingham,Bristol Road,Pebble Mill Road,4289037112,4289037112,614043667,Bristol Road,traffic_light,21.403892169416217,6,True,False,False,True,614043667,Controlled approach match,889.9,902.3,1,False
+Birmingham,Bristol Road,Pebble Mill Road,4289037115,4289037115,614043667,Bristol Road,traffic_light,22.740002198768554,6,True,False,False,False,,Proximity only,870.25,910.26,1,False
+Birmingham,Bristol Road,Pebble Mill Road,6531551564,6531551564,614043667,Bristol Road,traffic_light,25.680266743162907,2,True,False,False,False,,Proximity only,892.96,905.29,1,False
+Birmingham,Bristol Road,Pebble Mill Road,6135353165,6135353165,614043667,Pebble Mill Road,traffic_light,15.50298358381378,1,False,True,False,False,,Proximity only,860.12,894.53,1,False
+Birmingham,Bristol Road,Priory Road,2632458328,2632458328,221503,Priory Road,traffic_light,10.092695378341679,11,False,True,False,True,221503,Controlled approach match,1122.4,1230.42,1,False
+Birmingham,Bristol Road,Priory Road,901541010,901541010,221504,Priory Road,traffic_light,11.35066958377345,5,False,True,False,False,,Proximity only,1129.56,1240.3,1,False
+Birmingham,Bristol Road,Priory Road,1654512305,1654512305,221504,Priory Road,traffic_light,16.372321154924816,3,False,True,False,False,,Proximity only,1129.1,1230.54,1,False
+Birmingham,Bristol Road,Priory Road,1455941071,1455941071,221506,Bristol Road,traffic_light,9.273278816039271,2,True,False,False,False,,Proximity only,1113.67,1252.4,1,False
+Birmingham,Bristol Road,Priory Road,1654512298,1654512298,221505,Bristol Road,traffic_light,12.580850527686975,2,True,False,False,True,221505,Controlled approach match,1097.27,1224.99,1,False
+Birmingham,Bristol Road,Priory Road,1654512324,1654512324,221504,Bristol Road,traffic_light,20.36717457086283,2,True,False,False,False,,Proximity only,1129.02,1260.53,1,False
+Birmingham,Bristol Road,Priory Road,2714183903,2714183903,221505,Priory Road,traffic_light,4.626499756835721,2,False,True,False,False,,Proximity only,1099.12,1237.41,1,False
+Birmingham,Bristol Road,Priory Road,2714183910,2714183910,221506,Priory Road,traffic_light,11.888889771547262,2,False,True,False,False,,Proximity only,1097.62,1248.45,1,False
+Birmingham,Bristol Road,Priory Road,520328158,520328158,221505,Bristol Road,traffic_light,71.34291064990283,2,True,False,False,False,,Proximity only,1077.28,1169.57,1,False
+Birmingham,Bristol Road,Priory Road,520328167,520328167,221505,Bristol Road,traffic_light,65.02913962217252,2,True,False,False,False,,Proximity only,1072.51,1178.75,1,False
+Birmingham,Bristol Road,Priory Road,6531623396,6531623396,221504,Bristol Road,traffic_light,16.424423886395683,2,True,False,False,True,221504,Controlled approach match,1126.99,1257.15,1,False
+Birmingham,Bristol Road,Wellington Road,6531709012,6531709012,208070,Bristol Road,traffic_light,13.773253065270987,2,True,False,False,False,,Proximity only,1694.87,2287.43,1,False
+Birmingham,Bristol Road,Wellington Road,6531709013,6531709013,4713565859,Bristol Road,traffic_light,16.201197486605746,2,True,False,False,False,,Proximity only,1676.33,2267.36,1,False
+Manchester,Princess Road,Barlow Moor Road,28889306,28889306,25444998,Barlow Moor Road,traffic_light,96.88088407936836,3,False,True,False,False,,Proximity only,1971.49,1628.83,1,False
+Manchester,Princess Road,Barlow Moor Road,3104061765,3104061765,234952,Princess Road,traffic_light,51.79384133272998,3,True,False,False,False,,Proximity only,1956.87,1437.13,1,False
+Manchester,Princess Road,Barlow Moor Road,3104061770,3104061770,25444998,Princess Road,traffic_light,10.183304964499406,3,True,False,False,True,25444998,Controlled approach match,2037.94,1557.66,1,False
+Manchester,Princess Road,Barlow Moor Road,6679520009,6679520009,234952,Princess Road,traffic_light,26.897221046048628,3,True,False,False,False,,Proximity only,1934.12,1366.83,1,False
+Manchester,Princess Road,Barlow Moor Road,6679520012,6679520012,234952,Princess Road,traffic_light,27.24885685675622,3,True,False,False,True,234952,Controlled approach match,1917.18,1368.88,1,False
+Manchester,Princess Road,Barlow Moor Road,9210788613,9210788613,25444983,Princess Road,traffic_light,11.642697281987259,3,True,False,False,True,25445006,Controlled approach match,2080.59,1536.01,1,False
+Manchester,Princess Road,Barlow Moor Road,9210788614,9210788614,25444998,Princess Road,traffic_light,13.271925255967966,3,True,False,False,False,,Proximity only,2035.97,1555.28,1,False
+Manchester,Princess Road,Barlow Moor Road,9275097117,9275097117,25444999,Princess Road,traffic_light,7.2277243998369505,3,True,False,False,True,31006418,Controlled approach match,2057.5,1582.02,1,False
+Manchester,Princess Road,Barlow Moor Road,12526763986,12526763986,25444998,Barlow Moor Road,traffic_light,71.22932542148646,2,False,True,False,False,,Proximity only,1982.07,1599.34,1,False
+Manchester,Princess Road,Barlow Moor Road,1588976164,1588976164,25444998,Barlow Moor Road,traffic_light,20.88957874156375,2,False,True,False,False,,Proximity only,2063.29,1555.89,1,False
+Manchester,Princess Road,Barlow Moor Road,25445065,25445065,25444998,Barlow Moor Road,traffic_light,80.31061760439916,2,False,True,False,False,,Proximity only,1972.82,1601.24,1,False
+Manchester,Princess Road,Barlow Moor Road,25445069,25445069,25444998,Barlow Moor Road,traffic_light,58.68004175185983,2,False,True,False,False,,Proximity only,1996.32,1598.6,1,False
+Manchester,Princess Road,Barlow Moor Road,3104061766,3104061766,3104061766,Barlow Moor Road; Princess Road,traffic_light,0.0,2,True,True,True,False,,Direct node match,1975.42,1503.73,1,False
+Manchester,Princess Road,Barlow Moor Road,3104061769,3104061769,25444984,Barlow Moor Road,traffic_light,17.985763814750683,2,False,True,False,False,,Proximity only,2107.71,1535.89,1,False
+Manchester,Princess Road,Barlow Moor Road,3104061772,3104061772,25444983,Barlow Moor Road,traffic_light,21.039498568169247,2,False,True,False,True,25444984,Controlled approach match,2078.82,1561.79,1,False
+Manchester,Princess Road,Barlow Moor Road,3104061773,3104061773,25444984,Princess Road,traffic_light,14.092895373201282,2,True,False,False,False,,Proximity only,2107.48,1561.94,1,False
+Manchester,Princess Road,Barlow Moor Road,3104061775,3104061775,25444999,Barlow Moor Road,traffic_light,21.95589214766725,2,False,True,False,False,,Proximity only,2034.24,1587.82,1,False
+Manchester,Princess Road,Barlow Moor Road,6466533942,6466533942,25445002,Princess Road,traffic_light,72.96876317987028,2,True,False,False,False,,Proximity only,2162.12,1634.93,1,False
+Manchester,Princess Road,Barlow Moor Road,9210788604,9210788604,25444983,Barlow Moor Road,traffic_light,11.417692411341186,2,False,True,False,True,25444983,Controlled approach match,2099.95,1539.22,1,False
+Manchester,Princess Road,Barlow Moor Road,9210788605,9210788605,25444984,Barlow Moor Road,traffic_light,11.449126604243729,2,False,True,False,False,,Proximity only,2108.8,1546.62,1,False
+Manchester,Princess Road,Barlow Moor Road,9210796656,9210796656,3104061766,Princess Road,traffic_light,4.122438598693879,2,True,False,False,False,,Proximity only,1975.1,1499.62,1,False
+Manchester,Princess Road,Barlow Moor Road,9210796657,9210796657,3104061766,Barlow Moor Road,traffic_light,18.357399053242794,2,False,True,False,False,,Proximity only,1959.17,1495.19,1,False
+Manchester,Princess Road,Barlow Moor Road,9210796678,9210796678,25444998,Barlow Moor Road,traffic_light,15.192251314403729,2,False,True,False,False,,Proximity only,2032.14,1573.94,1,False
+Manchester,Princess Road,Barlow Moor Road,9210796679,9210796679,25444999,Barlow Moor Road,traffic_light,12.796503428671423,2,False,True,False,True,25444999,Controlled approach match,2042.09,1583.1,1,False
+Manchester,Princess Road,Barlow Moor Road,9210822255,9210822255,25444984,Princess Road,traffic_light,10.177293353342963,2,True,False,False,True,25444984,Controlled approach match,2104.94,1558.96,1,False
+Manchester,Princess Road,Barlow Moor Road,1588976067,1588976067,25444983,Barlow Moor Road,traffic_light,18.030224624224708,1,False,True,False,False,,Proximity only,2096.88,1527.2,1,False
+Manchester,Princess Road,Barlow Moor Road,31006419,31006419,25444999,Barlow Moor Road,traffic_light,21.30371329134896,1,False,True,False,False,,Proximity only,2037.09,1590.57,1,False
+Manchester,Princess Road,Barlow Moor Road,9210644730,9210644730,25445002,Barlow Moor Road,traffic_light,16.803719826276648,1,False,True,False,False,,Proximity only,2117.19,1559.0,1,False
+Manchester,Princess Road,Barlow Moor Road,9210788612,9210788612,25444983,Barlow Moor Road,traffic_light,18.01156572871997,1,False,True,False,True,25445006,Controlled approach match,2086.47,1525.84,1,False
+Manchester,Princess Road,Barlow Moor Road,9210796680,9210796680,25444999,Barlow Moor Road,traffic_light,16.0019123857118,1,False,True,False,True,31006418,Controlled approach match,2046.52,1591.02,1,False
+Manchester,Princess Road,Barlow Moor Road,9210822256,9210822256,25444984,Barlow Moor Road,traffic_light,19.97094890084093,1,False,True,False,False,,Proximity only,2117.84,1555.45,1,False
+Manchester,Princess Road,Nell Lane,6252257397,6252257397,25445101,Nell Lane,traffic_light,19.328799755804926,6,False,True,False,False,,Proximity only,2270.23,1976.72,1,False
+Manchester,Princess Road,Nell Lane,9275043190,9275043190,234954,Princess Road,traffic_light,35.16482333241535,3,True,False,False,True,25445101,Controlled approach match,2268.92,1927.28,1,False
+Manchester,Princess Road,Nell Lane,25445106,25445106,234954,Nell Lane,traffic_light,34.22021040262636,2,False,True,False,False,,Proximity only,2315.26,1928.28,1,False
+Manchester,Princess Road,Nell Lane,6252257399,6252257399,9275043195,Princess Road,traffic_light,12.85597915368537,2,True,False,False,True,234954,Controlled approach match,2301.97,1978.12,1,False
+Manchester,Princess Road,The Boulevard,9275230127,9275230127,25445114,Princess Road,traffic_light,15.081326201630867,2,True,False,False,False,,Proximity only,2394.96,2178.93,1,False
+Manchester,Princess Road,The Boulevard,9275230128,9275230128,25445114,Princess Road,traffic_light,4.438603383948479,2,True,False,False,True,27312568,Controlled approach match,2407.5,2175.09,1,False
+Manchester,Princess Road,The Boulevard,9275230129,9275230129,25445113,Princess Road,traffic_light,11.778221427703171,2,True,False,False,True,25445113,Controlled approach match,2396.9,2181.72,1,False
+Manchester,Princess Road,The Boulevard,9275230130,9275230130,360988951,Princess Road,traffic_light,12.604031101199237,2,True,False,False,True,360988951,Controlled approach match,2423.87,2197.25,1,False
+Manchester,Princess Road,The Boulevard,9275230125,9275230125,25445114,The Boulevard,traffic_light,17.31509457092262,1,False,True,False,False,,Proximity only,2419.7,2164.36,1,False
+Manchester,Princess Road,The Boulevard,9275230126,9275230126,25445114,The Boulevard,traffic_light,15.800420880470188,1,False,True,False,False,,Proximity only,2423.41,2170.31,1,False
