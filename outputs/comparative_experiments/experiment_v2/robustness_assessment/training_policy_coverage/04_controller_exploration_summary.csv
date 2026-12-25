@@ -1,0 +1,5 @@
+﻿candidate_id,city,side_road,possible_state_actions,explored_state_actions,unexplored_state_actions,overall_exploration_pct,observed_state_actions,observed_state_exploration_pct,fully_explored_states,partially_explored_states,evaluated_state_actions,minimum_selected_action_visits,maximum_selected_action_visits,unsupported_action_decisions,supported_action_decisions,supported_action_pct
+AI_01,Birmingham,Priory Road,27,3,24,11.11111111111111,3,100.0,1,0,1,1322,1322,0,5310,100.0
+AI_02,Manchester,Barlow Moor Road,27,9,18,33.333333333333336,9,100.0,3,0,3,14,840,0,5310,100.0
+AI_03,Manchester,Nell Lane,27,15,12,55.55555555555556,15,100.0,5,0,5,4,397,0,5310,100.0
+AI_04,Manchester,The Boulevard,27,6,21,22.22222222222222,6,100.0,2,0,2,32,677,0,5310,100.0

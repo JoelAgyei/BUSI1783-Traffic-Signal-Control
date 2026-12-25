@@ -1,0 +1,109 @@
+candidate_id,state,action,decisions,side_road,action_name,state_total,conditional_action_pct
+AI_01,0,0,0,Priory Road,Maintain baseline,5310,0
+AI_01,0,1,5310,Priory Road,Main-road priority,5310,100
+AI_01,0,2,0,Priory Road,Side-road priority,5310,0
+AI_01,1,0,0,Priory Road,Maintain baseline,0,
+AI_01,1,1,0,Priory Road,Main-road priority,0,
+AI_01,1,2,0,Priory Road,Side-road priority,0,
+AI_01,2,0,0,Priory Road,Maintain baseline,0,
+AI_01,2,1,0,Priory Road,Main-road priority,0,
+AI_01,2,2,0,Priory Road,Side-road priority,0,
+AI_01,3,0,0,Priory Road,Maintain baseline,0,
+AI_01,3,1,0,Priory Road,Main-road priority,0,
+AI_01,3,2,0,Priory Road,Side-road priority,0,
+AI_01,4,0,0,Priory Road,Maintain baseline,0,
+AI_01,4,1,0,Priory Road,Main-road priority,0,
+AI_01,4,2,0,Priory Road,Side-road priority,0,
+AI_01,5,0,0,Priory Road,Maintain baseline,0,
+AI_01,5,1,0,Priory Road,Main-road priority,0,
+AI_01,5,2,0,Priory Road,Side-road priority,0,
+AI_01,6,0,0,Priory Road,Maintain baseline,0,
+AI_01,6,1,0,Priory Road,Main-road priority,0,
+AI_01,6,2,0,Priory Road,Side-road priority,0,
+AI_01,7,0,0,Priory Road,Maintain baseline,0,
+AI_01,7,1,0,Priory Road,Main-road priority,0,
+AI_01,7,2,0,Priory Road,Side-road priority,0,
+AI_01,8,0,0,Priory Road,Maintain baseline,0,
+AI_01,8,1,0,Priory Road,Main-road priority,0,
+AI_01,8,2,0,Priory Road,Side-road priority,0,
+AI_02,0,0,90,Barlow Moor Road,Maintain baseline,90,100
+AI_02,0,1,0,Barlow Moor Road,Main-road priority,90,0
+AI_02,0,2,0,Barlow Moor Road,Side-road priority,90,0
+AI_02,1,0,0,Barlow Moor Road,Maintain baseline,0,
+AI_02,1,1,0,Barlow Moor Road,Main-road priority,0,
+AI_02,1,2,0,Barlow Moor Road,Side-road priority,0,
+AI_02,2,0,0,Barlow Moor Road,Maintain baseline,0,
+AI_02,2,1,0,Barlow Moor Road,Main-road priority,0,
+AI_02,2,2,0,Barlow Moor Road,Side-road priority,0,
+AI_02,3,0,0,Barlow Moor Road,Maintain baseline,5200,0
+AI_02,3,1,5200,Barlow Moor Road,Main-road priority,5200,100
+AI_02,3,2,0,Barlow Moor Road,Side-road priority,5200,0
+AI_02,4,0,0,Barlow Moor Road,Maintain baseline,0,
+AI_02,4,1,0,Barlow Moor Road,Main-road priority,0,
+AI_02,4,2,0,Barlow Moor Road,Side-road priority,0,
+AI_02,5,0,0,Barlow Moor Road,Maintain baseline,0,
+AI_02,5,1,0,Barlow Moor Road,Main-road priority,0,
+AI_02,5,2,0,Barlow Moor Road,Side-road priority,0,
+AI_02,6,0,0,Barlow Moor Road,Maintain baseline,20,0
+AI_02,6,1,0,Barlow Moor Road,Main-road priority,20,0
+AI_02,6,2,20,Barlow Moor Road,Side-road priority,20,100
+AI_02,7,0,0,Barlow Moor Road,Maintain baseline,0,
+AI_02,7,1,0,Barlow Moor Road,Main-road priority,0,
+AI_02,7,2,0,Barlow Moor Road,Side-road priority,0,
+AI_02,8,0,0,Barlow Moor Road,Maintain baseline,0,
+AI_02,8,1,0,Barlow Moor Road,Main-road priority,0,
+AI_02,8,2,0,Barlow Moor Road,Side-road priority,0,
+AI_03,0,0,180,Nell Lane,Maintain baseline,180,100
+AI_03,0,1,0,Nell Lane,Main-road priority,180,0
+AI_03,0,2,0,Nell Lane,Side-road priority,180,0
+AI_03,1,0,0,Nell Lane,Maintain baseline,0,
+AI_03,1,1,0,Nell Lane,Main-road priority,0,
+AI_03,1,2,0,Nell Lane,Side-road priority,0,
+AI_03,2,0,0,Nell Lane,Maintain baseline,0,
+AI_03,2,1,0,Nell Lane,Main-road priority,0,
+AI_03,2,2,0,Nell Lane,Side-road priority,0,
+AI_03,3,0,0,Nell Lane,Maintain baseline,60,0
+AI_03,3,1,60,Nell Lane,Main-road priority,60,100
+AI_03,3,2,0,Nell Lane,Side-road priority,60,0
+AI_03,4,0,0,Nell Lane,Maintain baseline,30,0
+AI_03,4,1,0,Nell Lane,Main-road priority,30,0
+AI_03,4,2,30,Nell Lane,Side-road priority,30,100
+AI_03,5,0,0,Nell Lane,Maintain baseline,0,
+AI_03,5,1,0,Nell Lane,Main-road priority,0,
+AI_03,5,2,0,Nell Lane,Side-road priority,0,
+AI_03,6,0,0,Nell Lane,Maintain baseline,1680,0
+AI_03,6,1,1680,Nell Lane,Main-road priority,1680,100
+AI_03,6,2,0,Nell Lane,Side-road priority,1680,0
+AI_03,7,0,0,Nell Lane,Maintain baseline,3360,0
+AI_03,7,1,0,Nell Lane,Main-road priority,3360,0
+AI_03,7,2,3360,Nell Lane,Side-road priority,3360,100
+AI_03,8,0,0,Nell Lane,Maintain baseline,0,
+AI_03,8,1,0,Nell Lane,Main-road priority,0,
+AI_03,8,2,0,Nell Lane,Side-road priority,0,
+AI_04,0,0,0,The Boulevard,Maintain baseline,180,0
+AI_04,0,1,0,The Boulevard,Main-road priority,180,0
+AI_04,0,2,180,The Boulevard,Side-road priority,180,100
+AI_04,1,0,0,The Boulevard,Maintain baseline,0,
+AI_04,1,1,0,The Boulevard,Main-road priority,0,
+AI_04,1,2,0,The Boulevard,Side-road priority,0,
+AI_04,2,0,0,The Boulevard,Maintain baseline,0,
+AI_04,2,1,0,The Boulevard,Main-road priority,0,
+AI_04,2,2,0,The Boulevard,Side-road priority,0,
+AI_04,3,0,5130,The Boulevard,Maintain baseline,5130,100
+AI_04,3,1,0,The Boulevard,Main-road priority,5130,0
+AI_04,3,2,0,The Boulevard,Side-road priority,5130,0
+AI_04,4,0,0,The Boulevard,Maintain baseline,0,
+AI_04,4,1,0,The Boulevard,Main-road priority,0,
+AI_04,4,2,0,The Boulevard,Side-road priority,0,
+AI_04,5,0,0,The Boulevard,Maintain baseline,0,
+AI_04,5,1,0,The Boulevard,Main-road priority,0,
+AI_04,5,2,0,The Boulevard,Side-road priority,0,
+AI_04,6,0,0,The Boulevard,Maintain baseline,0,
+AI_04,6,1,0,The Boulevard,Main-road priority,0,
+AI_04,6,2,0,The Boulevard,Side-road priority,0,
+AI_04,7,0,0,The Boulevard,Maintain baseline,0,
+AI_04,7,1,0,The Boulevard,Main-road priority,0,
+AI_04,7,2,0,The Boulevard,Side-road priority,0,
+AI_04,8,0,0,The Boulevard,Maintain baseline,0,
+AI_04,8,1,0,The Boulevard,Main-road priority,0,
+AI_04,8,2,0,The Boulevard,Side-road priority,0,

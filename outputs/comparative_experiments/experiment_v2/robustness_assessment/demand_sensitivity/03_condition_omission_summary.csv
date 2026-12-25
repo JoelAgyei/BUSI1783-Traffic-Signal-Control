@@ -1,0 +1,3 @@
+city,original_reduction_s,omission_assessments,minimum_revised_reduction_s,maximum_revised_reduction_s,minimum_relative_improvement_pct,maximum_relative_improvement_pct,maximum_absolute_influence_s,most_influential_condition,direction_retained_count,direction_reversal_count,all_directions_retained
+Birmingham,2.40252593327429,9,1.5732228890827,3.18767551179159,0.0782463349347806,0.155495760654109,0.829303044191588,High / None,9,0,True
+Manchester,137.281574312928,9,115.322723645807,148.213049238884,4.70663690004394,6.12452956430054,21.9588506671203,Low / None,9,0,True

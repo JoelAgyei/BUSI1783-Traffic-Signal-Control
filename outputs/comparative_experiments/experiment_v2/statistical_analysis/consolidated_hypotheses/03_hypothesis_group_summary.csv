@@ -1,0 +1,7 @@
+hypothesis_group,hypothesis_description,assessments,eligible_tests,significant_improvements,significant_deteriorations,failed_to_reject,not_tested,rejected
+H01,Accumulated system time,2,2,1,0,1,0,1
+H02,Journey completion,2,2,1,0,1,0,1
+H03,Vehicle insertion,2,2,1,0,1,0,1
+H04,Completed journey performance,8,8,5,0,3,0,5
+H05,Directional completion imbalance,2,2,0,2,0,0,2
+H06,Individual route completion,10,5,2,2,1,5,4

@@ -1,0 +1,3 @@
+city,all_conditions_reduction_s,no_side_demand_reduction_s,active_side_demand_reduction_s,no_side_relative_improvement_pct,active_side_relative_improvement_pct,no_side_minus_active_reduction_s,active_minus_all_reduction_s,active_demand_direction,active_demand_matched_pairs
+Birmingham,2.40252593327429,3.70736041494517,1.75010869243885,0.165972460545168,0.0891134270297394,1.95725172250631,-0.652417240835437,Improvement,60
+Manchester,137.281574312928,279.566431325045,66.1391458068694,11.4633632447542,2.72141769749627,213.427285518175,-71.1424285060584,Improvement,60

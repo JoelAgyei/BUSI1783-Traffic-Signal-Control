@@ -1,0 +1,5 @@
+candidate_id,demand_conditions,identical_action_conditions,identical_state_conditions,maximum_distinct_action_sequences,maximum_distinct_state_sequences,side_road
+AI_01,9,9,9,1,1,Priory Road
+AI_02,9,8,8,3,3,Barlow Moor Road
+AI_03,9,9,9,1,1,Nell Lane
+AI_04,9,9,9,1,1,The Boulevard

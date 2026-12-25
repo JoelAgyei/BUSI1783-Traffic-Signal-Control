@@ -1,0 +1,5 @@
+testing_family,assessments,eligible_tests,significant_improvements,significant_deteriorations,failed_to_reject,not_tested,rejected
+Directional imbalance,2,2,0,2,0,0,2
+Primary network,2,2,1,0,1,0,1
+Route completion,10,5,2,2,1,5,4
+Secondary network,12,12,7,0,5,0,7

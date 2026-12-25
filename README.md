@@ -1,36 +1,57 @@
-# AI Assisted Traffic Signal Control for Congestion Mitigation in UK Urban Networks
+# AI-Assisted Traffic Signal Control for Congestion Mitigation in UK Urban Networks
 
-## Module
-BUSI1783
+**Joel Agyei** · BUSI1783 · MSc Business Analytics · University of Greenwich
 
-## Programme
-MSc Business Analytics
-University of Greenwich
+[Completed notebook](notebooks/BUSI1783_Traffic_Signal_Control.ipynb) · [Input inventory](docs/input-manifest.csv) · [Selected results](outputs/comparative_experiments/experiment_v2/) · [Hypothesis decisions](outputs/comparative_experiments/experiment_v2/statistical_analysis/consolidated_hypotheses/02_hypothesis_presentation_table.csv)
 
-## Project Overview
-This study investigates whether reinforcement learning can improve traffic signal control and reduce congestion in UK urban road networks using SUMO traffic simulation.
+## Research question
 
-## Secondary Data Sources
-- Department for Transport (DfT) Traffic Counts
-- OpenStreetMap Road Network Data
+Does tabular Q-learning reduce congestion compared with fixed-time signals, and do the benefits extend to both directions of travel? The study models Bristol Road in Birmingham and Princess Road in Manchester using Eclipse SUMO. Python connects the controllers to SUMO through TraCI.
 
-## Software
-- Python
-- SUMO
-- Jupyter Notebook
+## Findings
 
-## Opening notebooks in VS Code
-The workspace recommends the **Jupyter** and **Python** extensions and prefers the Jupyter Notebook editor for `.ipynb` files. In a Developer / Extension Development Host window, make sure Jupyter is enabled in that window too. Then run **Developer: Reload Window**. If a notebook is still open as raw JSON, close that tab, reopen the repository's `.ipynb` file, and use **Reopen Editor With...** → **Jupyter Notebook**. Opening it in the Text Editor shows the notebook's JSON rather than its rendered cells and outputs.
+The primary outcome is accumulated system time per scheduled vehicle, including time waiting to enter the network and time spent inside it up to 5,400 seconds. Savings equal fixed-time minus Q-learning. City estimates weight the nine demand combinations equally.
 
-## Repository Structure
-- code
-- data
-- docs
-- notebooks
-- outputs
+| Corridor | Mean saving | Relative improvement | 95% bootstrap CI for saving | Holm-adjusted p |
+|---|---:|---:|---:|---:|
+| Bristol Road, Birmingham | 2.40 s | 0.117% | −0.73 to 5.42 s | 0.1479 |
+| Princess Road, Manchester | 137.28 s | 5.642% | 133.40 to 140.00 s | <0.001 |
 
-## Reproducibility
-All project documentation, notebooks, simulation settings, code and supporting materials will be maintained in this repository to support reproducibility.
+Only Manchester showed a statistically significant reduction at the 5% level. Its completion rate rose by 5.44 percentage points, but the gap in completion rates between directions widened from 3.64 to 17.39 percentage points. The aggregate gain therefore concealed an increased directional imbalance.
 
-## Author
-Joel Agyei
+[Matched comparisons](outputs/comparative_experiments/experiment_v2/comparative_analysis/matched_performance_comparisons.csv) · [Incomplete journeys](outputs/comparative_experiments/experiment_v2/robustness_assessment/incomplete_journeys/03_remaining_journey_sensitivity.csv)
+
+## Experimental design
+
+Each city had three main-road demand levels crossed with three side-road levels and ten replications per combination. Each pair shared its demand condition and simulation seed. The 180 pairs comprised 360 evaluation runs, each with 60 minutes of demand generation and 30 minutes of clearance.
+
+Four independently trained controllers each used nine possible states and three actions: maintain baseline timing, prioritise the main road or prioritise the side road. The policies remained frozen during evaluation. Section 14 reports matched comparisons, stratified bootstrap intervals and Holm adjustments within testing families.
+
+## Data and scope
+
+- [Department for Transport](https://roadtraffic.dft.gov.uk/downloads): raw traffic counts and count-point metadata for Birmingham (141) and Manchester (85), screened for 2020–2025. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+- Road geometry © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the Open Database Licence. The October 2026 extracts represent contemporary geometry rather than annual historical networks.
+
+SUMO generated the vehicle trajectories. Evaluation used different seeds but retained the training networks and demand combinations. Only 11 of 36 controller-state combinations were observed. The results do not establish performance in live traffic or under unseen disruptions.
+
+## Reading and reproducing the study
+
+Open the saved notebook in Jupyter or VS Code with the Python and Jupyter extensions. The saved results can be read without executing cells.
+
+| Sections | Content |
+|---|---|
+| 1–8 | Data audit, screening and corridor selection |
+| 9–12 | Network construction, demand, fixed-time baseline and training |
+| 13–14 | Matched simulations, statistical tests and directional outcomes |
+| 15–16 | Sensitivity, policy behaviour, training coverage and conclusions |
+
+Section 15.4 assigns hypothetical remaining times only after the horizon. Mean savings remained positive in both cities under all three alternatives. These scenarios are illustrative and do not change the original hypothesis decisions.
+
+For a full rerun:
+
+1. Use a fresh checkout and verify the six files in `data/` against the inventory. Start Jupyter from the repository root.
+2. The study used Python 3.11.4, pandas 1.5.3, NumPy, SciPy, Matplotlib, IPython, SUMO and netconvert 1.26.0, TraCI and sumolib. Check the MacPorts paths `/opt/local/bin` and `/opt/local/share/sumo` before execution.
+3. In Section 13.1, set `experiment_version131` to an unused version such as `"experiment_v3"` before running the notebook in order with a fresh kernel. The published `experiment_v2` directory contains selected reference results, not a resumable checkpoint set. Keep the configuration checks enabled.
+4. Allow at least 5 GB of free space for Section 13.2 and several hours for simulation. Compare the new matched results and hypothesis decisions with the reference tables. Section 15.4 checks the original mean savings of 2.4025 and 137.2816 seconds; investigate discrepancies before interpreting the sensitivity results.
+
+The earlier data audit notebook, if present, is historical. Use the completed notebook linked above for the full analysis.

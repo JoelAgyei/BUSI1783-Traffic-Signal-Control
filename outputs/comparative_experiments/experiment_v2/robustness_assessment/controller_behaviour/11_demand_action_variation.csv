@@ -1,0 +1,13 @@
+candidate_id,side_road,action,action_name,minimum_selection_pct,maximum_selection_pct,selection_range_pp,mean_selection_pct,standard_deviation_pp
+AI_01,Priory Road,0,Maintain baseline,0,0,0,0,0
+AI_01,Priory Road,1,Main-road priority,100,100,0,100,0
+AI_01,Priory Road,2,Side-road priority,0,0,0,0,0
+AI_02,Barlow Moor Road,0,Maintain baseline,1.69491525423729,1.69491525423729,0,1.69491525423729,4.71027737605132e-16
+AI_02,Barlow Moor Road,1,Main-road priority,94.9152542372881,98.3050847457627,3.38983050847457,97.9284369114878,1.12994350282486
+AI_02,Barlow Moor Road,2,Side-road priority,0,3.38983050847458,3.38983050847458,0.376647834274953,1.12994350282486
+AI_03,Nell Lane,0,Maintain baseline,3.38983050847458,3.38983050847458,0,3.38983050847458,9.42055475210265e-16
+AI_03,Nell Lane,1,Main-road priority,0,96.6101694915254,96.6101694915254,32.7683615819209,47.8869803206328
+AI_03,Nell Lane,2,Side-road priority,0,96.6101694915254,96.6101694915254,63.8418079096045,47.8869803206328
+AI_04,The Boulevard,0,Maintain baseline,96.6101694915254,96.6101694915254,0,96.6101694915254,0
+AI_04,The Boulevard,1,Main-road priority,0,0,0,0,0
+AI_04,The Boulevard,2,Side-road priority,3.38983050847458,3.38983050847458,0,3.38983050847458,9.42055475210265e-16
