@@ -1,4 +1,4 @@
-# BUSI1783 | Python 3.11.4
+# BUSI1783 project | Python 3.11.4
 # Install Eclipse SUMO 1.26.0 and netconvert separately.
 # The notebook imports traci and sumolib from the SUMO tools directory.
 
