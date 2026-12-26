@@ -12,14 +12,13 @@ Bristol Road in Birmingham and Princess Road in Manchester.
 
 The study addresses two research questions:
 
-**RQ1:** How does tabular Q-learning affect accumulated system
-time per scheduled vehicle, insertion, completion and
-completed-journey performance relative to fixed-time control
-in each simulated corridor?
+### RQ1 – Comparative Performance
 
-**RQ2:** How do system-time savings vary with main-road and
-side-road demand, and how are completion gains and losses
-distributed across directions and routes?
+How does tabular Q-learning compare with fixed-time traffic signal control in reducing congestion and improving vehicle journey performance in the selected UK urban corridors?
+
+### RQ2 – Demand Sensitivity and Distribution of Benefits
+
+How do the performance benefits of tabular Q-learning vary across traffic demand conditions, travel directions and individual routes?
 
 The study uses Eclipse SUMO for microscopic traffic simulation
 and Python with TraCI to implement and evaluate the controllers.
